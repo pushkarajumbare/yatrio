@@ -1,0 +1,111 @@
+{
+  "canonicalId": "goa",
+  "canonicalName": "Goa",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Goa",
+  "coordinates": {
+    "lat": 15.2993,
+    "lng": 74.124
+  },
+  "archetype": "coastal_beach",
+  "verifiedPlaces": [
+    {
+      "id": "curated-basilica-of-bom-jesus",
+      "name": "Basilica of Bom Jesus (Old Goa)",
+      "category": "heritage",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.5009,
+        "lng": 73.9116
+      },
+      "description": "UNESCO World Heritage Roman Catholic basilica holding the mortal remains of St. Francis Xavier, an architectural marvel of baroque style.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1590393282054-9721ee8b19bd?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Maintain church silence and respectful dress codes."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.678,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.013,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-palolem-beach",
+      "name": "Palolem Beach & Butterfly Island",
+      "category": "nature",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.01,
+        "lng": 74.0232
+      },
+      "description": "Crescent-shaped white sand beach in Canacona with calm turquoise waters, colourful beach huts, and dolphin spotting boat trips.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Kayak to Butterfly Island during low tide or enjoy sunset dining on the sand."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.67,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.005,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T11:33:19.027Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Goa"
+    ],
+    "aliases": [
+      "Goa"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

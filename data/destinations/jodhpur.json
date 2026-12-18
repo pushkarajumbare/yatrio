@@ -1,0 +1,67 @@
+{
+  "canonicalId": "jodhpur",
+  "canonicalName": "Jodhpur",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 26.2967719,
+    "lng": 73.0351433
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-node-354966708",
+      "name": "Umaid Bhawan Palace",
+      "category": "museum",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.2807207,
+        "lng": 73.0477046
+      },
+      "description": "Umaid Bhawan Palace (Hindi: उम्मैद भवन पैलेस), located in Jodhpur, Rajasthan, India, is one of the world's largest private residences. A part of the palace is managed by Taj Hotels. It is named after Maharaja Umaid Singh, grandfather of the present owner, Gaj Singh. The palace has...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/354966708",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T10:41:33.953Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q2307382",
+        "osmId": "node/354966708"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_%282233393509%29.jpg/960px-1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_%282233393509%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.803,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:41:34.004Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Jodhpur"
+    ],
+    "aliases": [
+      "Jodhpur"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

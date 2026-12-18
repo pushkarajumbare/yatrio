@@ -1,0 +1,138 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // User profile documents
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // User travel preferences
+    match /userPreferences/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // User saved itineraries (supports both legacy userId and ownerId)
+    match /itineraries/{itineraryId} {
+      allow read: if isSignedIn() && (
+        resource == null ||
+        resource.data.userId == request.auth.uid ||
+        resource.data.ownerId == request.auth.uid
+      );
+      allow create: if isSignedIn() && (
+        request.resource.data.userId == request.auth.uid ||
+        request.resource.data.ownerId == request.auth.uid
+      );
+      allow update, delete: if isSignedIn() && (
+        resource.data.userId == request.auth.uid ||
+        resource.data.ownerId == request.auth.uid
+      );
+    }
+
+    // Collaborative group trips with voted locations
+    match /groupTrips/{groupId} {
+      allow read: if isSignedIn() && (
+        resource == null ||
+        resource.data.ownerId == request.auth.uid ||
+        (resource.data.memberUids != null && request.auth.uid in resource.data.memberUids)
+      );
+      allow create: if isSignedIn() && request.resource.data.ownerId == request.auth.uid;
+      allow update, delete: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        (resource.data.memberUids != null && request.auth.uid in resource.data.memberUids)
+      );
+    }
+
+    // Shared trips & friend collaboration with viewer / editor roles
+    match /sharedTrips/{shareId} {
+      allow get: if resource.data.revoked != true && (
+        resource.data.isLinkPublic == true ||
+        (isSignedIn() && (
+          resource.data.ownerId == request.auth.uid ||
+          request.auth.uid in resource.data.memberUids
+        ))
+      );
+      allow list: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        request.auth.uid in resource.data.memberUids
+      );
+      allow create: if isSignedIn() && request.resource.data.ownerId == request.auth.uid;
+      allow update: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        (
+          resource.data.revoked != true &&
+          request.auth.uid in resource.data.editorUids &&
+          request.resource.data.ownerId == resource.data.ownerId
+        )
+      );
+      allow delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+    }
+
+    // Trip budgets & expense split ledgers
+    match /budgets/{budgetId} {
+      allow read: if isSignedIn() && (
+        resource == null ||
+        resource.data.ownerId == request.auth.uid ||
+        (resource.data.memberUids != null && request.auth.uid in resource.data.memberUids)
+      );
+      allow create: if isSignedIn() && request.resource.data.ownerId == request.auth.uid;
+      allow update: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        (
+          resource.data.memberUids != null &&
+          request.auth.uid in resource.data.memberUids &&
+          request.resource.data.ownerId == resource.data.ownerId
+        )
+      );
+      allow delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+    }
+
+    // Atomic +1 votes: aggregate count can only change via matching userVotes/{uid} transaction
+    match /votes/{itemId} {
+      allow read: if true;
+      allow create: if isSignedIn()
+        && request.resource.data.count == 1
+        && !exists(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid))
+        && existsAfter(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid));
+      allow update: if isSignedIn() && (
+        (
+          request.resource.data.count == resource.data.count + 1 &&
+          !exists(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid)) &&
+          existsAfter(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid))
+        ) || (
+          request.resource.data.count == resource.data.count - 1 &&
+          request.resource.data.count >= 0 &&
+          exists(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid)) &&
+          !existsAfter(/databases/$(database)/documents/votes/$(itemId)/userVotes/$(request.auth.uid))
+        )
+      );
+      allow delete: if false;
+
+      match /userVotes/{uid} {
+        allow read: if isOwner(uid);
+        allow create, delete: if isOwner(uid);
+        allow update: if false;
+      }
+    }
+
+    // Public community traveller experiences
+    match /experiences/{experienceId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    // Fallback default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

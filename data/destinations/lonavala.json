@@ -1,0 +1,213 @@
+{
+  "canonicalId": "lonavala",
+  "canonicalName": "Lonavala",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.7503694,
+    "lng": 73.4069436
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-karla-caves",
+      "name": "Karla Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.78333333,
+        "lng": 73.47055556
+      },
+      "description": "Explore ancient rock-cut Buddhist shrines featuring magnificent pillars and stupas.",
+      "whyVisit": "Explore ancient rock-cut Buddhist shrines featuring magnificent pillars and stupas.",
+      "importance": "These 2nd-century BC caves represent some of the finest examples of early Indian rock-cut architecture.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 99,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:43.516Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-bhaja-caves",
+      "name": "Bhaja Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.72777778,
+        "lng": 73.48194444
+      },
+      "description": "Discover intricate wood-equivalent rock architecture and ancient stupas.",
+      "whyVisit": "Discover intricate wood-equivalent rock architecture and ancient stupas.",
+      "importance": "A group of 22 rock-cut caves dating back to the 2nd century BC, significant for studying early Hinayana Buddhism.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 99,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:43.511Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-lohagad-fort",
+      "name": "Lohagad Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.70888889,
+        "lng": 73.47666667
+      },
+      "description": "Hike up to a historic hill fort offering panoramic views of the surrounding Sahyadri ranges.",
+      "whyVisit": "Hike up to a historic hill fort offering panoramic views of the surrounding Sahyadri ranges.",
+      "importance": "An iconic hill fort conquered by several dynasties including the Marathas and Mughals, holding immense historical value.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 98,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:43.543Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-bhushi-dam",
+      "name": "Bhushi Dam",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.72273889,
+        "lng": 73.39646111
+      },
+      "description": "Relax by the cascading water steps and enjoy the scenic reservoir atmosphere.",
+      "whyVisit": "Relax by the cascading water steps and enjoy the scenic reservoir atmosphere.",
+      "importance": "A popular masonry dam built on the Indrayani River, renowned for its picturesque overflow during and post-monsoon.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 98,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:43.608Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-lonavala-lake",
+      "name": "Lonavala Lake",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.74806,
+        "lng": 73.40722
+      },
+      "description": "Take a peaceful stroll along the scenic waterfront surrounded by nature.",
+      "whyVisit": "Take a peaceful stroll along the scenic waterfront surrounded by nature.",
+      "importance": "An important natural water body fed by the Indrayani River, providing a serene escape close to the town center.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 95,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:45.156Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-bedse-caves",
+      "name": "Bedse Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.7213372,
+        "lng": 73.5350224
+      },
+      "description": "Explore lesser-known, highly ornate Buddhist rock-cut caves featuring massive carved columns.",
+      "whyVisit": "Explore lesser-known, highly ornate Buddhist rock-cut caves featuring massive carved columns.",
+      "importance": "A stunning 1st-century BCE archaeological site showcasing exquisite early Indian architectural detailing.",
+      "isNearbyExcursion": true,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 96,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:48.771Z",
+        "reason": "Verified by osm_geocoding"
+      }
+    },
+    {
+      "id": "poi-visapur-fort",
+      "name": "Visapur Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.7247,
+        "lng": 73.4914
+      },
+      "description": "Trek through ruins and waterfalls along the ancient stone pathways of a hill fort.",
+      "whyVisit": "Trek through ruins and waterfalls along the ancient stone pathways of a hill fort.",
+      "importance": "Built by the first Peshwa of the Maratha Empire, this fort sits higher than Lohagad and has significant military history.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 97,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:30:49.104Z",
+        "reason": "Verified by wikipedia"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-10T17:30:49.133Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Lonavala"
+    ],
+    "aliases": [
+      "Lonavala"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

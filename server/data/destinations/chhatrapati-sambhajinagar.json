@@ -1,0 +1,74 @@
+{
+  "canonicalId": "chhatrapati-sambhajinagar",
+  "canonicalName": "Chhatrapati Sambhajinagar",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 19.877263,
+    "lng": 75.3390241
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-photon-W/1246827867",
+      "name": "Daulatabad Fort",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 19.9425936,
+        "lng": 75.2128587
+      },
+      "address": "Daulatabad, Chhatrapati Sambhajinagar, Maharashtra",
+      "city": "Daulatabad",
+      "district": "Chhatrapati Sambhajinagar",
+      "state": "Maharashtra",
+      "country": "India",
+      "description": "Real OpenStreetMap fort located near Daulatabad, Chhatrapati Sambhajinagar, Maharashtra.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/1246827867",
+      "score": 0.867,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T15:07:14.779Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q88667786",
+        "osmId": "W/1246827867"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.085,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T15:09:33.117Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Chhatrapati Sambhajinagar"
+    ],
+    "aliases": [
+      "Chhatrapati Sambhajinagar"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

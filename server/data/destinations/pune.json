@@ -1,0 +1,571 @@
+{
+  "canonicalId": "pune",
+  "canonicalName": "Pune",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.5204,
+    "lng": 73.8567
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-lal-mahal",
+      "name": "Lal Mahal",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5185056,
+        "lng": 73.8566732
+      },
+      "description": "Explore the reconstructed red-brick palace where Chhatrapati Shivaji Maharaj spent his childhood years.",
+      "whyVisit": "Explore the reconstructed red-brick palace where Chhatrapati Shivaji Maharaj spent his childhood.",
+      "importance": "Holds immense historical value as the residence of young Shivaji and the site of his famous encounter with Shaista Khan.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 10,
+      "openingHours": "Closed on ",
+      "score": 0.834,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:15:02.113Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.149,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-vishrambaug-wada",
+      "name": "Vishrambaug Wada",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.52027778,
+        "lng": 73.85666667
+      },
+      "description": "Vishrambaag Wada, a mansion situated at central Pune's Thorale Bajirao Road, was the residence of Peshwa Baji Rao II, the last Peshwa of Maratha confederacy, in early 19th century. The 20,000 sq.ft. wada presently houses a post office on its ground floor, a few other offices of the...",
+      "whyVisit": "Admire the exquisite teak wood carvings and traditional Maratha architecture of this historic mansion.",
+      "importance": "It serves as a splendid example of 19th-century Peshwa residential architecture, preserving old Pune's grandeur.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on ",
+      "score": 0.832,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:15:02.117Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.15,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q7936017"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vishram_Baug_Wada.jpg/960px-Vishram_Baug_Wada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "poi-dagadusheth-halwai-ganapati-temple",
+      "name": "Dagadusheth Halwai Ganapati Temple",
+      "category": "spiritual",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.51638889,
+        "lng": 73.85611111
+      },
+      "description": "The Dagadusheth Halwai Ganapati Temple is a Hindu temple dedicated to the Hindu god Ganesha (Ganapati) in the city of Pune, India. The temple is visited by over one hundred thousand devotees every year. A large number of devotees visit the temple during the annual ten-day public Ganeshotsav...",
+      "whyVisit": "Offer prayers to the highly revered, ornate idol of Lord Ganesha in the heart of Pune.",
+      "importance": "It is one of Maharashtra's most prominent and culturally celebrated Ganesha temples, drawing millions of devotees.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.83,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:15:02.115Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5208445"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dagdusheth_Ganpati_Temple_Decorated_during_Ganesh_Chaturti_September_2012_%281%29.JPG/960px-Dagdusheth_Ganpati_Temple_Decorated_during_Ganesh_Chaturti_September_2012_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "poi-pataleshwar-cave-temple",
+      "name": "Pataleshwar Cave Temple",
+      "category": "spiritual",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5269463,
+        "lng": 73.8498456
+      },
+      "description": "The Pataleshwar Caves, also referred to as the Panchaleshvara temple or Bhamburde Pandav cave temple, are an 8th-century rock-cut Hindu temple from the Rashtrakuta period located in Pune, Maharashtra, India. Dedicated to Shiva, it was a monumental monolithic excavation with a notable...",
+      "whyVisit": "Marvel at the 8th-century rock-cut cave temple dedicated to Lord Shiva, carved out of a single basalt rock.",
+      "importance": "It is an architectural marvel from the Rashtrakuta dynasty, holding profound spiritual and archaeological significance.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.828,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:15:02.121Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q7144204"
+      },
+      "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "poi-raja-dinkar-kelkar-museum",
+      "name": "Raja Dinkar Kelkar Museum",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.51083333,
+        "lng": 73.85444444
+      },
+      "description": "The Raja Dinkar Kelkar Museum is in Pune, Maharashtra, India. It contains the collection of Dr. Dinkar G. Kelkar (1896–1990), dedicated to the memory of his only son, Raja. The three-storey building houses various sculptures dating back to the 14th century. There are also ornaments...",
+      "whyVisit": "Discover a fascinating, eclectic collection of everyday artifacts, musical instruments, and royal relics collected by a single visionary.",
+      "importance": "It offers an intimate glimpse into the traditional lifestyle, art, and craftsmanship of Maharashtra and India.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 100,
+      "openingHours": "Closed on ",
+      "score": 0.827,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:15:02.119Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q1134736",
+        "osmId": "W/264281528"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Building_of_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg/960px-Building_of_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-shaniwar-wada",
+      "name": "Shaniwar Wada Fort Palace",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5196,
+        "lng": 73.8553
+      },
+      "description": "Shaniwar Wada is a historical fortification in the city of Pune, India. Built in 1732, it was the seat of the Peshwas of the Maratha Confederacy until 1818. The fort itself was largely destroyed in 1828 by an unexplained fire, but the surviving structures are now maintained as a tourist...",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Visit early before afternoon sun; read up on Peshwa Bajirao history."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:15:02.111Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q1351060"
+      },
+      "score": 0.811,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.149,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Walk through the historic 18th-century seat of the Peshwa rulers of the Maratha Empire.",
+      "importance": "It is an architectural icon of Maratha power, witnessing historic triumphs and a devastating fire."
+    },
+    {
+      "id": "osm-node-2289294092",
+      "name": "Kasba Ganpati",
+      "category": "place_of_worship",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5190304,
+        "lng": 73.8572406
+      },
+      "description": "The Kasba Ganapati refers to both a particular murti of the god Ganapati in Pune, India, as well as to the temple built around the murti. The Kasba Ganapati is the presiding deity (gramadevata) of Pune.\nKasba Ganpati is considered the first Manacha Ganpati, or most revered Ganpati...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasba_Ganapati",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kasba_Ganapati",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T09:20:35.109Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6374068",
+        "osmId": "node/2289294092"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KasbaganpatiMandir.JPG/960px-KasbaganpatiMandir.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.811,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.149,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-3836998960",
+      "name": "Belbag Mandir",
+      "category": "place_of_worship",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5156688,
+        "lng": 73.8556093
+      },
+      "description": "Notable place of worship landmark in Belbag Mandir",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/3836998960",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T09:20:35.110Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q98801445",
+        "osmId": "node/3836998960"
+      },
+      "score": 0.81,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2455119457",
+      "name": "Joshi's Museum of Miniature Railways",
+      "category": "museum",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5014117,
+        "lng": 73.822364
+      },
+      "description": "Real OpenStreetMap museum located near Pune, Pune City Subdistrict, Maharashtra.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "Mo-We,Fr 09:00-13:00,13:30-17:00; Th 09:00-13:00; Sa 09:00-16:00,17:00-20:00; Su 17:00-20:00",
+      "openingHoursVerified": true,
+      "accessibility": "Not wheelchair accessible",
+      "officialWebsite": "https://www.minirailways.com/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joshi's_Museum_of_Miniature_Railway",
+      "sourceUrl": "https://www.minirailways.com/",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T09:20:35.110Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q15229762",
+        "osmId": "node/2455119457"
+      },
+      "score": 0.805,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2694748954",
+      "name": "Rani Laxmibai",
+      "category": "memorial",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5225267,
+        "lng": 73.8482223
+      },
+      "description": "Notable memorial landmark in Rani Laxmibai",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre",
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T09:20:35.110Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q659396",
+        "osmId": "node/2694748954"
+      },
+      "score": 0.799,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-aga-khan-palace",
+      "name": "Aga Khan Palace & Gandhi Memorial",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5528,
+        "lng": 73.9015
+      },
+      "description": "Historic Italian-arch palace built in 1892, where Mahatma Gandhi and Kasturba Gandhi were interned during the Quit India movement.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1588083949404-c4f1ed1323b3?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Peaceful landscaped gardens ideal for contemplative walks."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:15:02.124Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.79,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.125,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Walk through the sprawling Italian arches and green lawns of this historic palace that houses Mahatma Gandhi's memoirs.",
+      "importance": "It is a central monument of the Indian independence movement, having served as a prison for Mahatma Gandhi during the Quit India movement.",
+      "crossRefs": {}
+    },
+    {
+      "id": "osm-node-675628669",
+      "name": "National War Memorial Southern Command",
+      "category": "memorial",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5230742,
+        "lng": 73.8896575
+      },
+      "description": "Notable memorial landmark in National War Memorial Southern Command",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_War_Memorial_Southern_Command",
+      "sourceUrl": "https://en.wikipedia.org/wiki/National_War_Memorial_Southern_Command",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T09:20:35.109Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6979343",
+        "osmId": "node/675628669"
+      },
+      "score": 0.788,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.135,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2966334799",
+      "name": "St. Patrick's Cathedral",
+      "category": "place_of_worship",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5088409,
+        "lng": 73.8982144
+      },
+      "description": "Notable place of worship landmark in St. Patrick's Cathedral",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Patrick's_Cathedral%2C_Pune",
+      "sourceUrl": "https://en.wikipedia.org/wiki/St._Patrick's_Cathedral%2C_Pune",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T09:20:35.110Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q7595055",
+        "osmId": "node/2966334799"
+      },
+      "score": 0.783,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.13,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-sinhagad-fort",
+      "name": "Sinhagad Fort",
+      "category": "adventure",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.3664,
+        "lng": 73.7558
+      },
+      "description": "Majestic Sahyadri mountain fortress renowned for the legendary battle led by Tanaji Malusare, with sweeping valley panoramas.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Savor hot pitla bhakri, thecha, and fresh matka dahi at the summit stalls."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.729,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.064,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "osmId": "N/2165009895"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:41.901Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Pune"
+    ],
+    "aliases": [
+      "Pune"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

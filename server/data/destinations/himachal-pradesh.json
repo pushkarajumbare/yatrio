@@ -1,0 +1,121 @@
+{
+  "canonicalId": "himachal-pradesh",
+  "canonicalName": "Himachal Pradesh",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Himachal Pradesh",
+  "coordinates": {
+    "lat": 31.9292352,
+    "lng": 77.1828462
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "nearby-hadimba-temple",
+      "name": "Hadimba Wooden Temple & Dhungri Forest (Manali)",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 32.2483,
+        "lng": 77.1805
+      },
+      "description": "Historic 1553 pagoda-style wooden temple dedicated to Hidimbi Devi, set amidst towering centuries-old deodar cedar forests. • 36 km (~53 mins drive from Himachal Pradesh)",
+      "whyVisit": "Historic 1553 pagoda-style wooden temple dedicated to Hidimbi Devi, set amidst towering centuries-old deodar cedar forests.",
+      "importance": "Worth-visiting nearby highlight in Manali (Himachal Pradesh), just 36 km from Himachal Pradesh.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 36,
+      "travelTimeFromHubText": "36 km (~53 mins drive from Himachal Pradesh)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Visit early in the morning for serene forest walks without crowds."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-12T06:26:17.040Z",
+        "reason": "Verified regional excursion (36 km from Himachal Pradesh)"
+      }
+    },
+    {
+      "id": "nearby-solang-valley",
+      "name": "Solang Valley Adventure Grounds (Manali)",
+      "category": "adventure",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 32.3166,
+        "lng": 77.1575
+      },
+      "description": "Vibrant valley offering paragliding, zorbing, quad biking, and skiing in winter, framed by snow-covered Himalayan glaciers. • 43 km (~65 mins drive from Himachal Pradesh)",
+      "whyVisit": "Vibrant valley offering paragliding, zorbing, quad biking, and skiing in winter, framed by snow-covered Himalayan glaciers.",
+      "importance": "Worth-visiting nearby highlight in Manali (Himachal Pradesh), just 43 km from Himachal Pradesh.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 43,
+      "travelTimeFromHubText": "43 km (~65 mins drive from Himachal Pradesh)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Confirm certified operators for tandem paragliding before booking."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-12T06:26:17.040Z",
+        "reason": "Verified regional excursion (43 km from Himachal Pradesh)"
+      }
+    },
+    {
+      "id": "wiki-near-27282254",
+      "name": "Joginder Nagar Valley",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 31.99,
+        "lng": 76.79
+      },
+      "description": "Joginder Nagar Valley also known as Bhangaal Valley or Bhangaal region is a valley in the Indian state of Himachal Pradesh. The valley contains the town of Joginder Nagar, Bir-Billing, Chauntra and various other hill resorts surrounded by mountains on all sides... (38 km (~57 mins drive))",
+      "whyVisit": "Joginder Nagar Valley also known as Bhangaal Valley or Bhangaal region is a valley in the Indian state of Himachal Pradesh. The valley contains the town of Joginder Nagar, Bir-Billing, Chauntra and various other hill resorts surrounded by mountains on all sides...",
+      "importance": "Notable regional landmark located 38 km (~57 mins drive) from Himachal Pradesh.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 38,
+      "travelTimeFromHubText": "38 km (~57 mins drive)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 82,
+      "tips": [
+        "Travel distance: 38 km (~57 mins drive) from Himachal Pradesh."
+      ],
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.9,
+        "retrievedAt": "2026-12-12T06:26:17.822Z",
+        "reason": "Verified nearby Wikipedia landmark (38 km away)",
+        "externalUrl": "https://en.wikipedia.org/?curid=27282254"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-12T06:26:17.824Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Himachal Pradesh"
+    ],
+    "aliases": [
+      "Himachal Pradesh"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

@@ -1,0 +1,193 @@
+{
+  "canonicalId": "satara",
+  "canonicalName": "Satara",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 17.6361289,
+    "lng": 74.2982781
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-satara-museum",
+      "name": "Satara Museum",
+      "category": "Museum",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.6942439,
+        "lng": 74.0043915
+      },
+      "description": "Visitors will explore a rich collection of ancient weapons, coins, textiles, and historical manuscripts detailing regional history.",
+      "whyVisit": "Visitors will explore a rich collection of ancient weapons, coins, textiles, and historical manuscripts detailing regional history.",
+      "importance": "It acts as a primary repository for artifacts from the Maratha era, educating visitors on the socio-cultural evolution of the region.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 32,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on Monday",
+      "score": 92,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:08.546Z",
+        "reason": "Verified by osm_geocoding"
+      }
+    },
+    {
+      "id": "poi-kas-plateau",
+      "name": "Kas Plateau",
+      "category": "Nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.72,
+        "lng": 73.82277778
+      },
+      "description": "Visitors will witness breathtaking biodiversity and scenic landscapes designated as a UNESCO World Heritage site for its seasonal flora.",
+      "whyVisit": "Visitors will witness breathtaking biodiversity and scenic landscapes designated as a UNESCO World Heritage site for its seasonal flora.",
+      "importance": "Known as the Valley of Flowers of Maharashtra, it hosts thousands of endemic plant and flower species found nowhere else.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 51,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 150,
+      "openingHours": "Closed on ",
+      "score": 99,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:08.745Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-thoseghar-waterfall",
+      "name": "Thoseghar Waterfall",
+      "category": "Nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.59662222,
+        "lng": 73.84582778
+      },
+      "description": "Visitors will experience a mesmerizing series of cascading waterfalls surrounded by lush green valleys and dramatic gorges.",
+      "whyVisit": "Visitors will experience a mesmerizing series of cascading waterfalls surrounded by lush green valleys and dramatic gorges.",
+      "importance": "It is one of the highest and most scenic waterfall series in Maharashtra, representing the pristine natural beauty of the Western Ghats.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 48,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 30,
+      "openingHours": "Closed on ",
+      "score": 98,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:10.692Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-sajjangad-fort",
+      "name": "Sajjangad Fort",
+      "category": "Fort",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.64956298,
+        "lng": 73.91216813
+      },
+      "description": "Visitors can experience a tranquil spiritual ambiance coupled with sweeping views of the Urmodi river basin.",
+      "whyVisit": "Visitors can experience a tranquil spiritual ambiance coupled with sweeping views of the Urmodi river basin.",
+      "importance": "It is the final resting place of the revered 17th-century Maharashtrian saint Ramdas Swami, holding immense spiritual significance.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 41,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 97,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:09.972Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-pratapgad-fort",
+      "name": "Pratapgad Fort",
+      "category": "Fort",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.936224,
+        "lng": 73.577607
+      },
+      "description": "Visitors will step back in time exploring massive bastions, historical war memorials, and breathtaking mountain vistas.",
+      "whyVisit": "Visitors will step back in time exploring massive bastions, historical war memorials, and breathtaking mountain vistas.",
+      "importance": "Site of the historic battle between Chhatrapati Shivaji Maharaj and Afzal Khan, serving as a pillar of Maratha military architecture.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 83,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 98,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:10.732Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-kaas-lake",
+      "name": "Kaas Lake",
+      "category": "Lakes",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.7226007,
+        "lng": 73.8083171
+      },
+      "description": "Visitors can enjoy serene waterside views and peaceful moments surrounded by dense forests near the plateau.",
+      "whyVisit": "Visitors can enjoy serene waterside views and peaceful moments surrounded by dense forests near the plateau.",
+      "importance": "It serves as a crucial water reservoir for the region while providing an undisturbed ecological habitat for local birdlife.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 53,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 94,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:55:09.731Z",
+        "reason": "Verified by osm_geocoding"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-15T12:55:10.732Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Satara"
+    ],
+    "aliases": [
+      "Satara"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

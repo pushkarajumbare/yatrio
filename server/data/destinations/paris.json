@@ -1,0 +1,299 @@
+{
+  "canonicalId": "paris",
+  "canonicalName": "Paris",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Île-de-France",
+  "coordinates": {
+    "lat": 48.8566,
+    "lng": 2.3522
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-cath-drale-notre-dame-de-paris",
+      "name": "Cathédrale Notre-Dame de Paris",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.85305556,
+        "lng": 2.35
+      },
+      "description": "Visitors can admire the stunning French Gothic architecture and soaring flying buttresses of this renowned cathedral.",
+      "whyVisit": "Visitors can admire the exquisite French Gothic architectural details, soaring spires, and stunning rose windows.",
+      "importance": "It stands as a medieval masterpiece of faith and architectural triumph at the historical heart of Paris.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.833,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.871Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-sainte-chapelle",
+      "name": "Sainte-Chapelle",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.85527778,
+        "lng": 2.345
+      },
+      "description": "Visitors will be mesmerized by the towering 13th-century stained glass windows depicting over a thousand biblical scenes.",
+      "whyVisit": "Visitors will be mesmerized by the towering stained-glass windows depicting over a thousand biblical scenes in glowing light.",
+      "importance": "It is considered among the highest achievements of Rayonnant Gothic architecture and medieval royal piety.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 11.5,
+      "openingHours": "Closed on ",
+      "score": 0.833,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.879Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-panth-on",
+      "name": "Panthéon",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.84611111,
+        "lng": 2.34583333
+      },
+      "description": "Explore the grand neoclassical crypts holding the tombs of France's most illustrious citizens, including Voltaire and Marie Curie.",
+      "whyVisit": "Marvel at Foucault's pendulum demonstrating earth's rotation beneath a grand neoclassical dome and crypts of famous figures.",
+      "importance": "It serves as the final resting place for France's most illustrious citizens, including Voltaire, Rousseau, and Marie Curie.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 75,
+      "entryFeeINR": 11.5,
+      "openingHours": "Closed on ",
+      "score": 0.83,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.892Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-mus-e-d-orsay",
+      "name": "Musée d'Orsay",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.859972,
+        "lng": 2.326527
+      },
+      "description": "Art enthusiasts can view the world's finest collection of Impressionist and Post-Impressionist masterpieces inside a stunning former railway station.",
+      "whyVisit": "Art lovers can enjoy the world's finest collection of Impressionist and Post-Impressionist masterpieces inside a grand former railway station.",
+      "importance": "It houses critical works by Monet, Van Gogh, and Renoir, bridging the gap between classical and modern art.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 16,
+      "openingHours": "Closed on Monday",
+      "score": 0.827,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.876Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.142,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-palais-garnier--op-ra-national-de-paris-",
+      "name": "Palais Garnier (Opéra National de Paris)",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.87194444,
+        "lng": 2.33166667
+      },
+      "description": "Visitors can tour the opulent grand foyer and auditorium adorned with velvet, gold leaf, and Chagall ceiling paintings.",
+      "whyVisit": "Explore opulent gold-leaf foyers, grand marble staircases, and the magnificent Chagall-painted auditorium ceiling.",
+      "importance": "It is an architectural masterpiece of 19th-century Neo-Baroque design and the setting for The Phantom of the Opera.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 15,
+      "openingHours": "Closed on ",
+      "score": 0.825,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.886Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-montmartre---sacr--c-ur",
+      "name": "Montmartre & Sacré-Cœur",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 48.88694444,
+        "lng": 2.34111111
+      },
+      "description": "Wander through charming hilltop artist alleys and enjoy sweeping views from the basilica steps.",
+      "whyVisit": "Wander through charming hilltop cobbled streets, view street artists, and take in stunning views from the white-domed basilica.",
+      "importance": "Montmartre remains the historic Bohemian artistic haven of Paris, anchoring spiritual devotion at its highest point.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.82,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.881Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.135,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-mus-e-du-louvre",
+      "name": "Musée du Louvre",
+      "category": "culture",
+      "coordinates": {
+        "lat": 48.8606,
+        "lng": 2.3376
+      },
+      "description": "The world’s largest art museum housed in the historic royal palace, home to the Mona Lisa, Venus de Milo, and Winged Victory of Samothrace.",
+      "whyVisit": "Visitors can experience world-class art masterpieces like the Mona Lisa and explore a breathtaking former royal palace.",
+      "importance": "It is the world's largest art museum and a historic monument carrying centuries of French monarchy and cultural heritage.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 22,
+      "score": 0.81,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.864Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-eiffel-tower---champ-de-mars",
+      "name": "Eiffel Tower & Champ de Mars",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 48.8584,
+        "lng": 2.2945
+      },
+      "description": "Gustave Eiffel’s 330-metre wrought-iron lattice masterpiece, offering sweeping views over Paris and dazzling evening illuminations on the hour.",
+      "whyVisit": "Travelers can ascend the wrought-iron lattice tower for sweeping panoramic views of the entire Parisian cityscape.",
+      "importance": "It is the definitive global icon of France, built for the 1889 World's Fair and engineering marvel of the 19th century.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 29.4,
+      "score": 0.797,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-13T07:10:53.866Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T11:35:45.100Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Paris"
+    ],
+    "aliases": [
+      "Paris"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

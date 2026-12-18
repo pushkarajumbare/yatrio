@@ -1,0 +1,394 @@
+{
+  "canonicalId": "matheran",
+  "canonicalName": "Matheran",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.9902,
+    "lng": 73.27
+  },
+  "verifiedPlaces": [
+    {
+      "id": "curated-charlotte-lake",
+      "name": "Charlotte Lake",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.983,
+        "lng": 73.2685
+      },
+      "description": "The prime freshwater lake and reservoir of Matheran, nestled within forested hills with the ancient Pisarnath Temple on its left bank.",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Visit in the early morning for peaceful reflections and birdsong. Swimming is prohibited."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.504Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.932,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.147,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Stroll around a serene, picturesque water reservoir surrounded by dense greenery and ancient trees.",
+      "importance": "The primary freshwater source for the entire vehicle-free hill station of Matheran.",
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-echo-point",
+      "name": "Echo Point",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.9835,
+        "lng": 73.2715
+      },
+      "description": "Renowned acoustic viewpoint where shouts resonate cleanly across the curved canyon amphitheatre; popular for waterfalls during monsoon.",
+      "estimatedDurationMinutes": 30,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Call out your name across the ravine to experience the natural multi-stage echo."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.511Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.932,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.147,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Shout your name across the verdant valley and listen to your voice reverberate clearly.",
+      "importance": "A classic natural acoustic phenomenon offering dramatic drop-off views of rushing waterfalls in monsoon and lush valleys.",
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-monkey-point",
+      "name": "Monkey Point",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.995,
+        "lng": 73.274
+      },
+      "description": "Scenic northern viewpoint named after the abundant local bonnet macaque troops, overlooking sheer rock amphitheaters.",
+      "estimatedDurationMinutes": 30,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Keep snacks, caps, and water bottles inside your backpack."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.527Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.932,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.147,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Observe troupes of playful bonnet macaques swinging through trees while overlooking deep cliff gorges.",
+      "importance": "A popular tourist staging post famous for its resident wildlife population and acoustic echo characteristics.",
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-porcupine-point",
+      "name": "Porcupine Point (Sunset Point)",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.993,
+        "lng": 73.257
+      },
+      "description": "Shaped like the quills of a porcupine, this promontory is Matheran’s premier sunset overlook, gazing west towards Prabalgad fort.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Arrive 45 minutes before sunset to secure a rock ledge seat facing west."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.522Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.929,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.144,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Witness a breathtaking, unobstructed Western Ghats sunset painting the sky in fiery hues.",
+      "importance": "The definitive vantage point in Matheran for evening sunsets and views over the distant Prabalgad fort.",
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-louisa-point",
+      "name": "Louisa Point",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.9808,
+        "lng": 73.2562
+      },
+      "description": "Dramatic clifftop vantage point delivering unmatched panoramic views of the ruined Prabalmachi plateau, Kalavantin Durg pinnacle, and sweeping valley plains.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Offers clear sightlines of Kalavantin Durg and Vishalgad on clear winter evenings."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.516Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.927,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.142,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Gaze across deep ravines at the majestic ruins of historic Prabalgad and Irshalgad forts.",
+      "importance": "One of Matheran's finest double-tiered viewpoints providing unmatched panoramas of the Sahyadri ranges.",
+      "crossRefs": {}
+    },
+    {
+      "id": "poi-one-tree-hill-point",
+      "name": "One Tree Hill Point",
+      "category": "nature",
+      "coordinates": {
+        "lat": 18.971,
+        "lng": 73.268
+      },
+      "description": "Southern tip of Matheran plateau distinguished by a solitary Jambhul tree standing atop an isolated pinnacle crest.",
+      "whyVisit": "Hike down a tranquil, less-frequented ridge leading to a solitary tree perched dramatically on a cliff edge.",
+      "importance": "A unique geological and botanical landmark that rewards hikers with complete solitude and deep gorge perspectives.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "score": 0.926,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.532Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-panorama-point",
+      "name": "Panorama Point",
+      "category": "nature",
+      "coordinates": {
+        "lat": 19.015,
+        "lng": 73.276
+      },
+      "description": "The northernmost cliff of Matheran hill, celebrated as the \"Sunrise Point\" providing a 360-degree panorama of the Sahyadri range and Ulhas river valley.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Approximately 5 km north of Matheran bazaar; start walking before dawn with a flashlight or hire a horse."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.525Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.923,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.138,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Enjoy a 360-degree sunrise panorama that covers wide expanses of green valleys and distant plains.",
+      "importance": "Known locally as 'Morning Point', it offers the most comprehensive uninterrupted horizon vista in the hill station.",
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-matheran-railway-station",
+      "name": "Matheran Heritage Railway Station",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 18.988,
+        "lng": 73.2695
+      },
+      "description": "Charming 1907 heritage terminus station of the UNESCO-tentative Matheran Hill Railway narrow-gauge toy train.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Purchase shuttle toy train tickets between Aman Lodge and Matheran station at the heritage counter."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.499Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.814,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.149,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q463662"
+      },
+      "whyVisit": "Experience a journey on the historic narrow-gauge toy train winding through Western Ghats forests.",
+      "importance": "A UNESCO World Heritage tentative site showcasing British-era mountain railway engineering dating to 1907."
+    },
+    {
+      "id": "curated-pisarnath-mandir",
+      "name": "Pisharnath Mahadev Mandir",
+      "category": "spiritual",
+      "coordinates": {
+        "lat": 18.982,
+        "lng": 73.269
+      },
+      "description": "Historic Shiva temple located beside Charlotte Lake, revered as the ancestral guardian deity (Gramdevata) of the Matheran plateau.",
+      "estimatedDurationMinutes": 30,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Remove footwear before entering the stone courtyard; traditional bell rings beside the lake."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T17:52:58.509Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.811,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Offer prayers at an old, sacred Hindu temple nestled right by the banks of Charlotte Lake.",
+      "importance": "The oldest and most revered shrine in Matheran, dedicated to Lord Shiva, deeply tied to local folklore.",
+      "crossRefs": {
+        "wikidataQid": "Q7198305"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:44.131Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Matheran"
+    ],
+    "aliases": [
+      "Matheran"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

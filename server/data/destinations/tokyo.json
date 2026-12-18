@@ -1,0 +1,267 @@
+{
+  "canonicalId": "tokyo",
+  "canonicalName": "Tokyo",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Kanto",
+  "coordinates": {
+    "lat": 35.6762,
+    "lng": 139.6503
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-hamarikyu-gardens",
+      "name": "Hamarikyu Gardens",
+      "category": "culture",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.6642262,
+        "lng": 139.7640453
+      },
+      "description": "Stroll through a traditional Edo-period landscape garden featuring tidal seawater ponds and teahouses.",
+      "whyVisit": "Guests can enjoy a peaceful traditional landscape garden featuring tidal seawater ponds and a teahouse amidst surrounding skyscrapers.",
+      "importance": "This surviving feudal lord's villa offers a window into Edo-period aesthetic design and landscape engineering.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 75,
+      "entryFeeINR": 300,
+      "openingHours": "Closed on ",
+      "score": 0.911,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.257Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-meiji-era-architectural-museum-open-air-museum",
+      "name": "Meiji-era Architectural Museum Open-Air Museum",
+      "category": "culture",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.7099,
+        "lng": 139.5434
+      },
+      "description": "Walk through relocated historical Japanese buildings spanning from the Meiji period onward in a leafy park setting.",
+      "whyVisit": "History enthusiasts can step back in time by walking through meticulously relocated and preserved historic buildings from the Meiji and Showa eras.",
+      "importance": "It acts as an invaluable architectural archive preserving buildings that would otherwise have been lost to modern urban development.",
+      "isNearbyExcursion": true,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 400,
+      "openingHours": "Closed on Monday",
+      "score": 0.911,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.260Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-tokyo-national-museum",
+      "name": "Tokyo National Museum",
+      "category": "culture",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.7189,
+        "lng": 139.7764
+      },
+      "description": "Explore comprehensive collections of Japanese art, samurai armor, antiquities, and archaeological treasures.",
+      "whyVisit": "Art lovers and history enthusiasts can marvel at the world's largest collection of Japanese art and archaeological artifacts.",
+      "importance": "Established in 1872, it is Japan's oldest and most prestigious national museum, preserving the nation's finest cultural treasures.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 1000,
+      "openingHours": "Closed on Monday",
+      "score": 0.902,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.225Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.097,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-meiji-jingu-shrine",
+      "name": "Meiji Jingu Shrine",
+      "category": "spiritual",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.67611111,
+        "lng": 139.69916667
+      },
+      "description": "Walk through a towering wooden torii gate into a tranquil forest right beside the bustling metropolis.",
+      "whyVisit": "Strollers can escape the urban rush through a tranquil, towering cypress forest leading to a serene imperial sanctuary.",
+      "importance": "Dedicated to the deified spirits of Emperor Meiji and Empress Shoken, it marks the pivotal modernization of Japan in the early 20th century.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.816,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.245Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.131,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-zojoji-temple",
+      "name": "Zojoji Temple",
+      "category": "spiritual",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.6572377,
+        "lng": 139.7502047
+      },
+      "description": "View ancient temple gates and hundreds of Jizo statues framed dramatically against the soaring Tokyo Tower.",
+      "whyVisit": "Visitors can contrast centuries-old wooden temple architecture with the striking modern silhouette of Tokyo Tower rising directly behind it.",
+      "importance": "As the main family temple of the Tokugawa shogunate, it holds profound historical weight in Japan's feudal governance.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.795,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.255Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.11,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-kanda-myojin-shrine",
+      "name": "Kanda Myojin Shrine",
+      "category": "spiritual",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 35.70194444,
+        "lng": 139.76777778
+      },
+      "description": "Admire vermilion shrine architecture blending seamlessly with modern tech culture blessings in Akihabara.",
+      "whyVisit": "Visitors can witness a fascinating blend of ancient Shinto tradition and modern pop culture blessings in the heart of the electronics district.",
+      "importance": "Dating back to 730 AD, it holds immense historical importance as a protector shrine for Edo and modern Tokyo alike.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.788,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.243Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.103,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-senso-ji-temple---nakamise-dori",
+      "name": "Senso-ji Temple & Nakamise-dori",
+      "category": "spiritual",
+      "coordinates": {
+        "lat": 35.7148,
+        "lng": 139.7967
+      },
+      "description": "Tokyo’s oldest Buddhist temple founded in 645 AD in Asakusa, preceded by the grand Kaminarimon Thunder Gate and traditional snack stalls.",
+      "whyVisit": "Visitors can experience Tokyo's oldest Buddhist temple while browsing traditional souvenir stalls along the historic Nakamise-dori approach.",
+      "importance": "Founded in 645 AD, it is deeply significant as Tokyo's spiritual heart and a resilient symbol of cultural heritage through centuries of urban transformation.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "score": 0.755,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:56.219Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.09,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T17:10:04.471Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Tokyo"
+    ],
+    "aliases": [
+      "Tokyo"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

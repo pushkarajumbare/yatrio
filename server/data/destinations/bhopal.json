@@ -1,0 +1,98 @@
+{
+  "canonicalId": "bhopal",
+  "canonicalName": "Bhopal",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 23.2599,
+    "lng": 77.4126
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-bhojeshwar-temple",
+      "name": "Bhojeshwar Temple",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 23.1003,
+        "lng": 77.5797
+      },
+      "description": "Admire the massive 7.5-foot-tall Shiva lingam carved from a single monolith inside an incomplete 11th-century architectural marvel.",
+      "whyVisit": "Travelers can marvel at one of the tallest monolithic Shiva lingas in the world housed inside an exquisitely carved 11th-century temple.",
+      "importance": "Built by the legendary Paramara king Bhoja, it is an architectural masterpiece renowned for its incomplete cyclopean stone dome.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 25,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 0.849,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:11:46.916Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.044,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-tribal-museum-bhopal",
+      "name": "Tribal Museum Bhopal",
+      "category": "cultural",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 23.2589,
+        "lng": 77.4125
+      },
+      "description": "Immerse yourself in the vibrant heritage, lifestyles, art, and folklore of Madhya Pradesh's diverse indigenous communities through immersive galleries.",
+      "whyVisit": "Visitors experience immersive, colorful galleries showcasing the indigenous lifestyles, art, rituals, and mythology of Madhya Pradesh tribes.",
+      "importance": "It acts as a vibrant anthropological repository preserving and honoring the rich cultural heritage of the state's tribal communities.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on Monday",
+      "score": 0.835,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:11:46.018Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.15,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T17:00:28.921Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Bhopal"
+    ],
+    "aliases": [
+      "Bhopal"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

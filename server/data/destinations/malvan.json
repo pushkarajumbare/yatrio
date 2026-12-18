@@ -1,0 +1,170 @@
+{
+  "canonicalId": "malvan",
+  "canonicalName": "Malvan",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 16.06064,
+    "lng": 73.4669499
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-rock-garden-malvan",
+      "name": "Rock Garden Malvan",
+      "category": "Outdoor",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 16.0667,
+        "lng": 73.466698
+      },
+      "description": "Visitors enjoy serene sunset views over crashing waves against naturally sculpted rocky formations.",
+      "whyVisit": "Stroll along the rocky coast to watch roaring waves crash against natural basalt formations and enjoy peaceful sunset views.",
+      "importance": "A well-maintained scenic coastline spot near Arvaldeo that showcases the rugged geomorphology of the Konkan coast.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 10,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-10T17:05:35.231Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-malvan-marine-sanctuary",
+      "name": "Malvan Marine Sanctuary",
+      "category": "Adventure",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 16.0667,
+        "lng": 73.466698
+      },
+      "description": "Tourists can go scuba diving or snorkeling to explore vibrant coral reefs and diverse marine life in clear Arabian Sea waters.",
+      "whyVisit": "Dive into clear Arabian Sea waters to witness vibrant coral reefs and diverse marine life through snorkeling and scuba diving.",
+      "importance": "Established to protect rare marine biodiversity and coral ecosystems along the Maharashtrian coastline.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 1000,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-10T17:05:35.234Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-kunkeshwar-temple",
+      "name": "Kunkeshwar Temple",
+      "category": "Temples",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 16.3533,
+        "lng": 73.3444
+      },
+      "description": "Admire the gorgeous beachside architecture of this 12th-century Shiva temple perched dramatically on a rocky cliff.",
+      "whyVisit": "Admire the gorgeous beachside architecture of this 12th-century Shiva temple perched dramatically on a rocky cliff.",
+      "importance": "A legendary pilgrimage center often referred to as the 'Kashi of South Konkan', drawing thousands of devotees.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 35,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 92,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-10T17:05:38.197Z",
+        "reason": "Verified by wikipedia"
+      }
+    },
+    {
+      "id": "nearby-fort-aguada",
+      "name": "Fort Aguada & Lighthouse (Goa)",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 15.4924,
+        "lng": 73.7737
+      },
+      "description": "17th-century Portuguese fort standing on Sinquerim Beach overlooking the Arabian Sea, originally built to defend against Dutch and Marathas. • 71 km (~107 mins drive from Malvan)",
+      "whyVisit": "17th-century Portuguese fort standing on Sinquerim Beach overlooking the Arabian Sea, originally built to defend against Dutch and Marathas.",
+      "importance": "Worth-visiting nearby highlight in Goa (Goa), just 71 km from Malvan.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 71,
+      "travelTimeFromHubText": "71 km (~107 mins drive from Malvan)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Visit upper fort for sweeping sea views; carry drinking water and sun protection."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-09T16:37:25.954Z",
+        "reason": "Verified regional excursion (71 km from Malvan)"
+      }
+    },
+    {
+      "id": "nearby-basilica-of-bom-jesus",
+      "name": "Basilica of Bom Jesus (Old Goa) (Goa)",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 15.5009,
+        "lng": 73.9116
+      },
+      "description": "UNESCO World Heritage Roman Catholic basilica holding the mortal remains of St. Francis Xavier, an architectural marvel of baroque style. • 78 km (~117 mins drive from Malvan)",
+      "whyVisit": "UNESCO World Heritage Roman Catholic basilica holding the mortal remains of St. Francis Xavier, an architectural marvel of baroque style.",
+      "importance": "Worth-visiting nearby highlight in Goa (Goa), just 78 km from Malvan.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 78,
+      "travelTimeFromHubText": "78 km (~117 mins drive from Malvan)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Maintain church silence and respectful dress codes."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-09T17:22:02.874Z",
+        "reason": "Verified regional excursion (78 km from Malvan)"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-10T17:05:47.780Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Malvan"
+    ],
+    "aliases": [
+      "Malvan"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

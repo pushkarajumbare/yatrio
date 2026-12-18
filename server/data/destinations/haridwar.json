@@ -1,0 +1,237 @@
+{
+  "canonicalId": "haridwar",
+  "canonicalName": "Haridwar",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Uttarakhand",
+  "coordinates": {
+    "lat": 29.9384473,
+    "lng": 78.1452985
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-har-ki-pauri",
+      "name": "Har Ki Pauri",
+      "category": "Temple",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 29.95666667,
+        "lng": 78.17083333
+      },
+      "description": "Experience the world-famous Ganga Aarti at Brahmakund, where a multitude of floating lamps create a mesmerizing spiritual ambiance.",
+      "whyVisit": "Experience the world-famous Ganga Aarti at Brahmakund, where a multitude of floating lamps create a mesmerizing spiritual ambiance.",
+      "importance": "Most sacred ghat in Haridwar, believed to be the spot where drops of Amrit fell from the celestial pitcher.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:16.899Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-mansa-devi-temple",
+      "name": "Mansa Devi Temple",
+      "category": "Temple",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 29.95805556,
+        "lng": 78.16472222
+      },
+      "description": "Ride the ropeway or trek up the Bilwa Parvat for panoramic views of Haridwar and the Ganges while seeking blessings from the wish-fulfilling goddess.",
+      "whyVisit": "Ride the ropeway or trek up the Bilwa Parvat for panoramic views of Haridwar and the Ganges while seeking blessings from the wish-fulfilling goddess.",
+      "importance": "One of the Siddha Peethas, highly revered for granting the earnest wishes of sincere devotees.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 150,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:18.208Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-daksheswar-mahadev-temple",
+      "name": "Daksheswar Mahadev Temple",
+      "category": "Temple",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 29.92186667,
+        "lng": 78.14584444
+      },
+      "description": "Explore the ancient temple site associated with Hindu mythology and Daksha Prajapati's yagna.",
+      "whyVisit": "Explore the ancient temple site associated with Hindu mythology and Daksha Prajapati's yagna.",
+      "importance": "Significant ancient shrine located in Kankhal, marking the legendary spot of King Daksha's grand sacrifice.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:20.789Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-maya-devi-temple",
+      "name": "Maya Devi Temple",
+      "category": "Temple",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 29.95,
+        "lng": 78.16194444
+      },
+      "description": "Pay homage to the presiding deity of Haridwar and experience deep spiritual peace in this ancient shrine.",
+      "whyVisit": "Pay homage to the presiding deity of Haridwar and experience deep spiritual peace in this ancient shrine.",
+      "importance": "One of the ancient Siddh Peethas, foundational to the holy identity and naming of Haridwar.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:22.374Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-gurukul-kangri-university",
+      "name": "Gurukul Kangri University",
+      "category": "Heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 29.92166667,
+        "lng": 78.1275
+      },
+      "description": "Explore the campus museum housing rare archaeological finds, ancient coins, and historical manuscripts.",
+      "whyVisit": "Explore the campus museum housing rare archaeological finds, ancient coins, and historical manuscripts.",
+      "importance": "Pioneering institution established in 1902 embodying Swami Shraddhanand's vision of traditional Vedic education combined with modern sciences.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on Sunday",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:24.140Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-the-beatles-ashram",
+      "name": "The Beatles Ashram",
+      "category": "Heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 30.109745,
+        "lng": 78.312774
+      },
+      "description": "Wander through the graffiti-covered meditation domes where the legendary rock band stayed to study Transcendental Meditation.",
+      "whyVisit": "Wander through the graffiti-covered meditation domes where the legendary rock band stayed to study Transcendental Meditation.",
+      "importance": "A unique intersection of spiritual heritage and global pop-culture history situated right at the edge of Rajaji National Park.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 25,
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 150,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:25.382Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-rajaji-national-park",
+      "name": "Rajaji National Park",
+      "category": "Nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 30.05805556,
+        "lng": 78.17277778
+      },
+      "description": "Embark on an exciting wildlife safari through dense sal forests rich in elephants, leopards, and diverse bird species.",
+      "whyVisit": "Embark on an exciting wildlife safari through dense sal forests rich in elephants, leopards, and diverse bird species.",
+      "importance": "A major protected wildlife sanctuary spanning the Shivalik ranges, crucial for elephant and tiger conservation.",
+      "isNearbyExcursion": false,
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 1500,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-08T13:52:27.745Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "nearby-beatles-ashram",
+      "name": "The Beatles Ashram (Chaurasi Kutia) (Rishikesh)",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 30.1147,
+        "lng": 78.3129
+      },
+      "description": "Former Maharishi Mahesh Yogi ashram where the Beatles stayed in 1968, adorned with graffiti art and meditation domes in Rajaji National Park. • 25 km (~38 mins drive from Haridwar)",
+      "whyVisit": "Former Maharishi Mahesh Yogi ashram where the Beatles stayed in 1968, adorned with graffiti art and meditation domes in Rajaji National Park.",
+      "importance": "Worth-visiting nearby highlight in Rishikesh (Uttarakhand), just 25 km from Haridwar.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 25,
+      "travelTimeFromHubText": "25 km (~38 mins drive from Haridwar)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Carry your camera for magnificent mural artwork and meditative forest atmosphere."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-08T13:52:27.751Z",
+        "reason": "Verified regional excursion (25 km from Haridwar)"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-08T13:52:27.753Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Haridwar"
+    ],
+    "aliases": [
+      "Haridwar"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

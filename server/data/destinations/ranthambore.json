@@ -1,0 +1,104 @@
+{
+  "canonicalId": "ranthambore",
+  "canonicalName": "Ranthambore",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 26.0173,
+    "lng": 76.5026
+  },
+  "archetype": "wildlife_nature",
+  "verifiedPlaces": [
+    {
+      "id": "osm-relation-3494941",
+      "name": "Ranthambhore National Park",
+      "category": "nature_reserve",
+      "archetype": "wildlife_nature",
+      "coordinates": {
+        "lat": 26.0310625,
+        "lng": 76.4843747
+      },
+      "description": "Ranthambore National Park is a national park in the Indian state of Rajasthan with an area of 1,334 km2 (515 sq mi). It is bounded to the north by the Banas River and to the south by the Chambal River. It is named after the historic Ranthambore Fort, which lies within its boundaries...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/relation/3494941",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:46.644Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q1466242",
+        "osmId": "relation/3494941"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ranthambore_National_Park.JPG/960px-Ranthambore_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.802,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-way-682779631",
+      "name": "Sawai Man Singh WLS",
+      "category": "nature_reserve",
+      "archetype": "wildlife_nature",
+      "coordinates": {
+        "lat": 25.8732227,
+        "lng": 76.3850212
+      },
+      "district": "Sawai Madhopur",
+      "description": "Notable nature reserve landmark in Sawai Man Singh WLS",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sawai_Man_Singh_Wildlife_Sanctuary",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sawai_Man_Singh_Wildlife_Sanctuary",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T12:32:46.644Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "way/682779631",
+        "wikidataQid": "Q134610692"
+      },
+      "score": 0.718,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.065,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:09.272Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Ranthambore"
+    ],
+    "aliases": [
+      "Ranthambore"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

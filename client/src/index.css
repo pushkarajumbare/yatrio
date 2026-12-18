@@ -1,0 +1,392 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* =========================================================================
+     YATRIO — CINEMATIC LUXURY PALETTE (LIGHT MODE)
+     Warm Silk Alabaster canvas + Ivory elevated cards + Deep Jade & Terracotta
+     ========================================================================= */
+  --bg: 248 245 238;            /* #F8F5EE Warm Silk Alabaster */
+  --cream: 241 235 223;         /* #F1EBDF Champagne Linen Section */
+  --surface: 255 254 250;       /* #FFFEFA Porcelain Ivory Card */
+  --surface-2: 242 238 228;     /* #F2EEE4 Warm Limestone Surface */
+  --surface-3: 232 225 212;     /* #E8E1D4 Soft Parchment Hover */
+
+  --border: 218 210 194;        /* #DAD2C2 Warm Hairline Border */
+  --border-strong: 178 166 144; /* #B2A690 Strong Border */
+  --border-subtle: 234 228 216; /* #EAE4D8 Soft Subtle Rule */
+
+  --text: 18 33 28;             /* #12211C Deep Forest Obsidian Ink */
+  --text-2: 54 72 65;           /* #364841 Rich Espresso Slate */
+  --text-3: 88 106 99;          /* #586A63 Accessible Olive Slate */
+  --text-secondary: 54 72 65;
+  --text-muted: 88 106 99;
+
+  --forest: 12 46 37;           /* #0C2E25 Deep Obsidian Pine */
+  --emerald: 13 118 88;         /* #0D7658 Signature Emerald Jewel */
+  --tropical: 14 138 124;       /* #0E8A7C Aegean Lagoon Teal */
+  --sky: 29 114 184;            /* #1D72B8 Mediterranean Sapphire */
+  --sunset: 196 84 42;          /* #C4542A Burnished Terracotta */
+  --golden: 184 126 16;         /* #B87E10 Champagne Gold */
+  --coral: 210 74 68;           /* #D24A44 Warm Hibiscus Coral */
+
+  --primary: 13 118 88;         /* #0D7658 Deep Botanical Jade */
+  --primary-hover: 9 92 68;     /* #095C44 Deeper Luxury Jade */
+  --primary-soft: 225 243 236;  /* #E1F3EC Soft Emerald Tint */
+  --on-primary: 255 255 255;    /* #FFFFFF Crisp Contrast */
+
+  --accent: 196 84 42;          /* #C4542A Terracotta Copper */
+  --accent-hover: 166 65 29;    /* #A6411D Deep Terracotta */
+  --accent-soft: 252 236 228;   /* #FCECE4 Warm Terracotta Blush */
+  --on-accent: 255 255 255;     /* #FFFFFF High Contrast White */
+
+  --success: 13 118 88;
+  --warning: 184 126 16;
+  --danger: 196 48 64;
+  --info: 29 114 184;
+
+  /* 3-Plan Palette */
+  --plan-classic: 13 118 88;
+  --plan-classic-bg: 235 248 242;
+  --plan-classic-border: 145 212 184;
+
+  --plan-budget: 196 84 42;
+  --plan-budget-bg: 254 242 235;
+  --plan-budget-border: 242 186 154;
+
+  --plan-comfort: 29 114 184;
+  --plan-comfort-bg: 237 245 253;
+  --plan-comfort-border: 158 202 238;
+
+  /* Travel Scene Background Tokens */
+  --scene-sky-top: #F8F5EE;
+  --scene-sky-bottom: #FCEAD2;
+  --scene-sun: #E6A832;
+  --scene-mist: rgba(248, 245, 238, 0.86);
+  --scene-ridge-1: #C8DED4;
+  --scene-ridge-2: #87BEB0;
+  --scene-ridge-3: #0E8A7C;
+  --scene-ridge-4: #0C2E25;
+  --scene-road: #476359;
+  --scene-glow: rgba(230, 168, 50, 0.25);
+  --scene-bus: #0D7658;
+  --scene-bus-stripe: #E6A832;
+  --scene-lamp: #C4542A;
+  --scene-headlight: rgba(230, 168, 50, 0.42);
+
+  /* Editorial Multi-Depth Shadows */
+  --shadow-1: 0 1px 3px 0 rgba(18, 33, 28, 0.06), 0 1px 2px -1px rgba(18, 33, 28, 0.04);
+  --shadow-2: 0 12px 30px -6px rgba(18, 33, 28, 0.10), 0 4px 10px -4px rgba(18, 33, 28, 0.05);
+  --shadow-3: 0 24px 54px -10px rgba(18, 33, 28, 0.16), 0 8px 20px -6px rgba(18, 33, 28, 0.07);
+}
+
+.dark {
+  /* =========================================================================
+     YATRIO — PREMIUM MIDNIGHT TRAVEL PALETTE (DARK MODE)
+     Four layered dark surfaces (never pure black) + Luminous Jade & Champagne
+     ========================================================================= */
+  color-scheme: dark;
+
+  --bg: 13 21 20;                /* #0D1514 Midnight Pine-Slate Page Canvas */
+  --cream: 19 31 29;             /* #131F1D Secondary Feature Band */
+  --surface: 23 36 34;           /* #172422 Elevated Twilight Card */
+  --surface-2: 31 48 45;         /* #1F302D Nested Card / Input Field */
+  --surface-3: 41 63 59;         /* #293F3B Popovers, Dropdowns & Modals */
+
+  --border: 50 75 70;            /* #324B46 Refined Slate Hairline */
+  --border-strong: 76 112 104;   /* #4C7068 Active Border */
+  --border-subtle: 36 55 51;     /* #243733 Soft Divider */
+
+  --text: 243 240 232;           /* #F3F0E8 Warm Champagne Ivory */
+  --text-2: 196 207 202;         /* #C4CFCA Crisp Mist Secondary */
+  --text-3: 152 170 163;         /* #98AAA3 Readable Silver-Sage */
+  --text-secondary: 196 207 202;
+  --text-muted: 152 170 163;
+
+  --forest: 12 46 37;
+  --emerald: 52 211 153;
+  --tropical: 45 212 191;
+  --sky: 96 178 238;
+  --sunset: 242 132 82;
+  --golden: 242 194 82;
+  --coral: 240 128 118;
+
+  --primary: 38 190 142;         /* #26BE8E Luminous Jade Emerald */
+  --primary-hover: 64 209 163;   /* #40D1A3 */
+  --primary-soft: 20 62 51;      /* #143E33 Deep Jade Fill */
+  --on-primary: 9 22 18;         /* #091612 Deep Ink on Luminous Jade */
+
+  --accent: 234 156 62;          /* #EA9C3E Champagne Amber Gold */
+  --accent-hover: 244 178 90;    /* #F4B25A */
+  --accent-soft: 64 43 22;       /* #402B16 */
+  --on-accent: 22 14 6;          /* #160E06 */
+
+  --success: 52 211 153;
+  --warning: 242 194 82;
+  --danger: 248 113 113;
+  --info: 96 178 238;
+
+  /* 3-Plan Palette */
+  --plan-classic: 38 190 142;
+  --plan-classic-bg: 18 46 39;
+  --plan-classic-border: 42 104 86;
+
+  --plan-budget: 234 156 62;
+  --plan-budget-bg: 46 32 18;
+  --plan-budget-border: 112 72 34;
+
+  --plan-comfort: 96 178 238;
+  --plan-comfort-bg: 20 40 58;
+  --plan-comfort-border: 48 96 138;
+
+  --scene-sky-top: #0A1211;
+  --scene-sky-bottom: #142824;
+  --scene-sun: #EA9C3E;
+  --scene-mist: rgba(13, 21, 20, 0.78);
+  --scene-ridge-1: #162B27;
+  --scene-ridge-2: #1D3934;
+  --scene-ridge-3: #244841;
+  --scene-ridge-4: #2D5A52;
+  --scene-road: #203A35;
+  --scene-glow: rgba(38, 190, 142, 0.22);
+  --scene-bus: #26BE8E;
+  --scene-bus-stripe: #EA9C3E;
+  --scene-lamp: #EA9C3E;
+  --scene-headlight: rgba(242, 194, 82, 0.55);
+
+  --shadow-1: 0 1px 0 0 rgba(255, 255, 255, 0.04) inset, 0 2px 8px 0 rgba(0, 0, 0, 0.36);
+  --shadow-2: 0 1px 0 0 rgba(255, 255, 255, 0.05) inset, 0 12px 30px -4px rgba(0, 0, 0, 0.48);
+  --shadow-3: 0 1px 0 0 rgba(255, 255, 255, 0.06) inset, 0 22px 52px -6px rgba(0, 0, 0, 0.65);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
+    background-color: rgb(var(--bg));
+    color: rgb(var(--text));
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 250ms cubic-bezier(0.22, 1, 0.36, 1), color 250ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  p {
+    max-width: 68ch;
+  }
+
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Editorial Display & Structured Heading Scale */
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Fraunces', 'Outfit', 'Plus Jakarta Sans', 'Noto Sans Devanagari', Georgia, serif;
+    color: rgb(var(--text));
+  }
+
+  .text-display {
+    font-family: 'Fraunces', 'Outfit', 'Plus Jakarta Sans', serif;
+    font-size: clamp(2.75rem, 4vw + 1rem, 4.25rem); /* 44-68px */
+    line-height: 1.06;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+
+  .text-h1 {
+    font-family: 'Fraunces', 'Outfit', 'Plus Jakarta Sans', serif;
+    font-size: clamp(2.125rem, 2.2vw + 1rem, 2.875rem); /* 34-46px */
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .text-h2 {
+    font-family: 'Fraunces', 'Outfit', 'Plus Jakarta Sans', serif;
+    font-size: clamp(1.625rem, 1.5vw + 0.75rem, 2.125rem); /* 26-34px */
+    line-height: 1.16;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h3 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.25rem, 0.8vw + 0.85rem, 1.5rem); /* 20-24px */
+    line-height: 1.25;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .text-body {
+    font-size: 16px;
+    line-height: 1.65;
+    font-weight: 400;
+  }
+
+  .text-small {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .text-caption {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .micro-label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .text-on-primary {
+    color: rgb(var(--on-primary));
+  }
+  .bg-on-primary {
+    background-color: rgb(var(--on-primary));
+  }
+  .text-on-accent {
+    color: rgb(var(--on-accent));
+  }
+  .bg-on-accent {
+    background-color: rgb(var(--on-accent));
+  }
+}
+
+@layer components {
+  .yt-option-card {
+    @apply bg-surface border-2 border-border text-text-secondary transition-all duration-200 hover:bg-surface-2 hover:border-border-strong hover:text-text;
+  }
+  .yt-option-card-selected {
+    @apply bg-primary/15 dark:bg-primary/20 border-2 border-primary text-text shadow-glow-primary;
+  }
+  .yt-option-pill {
+    @apply bg-surface border border-border text-text-secondary transition-all duration-200 hover:bg-surface-2 hover:border-border-strong hover:text-text;
+  }
+  .yt-option-pill-selected {
+    @apply bg-primary text-on-primary border-2 border-primary font-bold shadow-glow-primary;
+  }
+}
+
+/* Strip duplicate native dropdown arrow inside custom Select wrappers */
+select.appearance-none {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  background-image: none !important;
+}
+select.appearance-none::-ms-expand {
+  display: none;
+}
+
+/* MapLibre attribution contrast in Dark Mode */
+.dark .maplibregl-ctrl-attrib {
+  background-color: rgb(var(--surface-2) / 0.92) !important;
+  color: rgb(var(--text-2)) !important;
+  border: 1px solid rgb(var(--border));
+}
+.dark .maplibregl-ctrl-attrib a {
+  color: rgb(var(--text)) !important;
+}
+
+/* Accessible focus ring: 2px --primary with 2px offset visible in both themes */
+:focus-visible {
+  outline: 2px solid rgb(var(--primary));
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border-strong));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--primary));
+}
+
+/* Leaflet Container Overrides */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  z-index: 10;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+.leaflet-popup-content-wrapper {
+  background: rgb(var(--surface));
+  color: rgb(var(--text));
+  border-radius: 12px;
+  border: 1px solid rgb(var(--border));
+  box-shadow: var(--shadow-2);
+  padding: 0;
+}
+.leaflet-popup-content {
+  margin: 0.75rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.leaflet-popup-tip {
+  background: rgb(var(--surface));
+}
+
+/* Hide scrollbars while allowing scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print Styles */
+@media print {
+  nav, footer, .no-print, button {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
+
+/* Day/night crossfade (~400ms) on theme toggle for scenery elements */
+.scene-transition,
+.scene-transition svg,
+.scene-transition svg path,
+.scene-transition svg rect,
+.scene-transition svg circle,
+.scene-transition svg ellipse,
+.scene-transition svg polygon,
+.scene-transition svg line,
+.scene-transition svg use,
+.scene-transition svg stop {
+  transition: fill 400ms cubic-bezier(0.4, 0, 0.2, 1),
+              stroke 400ms cubic-bezier(0.4, 0, 0.2, 1),
+              stop-color 400ms cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 400ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+

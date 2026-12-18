@@ -1,0 +1,91 @@
+{
+  "canonicalId": "stale-dest-1792449640485",
+  "canonicalName": "Stale City",
+  "localNames": [
+    "Test Nagar",
+    "परीक्षण नगर"
+  ],
+  "formerNames": [
+    "Old Test Town"
+  ],
+  "country": "India",
+  "countryCode": "IN",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.5204,
+    "lng": 73.8567
+  },
+  "bbox": [
+    73.7,
+    18.4,
+    74,
+    18.7
+  ],
+  "timezone": "Asia/Kolkata",
+  "currency": {
+    "currency": "INR",
+    "symbol": "₹"
+  },
+  "drivingSide": "left",
+  "language": "en",
+  "archetype": "heritage_cultural",
+  "transitNorms": [
+    "Metro",
+    "Cab",
+    "Auto-Rickshaw",
+    "Walking"
+  ],
+  "verifiedPlaces": [
+    {
+      "id": "test-poi-1-1792449638121",
+      "name": "Historic Heritage Palace",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.5196,
+        "lng": 73.8553
+      },
+      "description": "Verified historic monument with preserved royal courts.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 50,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-19T22:40:38.121Z"
+      }
+    }
+  ],
+  "stayAreas": [
+    {
+      "name": "Old Town Quarter",
+      "description": "Central historic district",
+      "suitableFor": "heritage"
+    }
+  ],
+  "meals": [
+    {
+      "dishOrCuisine": "Authentic Maharashtrian Thali",
+      "restaurantName": "Shreyas",
+      "areaName": "Deccan",
+      "estimatedCost": 350
+    }
+  ],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-09-09T22:40:40.485Z",
+  "ttl": 864000000,
+  "names": {
+    "original": [
+      "Stale City"
+    ],
+    "aliases": [
+      "Old Test Town",
+      "Test Nagar",
+      "परीक्षण नगर",
+      "Stale City"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

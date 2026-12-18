@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Yatrio — Your Journey. Your Way. | Smart AI Travel Planning for India</title>
+    <meta name="description" content="Intelligent travel companion for India. Discover authentic destinations, compare 3 personalized AI itineraries, optimize routes, and manage trip budgets with zero commission." />
+    <meta name="keywords" content="India travel planner, AI itinerary India, Varanasi ghats, Goa beaches, Western Ghats road trip, travel budget calculator, Yatrio" />
+    <meta name="author" content="Yatrio" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://yatrio.travel" />
+    
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yatrio.travel" />
+    <meta property="og:title" content="Yatrio — Your Journey. Your Way. | Smart AI Travel Planning for India" />
+    <meta property="og:description" content="Discover India's misty summits, sacred rivers, and heritage corridors. Compare 3 AI-curated itineraries with real-time costs and live routes." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:site_name" content="Yatrio" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://yatrio.travel" />
+    <meta name="twitter:title" content="Yatrio — Your Journey. Your Way." />
+    <meta name="twitter:description" content="Discover India's misty summits, sacred rivers, and heritage corridors with AI." />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <!-- Mobile Theme Color -->
+    <meta name="theme-color" content="#F8F5EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0D1514" media="(prefers-color-scheme: dark)" />
+
+    <!-- Google Fonts Preconnect & Async Load with font-display: swap -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Anti-Flash Theme Init Script (Must run before render, defaults to Light) -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('yatrio_theme_v2');
+          var systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (saved === 'system' && systemDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-surface text-text antialiased transition-colors duration-250 selection:bg-primary/20 selection:text-primary">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

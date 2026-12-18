@@ -1,0 +1,249 @@
+{
+  "canonicalId": "kerala",
+  "canonicalName": "Kerala",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Kerala",
+  "coordinates": {
+    "lat": 10.1632,
+    "lng": 76.6413
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-vembanad-lake---alleppey-backwaters",
+      "name": "Vembanad Lake & Alleppey Backwaters",
+      "category": "leisure",
+      "coordinates": {
+        "lat": 9.4981,
+        "lng": 76.3388
+      },
+      "description": "Network of tranquil canals, lagoons, and paddy fields navigated by thatched wooden houseboats and narrow village canoes.",
+      "whyVisit": "Travelers can cruise traditional wooden houseboats through a vast labyrinth of serene emerald waterways.",
+      "importance": "The longest lake in India and the pulsating heart of Kerala's famous backwater ecosystem and rural culture.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 1000,
+      "score": 95,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:01:42.047Z",
+        "reason": "Matched curated attractions gazetteer"
+      }
+    },
+    {
+      "id": "poi-alappuzha-beach",
+      "name": "Alappuzha Beach",
+      "category": "beach",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 9.49299,
+        "lng": 76.317698
+      },
+      "description": "Visitors can walk along the historic pier and catch stunning sunsets over the Arabian Sea.",
+      "whyVisit": "Visitors can walk along the historic pier and catch stunning sunsets over the Arabian Sea.",
+      "importance": "Once a premier port of the erstwhile princely state of Travancore with a century-old crumbling pier.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 83,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 98,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:01:50.595Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-kumbalangi",
+      "name": "Kumbalangi",
+      "category": "lake",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 9.8740593,
+        "lng": 76.2894421
+      },
+      "description": "Visitors can experience authentic village life, crab farming, and iconic Chinese fishing nets.",
+      "whyVisit": "Visitors can experience authentic village life, crab farming, and iconic Chinese fishing nets.",
+      "importance": "India's first model tourism village, preserving traditional eco-tourism and artisanal fishing livelihoods.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 50,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 95,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:01:50.962Z",
+        "reason": "Verified by osm_geocoding and wikipedia"
+      }
+    },
+    {
+      "id": "poi-thattekad-bird-sanctuary",
+      "name": "Thattekad Bird Sanctuary",
+      "category": "beach",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 10.13,
+        "lng": 76.68
+      },
+      "description": "Nature lovers can spot rare endemic bird species amidst lush evergreen lowland forests.",
+      "whyVisit": "Nature lovers can spot rare endemic bird species amidst lush evergreen lowland forests.",
+      "importance": "Kerala's first bird sanctuary, celebrated globally by ornithologists for its rich avian biodiversity.",
+      "isNearbyExcursion": true,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 50,
+      "openingHours": "Closed on ",
+      "score": 96,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-15T12:01:50.960Z",
+        "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+      }
+    },
+    {
+      "id": "poi-eravikulam-national-park---rajamalai",
+      "name": "Eravikulam National Park & Rajamalai",
+      "category": "nature",
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 77.0667
+      },
+      "description": "Sanctuary protecting the endangered Nilgiri Tahr mountain goat, featuring rolling grasslands and high views of Anamudi peak.",
+      "whyVisit": "Travelers can trek across rolling shola grasslands to catch glimpses of the endangered Nilgiri Tahr.",
+      "importance": "A premier high-altitude conservation park protecting fragile montane ecosystems unique to the Western Ghats.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 200,
+      "score": 95,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:01:48.892Z",
+        "reason": "Matched curated attractions gazetteer"
+      }
+    },
+    {
+      "id": "nearby-eravikulam-national-park",
+      "name": "Eravikulam National Park & Rajamalai (Kerala (Munnar & Backwaters))",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 77.0667
+      },
+      "description": "Sanctuary protecting the endangered Nilgiri Tahr mountain goat, featuring rolling grasslands and high views of Anamudi peak. • 47 km (~70 mins drive from Kerala)",
+      "whyVisit": "Sanctuary protecting the endangered Nilgiri Tahr mountain goat, featuring rolling grasslands and high views of Anamudi peak.",
+      "importance": "Worth-visiting nearby highlight in Kerala (Munnar & Backwaters) (Kerala), just 47 km from Kerala.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 47,
+      "travelTimeFromHubText": "47 km (~70 mins drive from Kerala)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Advance ticket booking online is strongly recommended during peak weekends."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-15T12:01:50.963Z",
+        "reason": "Verified regional excursion (47 km from Kerala)"
+      }
+    },
+    {
+      "id": "nearby-alleppey-backwaters",
+      "name": "Vembanad Lake & Alleppey Backwaters (Kerala (Munnar & Backwaters))",
+      "category": "leisure",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 9.4981,
+        "lng": 76.3388
+      },
+      "description": "Network of tranquil canals, lagoons, and paddy fields navigated by thatched wooden houseboats and narrow village canoes. • 81 km (~122 mins drive from Kerala)",
+      "whyVisit": "Network of tranquil canals, lagoons, and paddy fields navigated by thatched wooden houseboats and narrow village canoes.",
+      "importance": "Worth-visiting nearby highlight in Kerala (Munnar & Backwaters) (Kerala), just 81 km from Kerala.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 81,
+      "travelTimeFromHubText": "81 km (~122 mins drive from Kerala)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 86,
+      "isMustSee": true,
+      "tips": [
+        "Budget travellers can take the state water transport ferry for under ₹50!"
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.96,
+        "retrievedAt": "2026-12-15T12:01:50.963Z",
+        "reason": "Verified regional excursion (81 km from Kerala)"
+      }
+    },
+    {
+      "id": "wiki-near-6333592",
+      "name": "Athirappilly Falls",
+      "category": "cultural",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 10.28472222,
+        "lng": 76.56861111
+      },
+      "description": "Athirappilly Falls (Malayalam: [ɐd̪iɾɐpːiɭːi]) is situated in Athirappilly  Panchayat in Chalakudy Taluk of Thrissur District in Kerala, India on the Chalakudy River, which originates from the upper reaches of the Western Ghats at the entrance to the Sholayar ranges... (16 km (~24 mins drive))",
+      "whyVisit": "Athirappilly Falls (Malayalam: [ɐd̪iɾɐpːiɭːi]) is situated in Athirappilly  Panchayat in Chalakudy Taluk of Thrissur District in Kerala, India on the Chalakudy River, which originates from the upper reaches of the Western Ghats at the entrance to the Sholayar ranges...",
+      "importance": "Notable regional landmark located 16 km (~24 mins drive) from Kerala.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 16,
+      "travelTimeFromHubText": "16 km (~24 mins drive)",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "score": 63,
+      "tips": [
+        "Travel distance: 16 km (~24 mins drive) from Kerala."
+      ],
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.84,
+        "retrievedAt": "2026-12-15T12:01:51.956Z",
+        "reason": "Verified nearby Wikipedia landmark (16 km away)",
+        "externalUrl": "https://en.wikipedia.org/?curid=6333592"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-15T12:01:51.956Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Kerala"
+    ],
+    "aliases": [
+      "Kerala"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

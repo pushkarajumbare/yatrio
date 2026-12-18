@@ -1,0 +1,123 @@
+{
+  "canonicalId": "agra",
+  "canonicalName": "Agra",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 27.1752554,
+    "lng": 78.0098161
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-photon-W/310318567",
+      "name": "Agra Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 27.1798258,
+        "lng": 78.0208223
+      },
+      "address": "Agra, Agra, Uttar Pradesh",
+      "city": "Agra",
+      "district": "Agra",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "description": "Agra Fort (Qila Agra), also known as the Red Fort of Agra (Lal-Qila) or Qila-i-Akbari (\"Akbar's Fort\"), is a historic fort in the city of Agra in Uttar Pradesh, India. A brick fortification on the site, noted as early as 1080 and later known as Badalgarh, was extensively rebuilt in...",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/310318567",
+      "score": 0.927,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T09:04:18.161Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q171857",
+        "osmId": "W/310318567"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Agra_Fort_2.jpg/960px-Agra_Fort_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-photon-N/4430094389",
+      "name": "Taj Mahal Museum",
+      "category": "cultural",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 27.1731379,
+        "lng": 78.0406323
+      },
+      "address": "Agra, Agra, Uttar Pradesh",
+      "city": "Agra",
+      "district": "Agra",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "description": "The Taj Mahal ( TAHJ mə-HAHL, TAHZH -⁠; Hindustani: [t̪ɑːd͡ʒ ˈmɛɦ(ɛ)l]; lit. 'Crown of the Palace') is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan (r. 1628...",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/4430094389",
+      "score": 0.799,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T09:04:18.162Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q123191325",
+        "osmId": "N/4430094389"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.137,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:42:21.148Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Agra"
+    ],
+    "aliases": [
+      "Agra"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

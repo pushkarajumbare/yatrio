@@ -1,0 +1,298 @@
+{
+  "canonicalId": "goa",
+  "canonicalName": "Goa",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Goa",
+  "coordinates": {
+    "lat": 15.2993,
+    "lng": 74.124
+  },
+  "archetype": "coastal_beach",
+  "verifiedPlaces": [
+    {
+      "id": "osm-photon-W/1425373389",
+      "name": "Rachol Fort",
+      "category": "heritage",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.3090726,
+        "lng": 74.0052526
+      },
+      "address": "Rachol, Salcete, Goa",
+      "city": "Rachol",
+      "district": "Salcete",
+      "state": "Goa",
+      "country": "India",
+      "description": "Real OpenStreetMap fort located near Rachol, Salcete, Goa.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/1425373389",
+      "score": 0.757,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:22:22.775Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q10283882",
+        "osmId": "W/1425373389"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.095,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-photon-N/4270037210",
+      "name": "Goa Chitra museum",
+      "category": "cultural",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.2648205,
+        "lng": 73.9413442
+      },
+      "address": "Benaulim, Salcete, Goa",
+      "city": "Benaulim",
+      "district": "Salcete",
+      "state": "Goa",
+      "country": "India",
+      "description": "Real OpenStreetMap museum located near Benaulim, Salcete, Goa.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/4270037210",
+      "score": 0.726,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:22:22.775Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5575071",
+        "osmId": "N/4270037210"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.064,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-photon-W/1209242187",
+      "name": "Mahadev temple",
+      "category": "heritage",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.4390416,
+        "lng": 74.2525411
+      },
+      "address": "Dharbandora, Goa",
+      "district": "Dharbandora",
+      "state": "Goa",
+      "country": "India",
+      "description": "Real OpenStreetMap place of worship located near Dharbandora, Goa.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/1209242187",
+      "score": 0.723,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:22:22.775Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6732753",
+        "osmId": "W/1209242187"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.061,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-photon-N/2635792802",
+      "name": "Varca Beach",
+      "category": "heritage",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.2321443,
+        "lng": 73.9259238
+      },
+      "address": "Varca, Salcete, Goa",
+      "city": "Varca",
+      "district": "Salcete",
+      "state": "Goa",
+      "country": "India",
+      "description": "Real OpenStreetMap beach located near Varca, Salcete, Goa.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/2635792802",
+      "score": 0.715,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:22:22.775Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q26795348",
+        "osmId": "N/2635792802"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.053,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-basilica-of-bom-jesus",
+      "name": "Basilica of Bom Jesus (Old Goa)",
+      "category": "heritage",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.5009,
+        "lng": 73.9116
+      },
+      "description": "UNESCO World Heritage Roman Catholic basilica holding the mortal remains of St. Francis Xavier, an architectural marvel of baroque style.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1590393282054-9721ee8b19bd?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Maintain church silence and respectful dress codes."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T13:08:42.003Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.678,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.013,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {},
+      "whyVisit": "Visitors will marvel at the stunning Baroque architecture and view the mortal remains of St. Francis Xavier.",
+      "importance": "It is a UNESCO World Heritage Site of immense historical and religious significance in Goan Christianity."
+    },
+    {
+      "id": "curated-palolem-beach",
+      "name": "Palolem Beach & Butterfly Island",
+      "category": "nature",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 15.01,
+        "lng": 74.0232
+      },
+      "description": "Crescent-shaped white sand beach in Canacona with calm turquoise waters, colourful beach huts, and dolphin spotting boat trips.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Kayak to Butterfly Island during low tide or enjoy sunset dining on the sand."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T13:08:42.007Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.67,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.005,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {},
+      "whyVisit": "Visitors will experience pristine crescent sands and take boat rides to hidden, secluded cove lagoons.",
+      "importance": "It represents South Goa's most scenic coastline and a protected natural sanctuary for marine life."
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:13.791Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Goa"
+    ],
+    "aliases": [
+      "Goa"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

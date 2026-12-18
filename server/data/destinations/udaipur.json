@@ -1,0 +1,778 @@
+{
+  "canonicalId": "udaipur",
+  "canonicalName": "Udaipur",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Rajasthan",
+  "coordinates": {
+    "lat": 24.5764,
+    "lng": 73.6835
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "curated-city-palace-udaipur",
+      "name": "Udaipur City Palace Complex",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5764,
+        "lng": 73.6835
+      },
+      "description": "Vast lakeside royal palace complex combining Mewar and Mughal styles, featuring Zenana Mahal galleries, mirror-inlaid Mor Chowk, courtyards, and the City Palace Museum.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Museum entry, Crystal Gallery, and boat boarding from Bansi Ghat carry separate tickets; arrive near 9:30 AM opening before midday crowds."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.107Z",
+        "reason": "Verified across independent sources: curated + osm"
+      },
+      "score": 0.952,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.15,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "whyVisit": "Visitors explore sprawling courtyards, hanging gardens, and museums showcasing royal Mewar artifacts with lake views.",
+      "importance": "It is the largest palace complex in Rajasthan, representing centuries of Rajput architectural mastery and royal heritage.",
+      "crossRefs": {
+        "osmId": "node/936651777"
+      },
+      "elevationM": 639,
+      "openingHours": "Mo-Su 09:30-21:00"
+    },
+    {
+      "id": "poi-jag-mandir",
+      "name": "Jag Mandir",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.5675,
+        "lng": 73.6778
+      },
+      "description": "Jag Mandir is a palace built on an island in Lake Pichola. It is also called the \"Lake Garden Palace\". The palace is located in Udaipur city in the Indian state of Rajasthan. Its construction is credited to three Maharanas of the Sisodia Rajputs of Mewar kingdom. The construction...",
+      "whyVisit": "Visitors tour the stunning island palace gardens featuring marble structures and historical displays.",
+      "importance": "Constructed on Lake Pichola, this 17th-century island palace served as a refuge for royal Mughal and Mewar figures.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 350,
+      "score": 0.927,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.124Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3160448"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/JagMandir.jpg/960px-JagMandir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "curated-moti-magri-udaipur",
+      "name": "Moti Magri",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.5936,
+        "lng": 73.6746
+      },
+      "description": "Moti Magri (\"Pearl Hill\") is a hill in India. It overlooks the Fateh Sagar Lake in the city of Udaipur, Rajasthan.\nAtop the Moti Magri or Pearl Hill is a bronze statue memorial of the Rajput hero Maharana Pratap, depicting him astride his favourite horse \"Chetak\".",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Enjoy elevated views across Fateh Sagar Lake from the memorial terrace; entry fee is collected at the hill base gate."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "score": 0.923,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6917655",
+        "osmId": "node/3776199882"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Statue_of_Maharana_Pratap_of_Mewar%2C_commemorating_the_Battle_of_Haldighati%2C_City_Palace%2C_Udaipur.jpg/960px-Statue_of_Maharana_Pratap_of_Mewar%2C_commemorating_the_Battle_of_Haldighati%2C_City_Palace%2C_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "curated-ahar-cenotaphs-museum-udaipur",
+      "name": "Ahar Cenotaphs and Ahar Museum",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.5881,
+        "lng": 73.7192
+      },
+      "description": "Sacred royal burial ground of more than 250 white-marble Mewar Maharana chhatris paired with the adjacent Ahar Archaeological Museum displaying Chalcolithic pottery and 10th-century sculptures.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Ahar Archaeological Museum often observes Monday or state holiday closures while the cenotaph courtyard stays calmest in morning sunlight."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.919,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.134,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-nagda-sahastra-bahu-udaipur",
+      "name": "Nagda Sahastra Bahu Temples",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.7568,
+        "lng": 73.7219
+      },
+      "description": "10th-century twin intricately carved Vishnu temples perched beside Baghela Lake just beyond Kailashpuri, prized for delicately sculpted torana gateways and quiet archaeological grounds.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Combine effortlessly with Eklingji Temple (2.5 km away) for a rich half-day Northern Mewar heritage excursion."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.847,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.062,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "osm-node-3898009271",
+      "name": "Vintage and Classic Car Collection",
+      "category": "museum",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.576052,
+        "lng": 73.6945317
+      },
+      "description": "Notable museum landmark in Vintage and Classic Car Collection",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "Mo-Su 09:00-21:00",
+      "openingHoursVerified": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vintage_and_Classic_Car_Museum",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vintage_and_Classic_Car_Museum",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T13:24:05.275Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/3898009271",
+        "wikidataQid": "Q24952067"
+      },
+      "score": 0.818,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-jagdish-temple-udaipur",
+      "name": "Jagdish Temple",
+      "category": "spiritual",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5795,
+        "lng": 73.6838
+      },
+      "description": "Jagdish Temple is a large Hindu temple in the middle of Udaipur in Rajasthan, just outside the royal palace. It has been in continuous worship since 1651. A big tourist attraction, the temple was originally called the temple of Jagannath Rai but is now called Jagdish-ji.  It is a...",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jagdish_Temple_Udaipur.jpg/960px-Jagdish_Temple_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Footwear must be left at the base of the marble staircase; dawn and evening aarti offer devotional chants and local atmosphere."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.109Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6122350"
+      },
+      "score": 0.811,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.149,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Travelers admire intricate carvings and participate in the vibrant daily aarti rituals.",
+      "importance": "Built in 1651, it is Udaipur's premier Indo-Aryan temple dedicated to Lord Vishnu and stands as a vital spiritual landmark."
+    },
+    {
+      "id": "curated-bagore-ki-haveli-udaipur",
+      "name": "Bagore Ki Haveli",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5798,
+        "lng": 73.6819
+      },
+      "description": "Bagore-ki-Haveli is a haveli in Udaipur in Rajasthan state in India. It is right on the waterfront of Lake Pichola at Gangori Ghat. Amar Chand Badwa, a Prime Minister of Mewar, built it in the eighteenth century.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bagore_ki_Haveli%2C_Rajasthan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Daytime museum walkthrough and 7:00 PM Dharohar Folk Dance Show require separate tickets; queue at the ticket counter around 6:00 PM for seats."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.113Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q4842076"
+      },
+      "score": 0.81,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Guests experience traditional Rajasthani folk dance and puppet shows in a historic courtyard setting.",
+      "importance": "An 18th-century waterfront mansion that preserves and showcases the rich performing arts and crafts of Mewar."
+    },
+    {
+      "id": "curated-lake-pichola-udaipur",
+      "name": "Lake Pichola",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5721,
+        "lng": 73.679
+      },
+      "description": "Lake Pichola, in Udaipur city in the Indian state of Rajasthan, is an artificial freshwater lake, created in the year 1362, named after the nearby Picholi village. It is one of the several contiguous lakes developed over the last few centuries in and around Udaipur city. The lakes...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Udaipur_Lake_India.JPG/960px-Udaipur_Lake_India.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Board shared boats from Bansi Ghat inside City Palace grounds; sunset and Jag Mandir stopover boat rides require separate higher-tier tickets."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.111Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q2723483"
+      },
+      "score": 0.809,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.147,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Visitors take serene boat cruises to experience the sparkling waters surrounded by hills and palaces.",
+      "importance": "Created in 1362 AD, this iconic artificial freshwater lake forms the scenic and romantic heart of Udaipur."
+    },
+    {
+      "id": "curated-gulab-bagh-udaipur",
+      "name": "Gulab Bagh",
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.5735,
+        "lng": 73.6915
+      },
+      "description": "Gulab Bagh (Sajjan Niwas Garden) is the largest garden in Udaipur, Rajasthan, India. \nIt is spread over 100 acres (40 ha) of land. The garden has innumerable varieties of roses. Gulab Bagh gets its name from the abundance of rose flowers it has.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Pleasant shaded walking break 1 km east of City Palace; best explored in cool morning hours before midday heat."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "score": 0.808,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5617187"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GulabBagh_Entrancec.jpg/960px-GulabBagh_Entrancec.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "curated-bhartiya-lok-kala-mandal-udaipur",
+      "name": "Bhartiya Lok Kala Mandal",
+      "category": "culture",
+      "coordinates": {
+        "lat": 24.5955,
+        "lng": 73.6933
+      },
+      "description": "Bharatiya Lok Kala Mandal is a museum based in Udaipur in Rajasthan state in India engaged in studying folk art, culture, songs and festivals of Rajasthan, Gujarat and Madhya Pradesh and to popularise and propagate folk arts, folk dances and folk literature. It was founded by Padam...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Confirm morning or midday kathputli puppet performance showtimes at the ticket desk; camera usage inside galleries can carry a surcharge."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "score": 0.802,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q4901233"
+      }
+    },
+    {
+      "id": "osm-node-3234257854",
+      "name": "Gangaur Ghat",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5799938,
+        "lng": 73.6819466
+      },
+      "description": "Notable attraction landmark in Gangaur Ghat",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "accessibility": "Limited wheelchair accessibility",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gangaur_Ghat",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gangaur_Ghat",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T13:24:05.275Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q28154058",
+        "osmId": "node/3234257854"
+      },
+      "score": 0.801,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-6687057486",
+      "name": "Ambrai Ghat",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.5777259,
+        "lng": 73.6799321
+      },
+      "description": "Notable attraction landmark in Ambrai Ghat",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambrai_Ghat",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ambrai_Ghat",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T13:24:05.276Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/6687057486",
+        "wikidataQid": "Q29467437"
+      },
+      "score": 0.801,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-fateh-sagar-lake",
+      "name": "Fateh Sagar Lake",
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.6003,
+        "lng": 73.6731
+      },
+      "description": "Fateh Sagar Lake is situated in the city of Udaipur in the Indian state of Rajasthan. It is an artificial lake named after Maharana Fateh Singh of Udaipur and Mewar, constructed north-west of Udaipur, to the north of Lake Pichola in the 1680s.\nIt is one of the four lakes of Udaipur...",
+      "whyVisit": "Travelers enjoy breezy lakeside promenades, local street snacks, and views of Nehru Park island.",
+      "importance": "A vital picturesque water reservoir framed by the Aravalli mountains, popular for recreation and evening relaxation.",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "score": 0.8,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.122Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5437400"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.138,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Fatehsagar_nehrugarden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "curated-saheliyon-ki-bari-udaipur",
+      "name": "Saheliyon-ki-Bari",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.6029,
+        "lng": 73.6852
+      },
+      "description": "Saheliyon-ki-Bari (Courtyard or Garden of the Maidens) is a major garden and a popular tourist space in Udaipur in the Indian state of Rajasthan.\nIt lies in the northern part of the city and has fountains and kiosks, a lotus pool and marble elephants. It was built by Rana Sangram...",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Visit in morning light when gravity fountains run actively and lotus pools offer peaceful shade away from Old City traffic."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T14:18:37.118Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "score": 0.799,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.137,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Visitors stroll through lush lawns adorned with marble elephants, lotus pools, and ancient fountains.",
+      "importance": "Built for the royal maidens, it exemplifies 18th-century Rajasthani garden engineering and leisurely aesthetics.",
+      "crossRefs": {
+        "wikidataQid": "Q7399592"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Saheliyon-ki-Bari_Fountain.JPG/960px-Saheliyon-ki-Bari_Fountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "curated-shilpgram-udaipur",
+      "name": "Shilpgram",
+      "category": "culture",
+      "coordinates": {
+        "lat": 24.6052,
+        "lng": 73.6552
+      },
+      "description": "Rural arts and crafts living museum village 3 km west of Fateh Sagar featuring recreated mud huts, live Rajasthani and western Indian artisans, pottery, and open theatre.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Browse weaver and terracotta demonstrations directly inside artisan huts; closes before dusk outside December festival week."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.797,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "poi-sajjangarh-monsoon-palace",
+      "name": "Sajjangarh Monsoon Palace",
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.5936,
+        "lng": 73.6388
+      },
+      "description": "19th-century hilltop marble palace atop Bansdara peak originally built to watch monsoon clouds, offering panoramic 360-degree Aravalli and lake sunset views.",
+      "whyVisit": "Tourists witness panoramic sunset views overlooking Udaipur's lakes and the Aravalli hills.",
+      "importance": "Perched high on a hilltop, this former royal monsoon residence offers unmatched strategic vistas and architectural grace.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 10,
+      "score": 0.794,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T14:18:37.115Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.129,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-badi-lake-bahubali-udaipur",
+      "name": "Badi Lake",
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.6143,
+        "lng": 73.6274
+      },
+      "description": "Quiet 17th-century freshwater lake built north of Udaipur near Bahubali Hills, framed by stone embankments and a short ridge hike to panoramic Aravalli sunrise/sunset views.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Pre-book a round-trip auto or cab since ride-hailing pickups are limited at the lake; wear sturdy shoes for the short Bahubali Hill ridge scramble."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.785,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.12,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-eklingji-temple-udaipur",
+      "name": "Eklingji Temple",
+      "category": "spiritual",
+      "coordinates": {
+        "lat": 24.7445,
+        "lng": 73.7206
+      },
+      "description": "Centuries-old white-marble Shiva shrine complex at Kailashpuri 22 km north of Udaipur featuring a four-faced black-marble chaturmukhi Shiva lingam and 108 courtyard shrines.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Strict phone, camera, and leather restrictions require locker deposit outside the main gate; verify midday darshan closing intervals before driving north."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.733,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.068,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-15T13:24:05.317Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Udaipur"
+    ],
+    "aliases": [
+      "Udaipur"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

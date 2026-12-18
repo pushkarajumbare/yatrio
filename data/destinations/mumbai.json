@@ -1,0 +1,569 @@
+{
+  "canonicalId": "mumbai",
+  "canonicalName": "Mumbai",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 19.054999,
+    "lng": 72.8692035
+  },
+  "archetype": "urban_metro",
+  "verifiedPlaces": [
+    {
+      "id": "osm-node-537762970",
+      "name": "Kala Qila",
+      "category": "attraction",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 19.0509899,
+        "lng": 72.8601653
+      },
+      "description": "Notable attraction landmark in Kala Qila",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riwa_Fort",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Riwa_Fort",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.299Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q7338999",
+        "osmId": "node/537762970"
+      },
+      "score": 0.799,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-537766323",
+      "name": "माहीम किल्ला",
+      "category": "attraction",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 19.0420113,
+        "lng": 72.8381267
+      },
+      "description": "Notable attraction landmark in माहीम किल्ला",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahim_Fort",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mahim_Fort",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.299Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3633207",
+        "osmId": "node/537766323"
+      },
+      "score": 0.788,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.135,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-770452913",
+      "name": "Gilbert Hill",
+      "category": "peak",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 19.1205767,
+        "lng": 72.839801
+      },
+      "description": "Notable peak landmark in Gilbert Hill",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gilbert_Hill",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gilbert_Hill",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q8519695",
+        "osmId": "node/770452913"
+      },
+      "score": 0.769,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.116,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-674906629",
+      "name": "भाऊ दाजी लाड संग्रहालय",
+      "category": "museum",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9791636,
+        "lng": 72.8348012
+      },
+      "description": "Notable museum landmark in भाऊ दाजी लाड संग्रहालय",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dr._Bhau_Daji_Lad_Museum",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dr._Bhau_Daji_Lad_Museum",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5303985",
+        "osmId": "node/674906629"
+      },
+      "score": 0.764,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.111,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-4302253089",
+      "name": "Khada Parsi",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9715813,
+        "lng": 72.8324483
+      },
+      "description": "Notable monument landmark in Khada Parsi",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khada_Parsi",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khada_Parsi",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q139501815",
+        "osmId": "node/4302253089"
+      },
+      "score": 0.76,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.107,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-674769829",
+      "name": "हाजी अली दर्गा",
+      "category": "place_of_worship",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9828229,
+        "lng": 72.8089926
+      },
+      "description": "Notable place of worship landmark in हाजी अली दर्गा",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "officialWebsite": "https://www.hajialidargah.in/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haji_Ali_Dargah",
+      "sourceUrl": "https://www.hajialidargah.in/",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q542756",
+        "osmId": "node/674769829"
+      },
+      "score": 0.759,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-4343426454",
+      "name": "Mazagaon Fort",
+      "category": "ruins",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9670372,
+        "lng": 72.8429
+      },
+      "description": "Notable ruins landmark in Mazagaon Fort",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mazagaon_Fort",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mazagaon_Fort",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6798200",
+        "osmId": "node/4343426454"
+      },
+      "score": 0.759,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-4583583497",
+      "name": "Nariman Point",
+      "category": "attraction",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9253433,
+        "lng": 72.8180282
+      },
+      "address": "Sir Dorab Tata Road, Mumbai",
+      "city": "Mumbai",
+      "description": "Notable attraction landmark in Nariman Point",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "24/7",
+      "openingHoursVerified": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nariman_Point",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nariman_Point",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3632268",
+        "osmId": "node/4583583497"
+      },
+      "score": 0.757,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.084,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-marine-drive",
+      "name": "Marine Drive & Chowpatty Beach",
+      "category": "leisure",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9432,
+        "lng": 72.823
+      },
+      "description": "Iconic 3.6-kilometre arc of boulevard curving along Netaji Subhash Chandra Bose Road, famously known as the Queen’s Necklace when lit at night.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Enjoy Mumbai bhelpuri and kulfi at Girgaon Chowpatty at dusk."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + osm"
+      },
+      "score": 0.755,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.093,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q985828",
+        "osmId": "node/5287646853"
+      }
+    },
+    {
+      "id": "osm-node-2127352565",
+      "name": "Elephanta Caves",
+      "category": "attraction",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9630478,
+        "lng": 72.931902
+      },
+      "description": "Notable attraction landmark in Elephanta Caves",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "officialWebsite": "https://whc.unesco.org/en/list/244",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephanta_Caves",
+      "sourceUrl": "https://whc.unesco.org/en/list/244",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q649384",
+        "osmId": "node/2127352565"
+      },
+      "score": 0.751,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.098,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-5085177522",
+      "name": "Royal Opera House",
+      "category": "theatre",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9560477,
+        "lng": 72.8155711
+      },
+      "address": "Mama Paramanand Marg",
+      "description": "Notable theatre landmark in Royal Opera House",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Opera_House_(Mumbai)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Opera_House_(Mumbai)",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3210038",
+        "osmId": "node/5085177522"
+      },
+      "score": 0.75,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.097,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-gateway-of-india",
+      "name": "Gateway of India & Colaba",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.922,
+        "lng": 72.8347
+      },
+      "description": "The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India. It was erected to commemorate the landing of King George V of the United Kingdom for his coronation as the Emperor of India in December 1911 at Strand Road near Wellington...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Take the harbour ferry from here to Elephanta Caves UNESCO site."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q864862"
+      },
+      "score": 0.747,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.085,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1973436453",
+      "name": "नॅशनल गॅलरी ऑफ मॉडर्न आर्ट",
+      "category": "museum",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9258376,
+        "lng": 72.8313854
+      },
+      "address": "Mumbai",
+      "city": "Mumbai",
+      "description": "Notable museum landmark in नॅशनल गॅलरी ऑफ मॉडर्न आर्ट",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "officialWebsite": "https://www.ngmaindia.gov.in/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art%2C_Mumbai",
+      "sourceUrl": "https://www.ngmaindia.gov.in/",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q15261119",
+        "osmId": "node/1973436453"
+      },
+      "score": 0.739,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.086,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-648848209",
+      "name": "Belapur Fort",
+      "category": "fort",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 19.0088415,
+        "lng": 73.0287773
+      },
+      "description": "Notable fort landmark in Belapur Fort",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belapur_Fort",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Belapur_Fort",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:20:13.300Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q4881907",
+        "osmId": "node/648848209"
+      },
+      "score": 0.728,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.075,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:41:13.166Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Mumbai"
+    ],
+    "aliases": [
+      "Mumbai"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

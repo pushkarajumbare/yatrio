@@ -1,0 +1,70 @@
+{
+  "canonicalId": "kerala-munnar-backwaters",
+  "canonicalName": "Kerala (Munnar & Backwaters)",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Kerala",
+  "coordinates": {
+    "lat": 10.0889,
+    "lng": 77.0595
+  },
+  "archetype": "coastal_beach",
+  "verifiedPlaces": [
+    {
+      "id": "curated-eravikulam-national-park",
+      "name": "Eravikulam National Park & Rajamalai",
+      "category": "nature",
+      "archetype": "coastal_beach",
+      "coordinates": {
+        "lat": 10.15,
+        "lng": 77.0667
+      },
+      "description": "Sanctuary protecting the endangered Nilgiri Tahr mountain goat, featuring rolling grasslands and high views of Anamudi peak.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Advance ticket booking online is strongly recommended during peak weekends."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.786,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.121,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-12T08:04:56.096Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Kerala (Munnar & Backwaters)"
+    ],
+    "aliases": [
+      "Kerala (Munnar & Backwaters)"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

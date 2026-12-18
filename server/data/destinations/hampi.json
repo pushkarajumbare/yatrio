@@ -1,0 +1,70 @@
+{
+  "canonicalId": "hampi",
+  "canonicalName": "Hampi",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Karnataka",
+  "coordinates": {
+    "lat": 15.335,
+    "lng": 76.46
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "curated-vittala-temple",
+      "name": "Vijaya Vittala Temple & Stone Chariot",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 15.34,
+        "lng": 76.47
+      },
+      "description": "Masterpiece of Vijayanagara architecture featuring musical pillars and the world-famous carved stone chariot shrine.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1600100397937-cabb35678077?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Use the battery-operated buggies from the parking if traveling with elders."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.81,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-12T15:49:57.371Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Hampi"
+    ],
+    "aliases": [
+      "Hampi"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

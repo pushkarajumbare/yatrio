@@ -1,0 +1,66 @@
+{
+  "canonicalId": "rishikesh",
+  "canonicalName": "Rishikesh",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Uttarakhand",
+  "coordinates": {
+    "lat": 30.0869,
+    "lng": 78.2676
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "curated-beatles-ashram",
+      "name": "The Beatles Ashram (Chaurasi Kutia)",
+      "category": "culture",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 30.1147,
+        "lng": 78.3129
+      },
+      "description": "Former Maharishi Mahesh Yogi ashram where the Beatles stayed in 1968, adorned with graffiti art and meditation domes in Rajaji National Park.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "image": "https://images.unsplash.com/photo-1600100397608-f010f4439066?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Carry your camera for magnificent mural artwork and meditative forest atmosphere."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.792,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.127,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-11T20:00:53.947Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Rishikesh"
+    ],
+    "aliases": [
+      "Rishikesh"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

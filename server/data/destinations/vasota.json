@@ -1,0 +1,84 @@
+{
+  "canonicalId": "vasota",
+  "canonicalName": "Vasota",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 17.6642,
+    "lng": 73.6944
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-vasota-fort",
+      "name": "Vasota Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.6633,
+        "lng": 73.6948
+      },
+      "description": "Trek through dense jungle and climb the ancient stone pathways to witness breathtaking panoramic views of the Shivsagar lake.",
+      "whyVisit": "Trek through dense jungle and climb the ancient stone pathways to witness breathtaking panoramic views of the Shivsagar lake.",
+      "importance": "A legendary hill fort dating back to the Maratha empire, historically serving as a strategic stronghold and military outpost.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 240,
+      "entryFeeINR": 50,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-16T11:38:18.564Z",
+        "reason": "Verified by wikipedia"
+      }
+    },
+    {
+      "id": "poi-makrandgad",
+      "name": "Makrandgad",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.84933333,
+        "lng": 73.60338889
+      },
+      "description": "Embark on an exhilarating ridge climb offering majestic views of the surrounding Koyna valley ranges.",
+      "whyVisit": "Embark on an exhilarating ridge climb offering majestic views of the surrounding Koyna valley ranges.",
+      "importance": "An ancient hill fortification providing crucial historical context regarding Maratha regional surveillance.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 23,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 95,
+      "provenance": {
+        "source": "wikipedia",
+        "verified": true,
+        "confidence": 0.95,
+        "retrievedAt": "2026-12-16T11:38:18.674Z",
+        "reason": "Verified by wikipedia and wikipedia_coords"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T11:38:19.151Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Vasota"
+    ],
+    "aliases": [
+      "Vasota"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

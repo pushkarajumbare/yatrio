@@ -1,0 +1,75 @@
+{
+  "canonicalId": "prayagraj",
+  "canonicalName": "Prayagraj",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 25.4381302,
+    "lng": 81.8338005
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-photon-W/903260229",
+      "name": "Allahabad Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.4317475,
+        "lng": 81.8751163
+      },
+      "address": "Prayagraj, Allahabad, Uttar Pradesh",
+      "city": "Prayagraj",
+      "district": "Allahabad",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "description": "Real OpenStreetMap monument located near Prayagraj, Allahabad, Uttar Pradesh.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/903260229",
+      "score": 0.914,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T09:43:06.001Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q771105",
+        "osmId": "W/903260229"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:43:08.489Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Prayagraj"
+    ],
+    "aliases": [
+      "Prayagraj"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

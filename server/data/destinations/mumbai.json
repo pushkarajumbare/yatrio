@@ -1,0 +1,112 @@
+{
+  "canonicalId": "mumbai",
+  "canonicalName": "Mumbai",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.922,
+    "lng": 72.8347
+  },
+  "archetype": "urban_metro",
+  "verifiedPlaces": [
+    {
+      "id": "curated-gateway-of-india",
+      "name": "Gateway of India & Colaba",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.922,
+        "lng": 72.8347
+      },
+      "description": "The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India. It was erected to commemorate the landing of King George V of the United Kingdom for his coronation as the Emperor of India in December 1911 at Strand Road near Wellington...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Take the harbour ferry from here to Elephanta Caves UNESCO site."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q864862"
+      },
+      "score": 0.812,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.15,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-marine-drive",
+      "name": "Marine Drive & Chowpatty Beach",
+      "category": "leisure",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 18.9432,
+        "lng": 72.823
+      },
+      "description": "Iconic 3.6-kilometre arc of boulevard curving along Netaji Subhash Chandra Bose Road, famously known as the Queen’s Necklace when lit at night.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Enjoy Mumbai bhelpuri and kulfi at Girgaon Chowpatty at dusk."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.804,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.139,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:06.169Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Mumbai"
+    ],
+    "aliases": [
+      "Mumbai"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

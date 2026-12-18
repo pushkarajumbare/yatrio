@@ -1,0 +1,371 @@
+{
+  "canonicalId": "annapurna-base-camp",
+  "canonicalName": "Annapurna Base Camp",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 28.5309,
+    "lng": 83.878
+  },
+  "archetype": "alpine_trek",
+  "verifiedPlaces": [
+    {
+      "id": "osm-node-2935202256",
+      "name": "Tharpu Chull",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.5619937,
+        "lng": 83.8894197
+      },
+      "elevationM": 5695,
+      "description": "Tharpu Chuli or Tent Peak is one of the trekking peaks in the Nepali Himalaya range. The peak has a nice central position in the Annapurna Sanctuary. It is easier to climb than both Hiunchuli and Singu Chuli which also are trekking peaks of the Annapurna. The ascent requires ice climbing...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/2935202256",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:39.864Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3695902",
+        "osmId": "node/2935202256"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tharpu_Chuli_Summit.jpg/960px-Tharpu_Chuli_Summit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.801,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.139,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-727097756",
+      "name": "Hiunchuli",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.51,
+        "lng": 83.85
+      },
+      "elevationM": 6441,
+      "description": "Hiunchuli (Nepali: हिउँचुली) is a peak situated in the Annapurna massif of the Gandaki Province in north-central Nepal. The mountain is an extension of the Annapurna South. Between this peak and the Machapuchare is a narrow section of the Modi Khola valley that constitutes the sole...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/727097756",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:39.863Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3138689",
+        "osmId": "node/727097756"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Himchuli_Peak.jpg/960px-Himchuli_Peak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.801,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.139,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-727090665",
+      "name": "Annapurna South",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.5183959,
+        "lng": 83.8063433
+      },
+      "elevationM": 7219,
+      "description": "Annapurna South (Nepali: अन्नपूर्ण दक्षिण) is a mountain in the Annapurna Himal range of the Himalayas located in Nepal, and the 100th-highest mountain in the world. It is the 5th highest peak of the Annapurna mountain range. It was first ascended in 1964, and is 7,219 metres (23...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/727090665",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:39.863Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q20190791",
+        "osmId": "node/727090665"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Annapurna_South-4588.jpg/960px-Annapurna_South-4588.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.791,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.129,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-727108156",
+      "name": "Machapuchare",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.4979796,
+        "lng": 83.9458756
+      },
+      "elevationM": 6993,
+      "description": "Machapuchare, Machhapuchchhre or Machhapuchhre (Nepali: माछापुच्छ्रे, lit. 'fishtail'; Tamu: कतासुँ क्लिको), is a mountain situated in the Annapurna massif of Gandaki Province, north-central Nepal. Its highest peak has never been officially climbed due to the impossibility of gaining...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Machapuchare",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Machapuchare",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:39.863Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q1051394",
+        "osmId": "node/727108156"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Machapuchare_close-up_of_summit_ridge.jpg/960px-Machapuchare_close-up_of_summit_ridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.789,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.127,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-289923681",
+      "name": "अन्नपूर्ण",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.5958063,
+        "lng": 83.8199199
+      },
+      "elevationM": 8091,
+      "description": "Annapurna (; Nepali: अन्नपूर्ण) is a massif in the Himalayas in north-central Nepal that includes one peak over 8,000 metres (26,247 ft), thirteen peaks over 7,000 metres (22,966 ft), and sixteen more over 6,000 metres (19,685 ft). The massif is 55 kilometres (34 mi) long, and is...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Annapurna",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Annapurna",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-15T12:32:39.863Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q159621",
+        "osmId": "node/289923681"
+      },
+      "score": 0.784,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.122,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Annapurna_Massif_Aerial_View.jpg/960px-Annapurna_Massif_Aerial_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "osm-node-2883814670",
+      "name": "Tarke Kang",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.6073547,
+        "lng": 83.886437
+      },
+      "elevationM": 7193,
+      "description": "Notable peak landmark in Tarke Kang",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/2883814670",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T12:32:39.864Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2883814670",
+        "wikidataQid": "Q31652628"
+      },
+      "score": 0.777,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.124,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2935182022",
+      "name": "Gangapurna",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.605655,
+        "lng": 83.9635144
+      },
+      "elevationM": 7455,
+      "description": "Notable peak landmark in Gangapurna",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Gangapurna",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Gangapurna",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T12:32:39.864Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2935182022",
+        "wikidataQid": "Q1133863"
+      },
+      "score": 0.768,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.115,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2935181986",
+      "name": "अन्नपूर्णा III",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.5853509,
+        "lng": 83.9891091
+      },
+      "elevationM": 7555,
+      "description": "Notable peak landmark in अन्नपूर्णा III",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/2935181986",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T12:32:39.864Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2935181986",
+        "wikidataQid": "Q564576"
+      },
+      "score": 0.766,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.113,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-727440357",
+      "name": "Tilicho Peak",
+      "category": "peak",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 28.682918,
+        "lng": 83.8114792
+      },
+      "elevationM": 7134,
+      "description": "Notable peak landmark in Tilicho Peak",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/727440357",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-15T12:32:39.863Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/727440357",
+        "wikidataQid": "Q2143811"
+      },
+      "score": 0.749,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.096,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:07.875Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Annapurna Base Camp"
+    ],
+    "aliases": [
+      "Annapurna Base Camp"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

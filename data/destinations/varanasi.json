@@ -1,0 +1,233 @@
+{
+  "canonicalId": "varanasi",
+  "canonicalName": "Varanasi",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Uttar Pradesh",
+  "coordinates": {
+    "lat": 25.3176,
+    "lng": 82.9739
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "curated-dashashwamedh-ghat",
+      "name": "Dashashwamedh Ghat & Evening Aarti",
+      "category": "spiritual",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.3076,
+        "lng": 83.0107
+      },
+      "description": "Dashashwamedh Ghat is a main ghat in Varanasi located on the Ganges River in Uttar Pradesh, India. It is located close to Vishwanath Temple. \nThere are two Hindu legends associated with the ghat: according to one, Brahma   performed ten Ashwamedha yajna here, and in another, ten Ashwamedha...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Arrive by 5:15 PM for good viewing spots or hire an anchored boat on the river."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.918,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.133,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3630402"
+      }
+    },
+    {
+      "id": "curated-assi-ghat",
+      "name": "Assi Ghat Sunrise & Subah-e-Banaras",
+      "category": "spiritual",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.2894,
+        "lng": 83.0069
+      },
+      "description": "Located at the southern end where River Assi meets the Ganges, famed for morning classical music, yoga recitals, and student gatherings.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Try hot lemon chai and Banarasi jalebis at adjacent roadside stalls."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.915,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.13,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-sarnath",
+      "name": "Sarnath Deer Park & Dhamek Stupa",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.3811,
+        "lng": 83.0214
+      },
+      "description": "Historic deer park where Gautama Buddha gave his first sermon after enlightenment. Home to ancient Ashokan pillars and monasteries.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Visit the ASI Archaeological Museum next to the site for the original Lion Capital."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.898,
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.113,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "osm-node-988809629",
+      "name": "Munshi Ghat",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.3054507,
+        "lng": 83.0097583
+      },
+      "description": "Notable attraction landmark in Munshi Ghat",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "accessibility": "Not wheelchair accessible",
+      "sourceUrl": "https://www.openstreetmap.org/node/988809629",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T10:41:38.581Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q15983446",
+        "osmId": "node/988809629"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Munshi_Ghat_in_Varanasi.jpg/960px-Munshi_Ghat_in_Varanasi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.796,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.134,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1538127100",
+      "name": "Manikarnika Ghat",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 25.3107682,
+        "lng": 83.014021
+      },
+      "address": "Varanasi",
+      "city": "Varanasi",
+      "description": "Manikarnika Ghat (Hindi: मणिकर्णिका घाट) is one of the oldest and sacred ghats on the banks of the River Ganges, in the city of Varanasi in the Indian state of Uttar Pradesh. It is included in the 84 ghats of Varanasi. \nIt is widely known as a Varanasi's principal cremation ground...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "accessibility": "Not wheelchair accessible",
+      "sourceUrl": "https://www.openstreetmap.org/node/1538127100",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T10:41:38.581Z",
+        "reason": "Verified via Wikidata cross-reference",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q3630417",
+        "osmId": "node/1538127100"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Manikarnika_Ghat%2C_Varanasi%2C_Uttar_Pradesh%2C_India_%282011%29_5.jpg/960px-Manikarnika_Ghat%2C_Varanasi%2C_Uttar_Pradesh%2C_India_%282011%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.794,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:41:44.625Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Varanasi"
+    ],
+    "aliases": [
+      "Varanasi"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

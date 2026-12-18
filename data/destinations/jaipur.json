@@ -1,0 +1,309 @@
+{
+  "canonicalId": "jaipur",
+  "canonicalName": "Jaipur",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Rajasthan",
+  "coordinates": {
+    "lat": 26.9154576,
+    "lng": 75.8189817
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "curated-hawa-mahal",
+      "name": "Hawa Mahal (Palace of Winds)",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9239,
+        "lng": 75.8267
+      },
+      "description": "The Hawa Mahal is a palace in the city of Jaipur, Rajasthan, India. Built from red and pink sandstone, it is on the edge of the City Palace, Jaipur, and extends to the Zenana, or women's chambers.\nHawa Mahal, also known as the \"Palace of Winds\", was built in 1799 by Maharaja Sawai...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Cross the street to Tattoo Cafe rooftop for postcard-perfect photography angles."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q836531",
+        "osmId": "node/542886858"
+      },
+      "score": 0.827,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "openingHours": "Mon-Su 09:00-18:30"
+    },
+    {
+      "id": "osm-node-542886857",
+      "name": "जंतर मंतर, जयपुर",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9247389,
+        "lng": 75.8244663
+      },
+      "address": "Jaipur, Rajasthan",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "IN",
+      "description": "The Jantar Mantar is a collection of 19 astronomical instruments built by the Rajput king Sawai Jai Singh, the founder of Jaipur, Rajasthan, India. The monument was completed in 1734. It features the world's largest stone sundial, and is a UNESCO World Heritage Site. It is near City...",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/542886857",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T10:24:33.327Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q508634",
+        "osmId": "node/542886857"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/960px-Jantar_Mantar_at_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.807,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.145,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-9867154017",
+      "name": "Amrapali Museum",
+      "category": "museum",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9150126,
+        "lng": 75.8019066
+      },
+      "description": "Notable museum landmark in Amrapali Museum",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/9867154017",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T10:24:33.328Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q117473179",
+        "osmId": "node/9867154017"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/AMRAPALI_MUSEUM%2C_JAIPUR.jpg/960px-AMRAPALI_MUSEUM%2C_JAIPUR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.805,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.143,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "curated-amber-fort",
+      "name": "Amer (Amber) Fort & Maota Lake",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9855,
+        "lng": 75.8513
+      },
+      "description": "Imposing hilltop fort-palace built from yellow and pink sandstone, celebrated for the intricate Sheesh Mahal (Mirror Palace) and courtyards.",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Take golf carts or walk up rather than riding elephants for animal welfare."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + osm"
+      },
+      "score": 0.796,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.114,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q456817",
+        "osmId": "node/2598753117"
+      },
+      "openingHours": "Mo-Su 08:00-17:30"
+    },
+    {
+      "id": "osm-node-542960968",
+      "name": "Jaighar Fort",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9846903,
+        "lng": 75.8453997
+      },
+      "description": "Notable attraction landmark in Jaighar Fort",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "Mo-Su 09:00-18:30",
+      "openingHoursVerified": true,
+      "sourceUrl": "https://www.openstreetmap.org/node/542960968",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:24:33.327Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q2722759",
+        "osmId": "node/542960968"
+      },
+      "score": 0.788,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.115,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-8384426537",
+      "name": "Jaivan Canon",
+      "category": "cannon",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9799818,
+        "lng": 75.8438155
+      },
+      "description": "Notable cannon landmark in Jaivan Canon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaivana_Cannon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jaivana_Cannon",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:24:33.328Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6124312",
+        "osmId": "node/8384426537"
+      },
+      "score": 0.77,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.117,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-8171738003",
+      "name": "Neota Dam",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.8039663,
+        "lng": 75.6811564
+      },
+      "description": "Notable attraction landmark in Neota Dam",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nevta_Dam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nevta_Dam",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-17T10:24:33.328Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q108439897",
+        "osmId": "node/8171738003"
+      },
+      "score": 0.724,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.071,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:41:30.690Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Jaipur"
+    ],
+    "aliases": [
+      "Jaipur"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

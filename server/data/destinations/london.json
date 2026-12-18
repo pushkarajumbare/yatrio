@@ -1,0 +1,233 @@
+{
+  "canonicalId": "london",
+  "canonicalName": "London",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Greater London",
+  "coordinates": {
+    "lat": 51.5074,
+    "lng": -0.1278
+  },
+  "archetype": "urban_metro",
+  "verifiedPlaces": [
+    {
+      "id": "poi-westminster-abbey",
+      "name": "Westminster Abbey",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 51.49944444,
+        "lng": -0.1275
+      },
+      "description": "Visitors can walk the hallowed halls where every English and British monarch has been crowned since 1066.",
+      "whyVisit": "Visitors can walk the sacred aisles where British monarchs have been crowned since 1066 and view memorials to literary and scientific greats.",
+      "importance": "It is the traditional coronation church of the British monarchy and a masterpiece of English Gothic architecture holding profound national significance.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 29,
+      "openingHours": "Closed on Sunday",
+      "score": 0.831,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:37.350Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.146,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-st--paul-s-cathedral",
+      "name": "St. Paul's Cathedral",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 51.5138,
+        "lng": -0.0983
+      },
+      "description": "Visitors can admire Sir Christopher Wren's baroque masterpiece and climb to the Golden Gallery for breathtaking city vistas.",
+      "whyVisit": "Travelers can climb Christopher Wren's majestic dome for panoramic views of the city and marvel at the breathtaking interior mosaics.",
+      "importance": "As a masterpiece of English Baroque architecture, it serves as the spiritual heart of the City of London and a resilient symbol of national unity.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on Sunday",
+      "score": 0.826,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:37.348Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-victoria-and-albert-museum",
+      "name": "Victoria and Albert Museum",
+      "category": "culture",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 51.49666667,
+        "lng": -0.17194444
+      },
+      "description": "Visitors can wander through breathtaking galleries dedicated to world-class fashion, sculpture, and design.",
+      "whyVisit": "Visitors can wander through breathtaking exhibitions of world-class decorative arts, fashion, sculpture, and design spanning over 5,000 years.",
+      "importance": "It is recognized globally as the world's leading museum of art, design, and performance, celebrating human creativity in all its forms.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.821,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:37.355Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.136,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-natural-history-museum",
+      "name": "Natural History Museum",
+      "category": "culture",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 51.49611111,
+        "lng": -0.17638889
+      },
+      "description": "Visitors experience awe-inspiring dinosaur skeletons and stunning Romanesque architecture in South Kensington.",
+      "whyVisit": "Guests can marvel at stunning dinosaur skeletons and wondrous galleries dedicated to the planet's diverse natural history inside a gorgeous Romanesque building.",
+      "importance": "It is a world-leading science research center and museum that fosters public appreciation and scientific study of the natural world.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.82,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:37.352Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.135,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-the-british-museum",
+      "name": "The British Museum",
+      "category": "culture",
+      "coordinates": {
+        "lat": 51.5194,
+        "lng": -0.127
+      },
+      "description": "Vast museum dedicated to human history, art, and culture, housing the Rosetta Stone and Parthenon sculptures under the Great Court glass dome.",
+      "whyVisit": "Visitors can explore vast global collections of art and artifacts spanning two million years of human history under the magnificent Great Court glass roof.",
+      "importance": "It is a world-renowned institution that preserves and displays the shared cultural heritage of humanity, making it critically important to global historical understanding.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "score": 0.809,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:37.344Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.144,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-tower-bridge---tower-of-london",
+      "name": "Tower Bridge & Tower of London",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 51.5055,
+        "lng": -0.0754
+      },
+      "description": "Victorian Gothic suspension bridge paired with the historic 11th-century castle holding the British Crown Jewels.",
+      "whyVisit": "Guests can walk across iconic Victorian high-level glass floor walkways and explore centuries of royal prison history inside the formidable medieval fortress.",
+      "importance": "This landmark pairing is a defining symbol of London's royal and architectural heritage, having stood guard over the River Thames for nearly a millennium.",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 34.8,
+      "score": 0.796,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:14:37.346Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q62378"
+      },
+      "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.134,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T11:35:25.697Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "London"
+    ],
+    "aliases": [
+      "London"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

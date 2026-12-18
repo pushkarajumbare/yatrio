@@ -1,0 +1,247 @@
+{
+  "canonicalId": "kashmir-valley",
+  "canonicalName": "Kashmir Valley",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Jammu and Kashmir",
+  "coordinates": {
+    "lat": 34.0837,
+    "lng": 74.7973
+  },
+  "bbox": [
+    74.7807745,
+    34.0647731,
+    74.7808745,
+    34.0648731
+  ],
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-dal-lake",
+      "name": "Dal Lake",
+      "category": "lake",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.12,
+        "lng": 74.87
+      },
+      "description": "Glide on a traditional shikara boat amidst floating gardens and vibrant houseboats.",
+      "whyVisit": "Visitors can experience serene shikara rides and witness the unique floating vegetable markets.",
+      "importance": "It is the iconic heart of Srinagar, holding immense cultural and ecological significance for Kashmir.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 50,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.668Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-shankaracharya-temple",
+      "name": "Shankaracharya Temple",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.07888889,
+        "lng": 74.84361111
+      },
+      "description": "Climb up to enjoy panoramic views of Srinagar city and Dal Lake from above.",
+      "whyVisit": "Visitors enjoy panoramic aerial views of Srinagar city and Dal Lake from this hilltop shrine.",
+      "importance": "Dedicated to Lord Shiva, this ancient temple holds deep spiritual roots and dates back centuries.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.670Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-khanqah-e-mu-alla",
+      "name": "Khanqah-e-Mu'alla",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.091248,
+        "lng": 74.807771
+      },
+      "description": "Marvel at the intricate papier-mâché work and traditional wooden architecture.",
+      "whyVisit": "Visitors can admire the stunning wooden architecture and peaceful spiritual ambience on the riverbank.",
+      "importance": "It is one of the oldest Muslim shrines in Kashmir, showcasing traditional papier-mâché work and woodwork.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.672Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-nigeen-lake",
+      "name": "Nigeen Lake",
+      "category": "lake",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.11388889,
+        "lng": 74.83222222
+      },
+      "description": "Experience a quieter, pristine lake surrounded by willow and poplar trees.",
+      "whyVisit": "Visitors experience a quieter, less crowded alternative to Dal Lake surrounded by willow and poplar trees.",
+      "importance": "It is historically prized for its pristine waters and exclusivity among traditional houseboat dwellers.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 30,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.673Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-shalimar-bagh",
+      "name": "Shalimar Bagh",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.1497073,
+        "lng": 74.873228
+      },
+      "description": "Stroll through terraced lawns, cascading fountains, and ancient chinar trees.",
+      "whyVisit": "Visitors can stroll through terraced lawns, cascading fountains, and ancient chinar trees.",
+      "importance": "Built by Mughal Emperor Jahangir, it represents the pinnacle of Mughal horticulture and landscaping.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 12,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.675Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-nishat-bagh",
+      "name": "Nishat Bagh",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.125,
+        "lng": 74.881
+      },
+      "description": "Admire the twelve terraces representing zodiac signs against the backdrop of Zanskar mountains.",
+      "whyVisit": "Visitors can walk up its twelve grand terraces while enjoying direct vistas across Dal Lake.",
+      "importance": "Designed by Asif Khan, the elder brother of Nur Jahan, it is the second largest Mughal garden in Kashmir.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 12,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.677Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-pahalgam-valley",
+      "name": "Pahalgam Valley",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.01,
+        "lng": 75.19
+      },
+      "description": "Walk alongside the roaring Lidder River through pine forests and lush meadows.",
+      "whyVisit": "Visitors experience breathtaking alpine scenery, pine forests, and the rushing waters of the Lidder River.",
+      "importance": "It serves as a vital cultural and natural anchor for Himalayan valley tourism and the annual Amarnath Yatra.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 37,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 240,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.678Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-gulmarg-gondola",
+      "name": "Gulmarg Gondola",
+      "category": "adventure",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.04527778,
+        "lng": 74.38444444
+      },
+      "description": "Ride one of the world's highest cable cars for breathtaking alpine views.",
+      "whyVisit": "Visitors ride one of the world's highest cable cars to witness spectacular snow-capped Himalayan peaks.",
+      "importance": "It is a pioneering engineering feat that opened up the high-altitude winter sports playground of Gulmarg.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 38,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 110,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-15T12:43:17.680Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-15T12:43:17.680Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Kashmir Valley"
+    ],
+    "aliases": [
+      "Kashmir Valley"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

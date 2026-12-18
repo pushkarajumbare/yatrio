@@ -1,0 +1,65 @@
+{
+  "canonicalId": "alibag",
+  "canonicalName": "Alibag",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 18.6414,
+    "lng": 72.8722
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-revdanda-fort",
+      "name": "Revdanda Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.546867,
+        "lng": 72.924679
+      },
+      "description": "Wander amidst majestic Portuguese ruins swallowed by creeping vines and palm groves.",
+      "whyVisit": "Explore moss-covered fortifications heavily reclaimed by coconut palms and dense tropical vegetation.",
+      "importance": "A strategically significant Portuguese stronghold established in 1524 where historically important naval treaties were signed.",
+      "isNearbyExcursion": true,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "score": 0.761,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-16T16:12:13.276Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q24909257"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.099,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T16:12:24.485Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Alibag"
+    ],
+    "aliases": [
+      "Alibag"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

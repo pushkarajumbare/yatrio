@@ -1,0 +1,2202 @@
+[
+  {
+    "canonicalId": "bhoom",
+    "canonicalName": "Bhoom",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Maharashtra",
+    "coordinates": {
+      "lat": 18.4596302,
+      "lng": 75.6598088
+    },
+    "archetype": "heritage_cultural",
+    "verifiedPlaces": [
+      {
+        "id": "excursion-paranda-fort",
+        "name": "Paranda Fort",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.2575,
+          "lng": 75.4497
+        },
+        "description": "Historic 15th-century military fortification with preserved stone bastions and ancient ramparts. (25 km, ~35 mins drive)",
+        "whyVisit": "Explore a magnificent medieval fort featuring unique military architecture, moats, and ancient bastions.",
+        "importance": "Historical stronghold of the Deccan sultanates with immense architectural significance.",
+        "isNearbyExcursion": true,
+        "distanceFromHubKm": 25,
+        "travelTimeFromHubText": "25 km, ~35 mins drive",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "score": 100,
+        "tips": [
+          "Travel time: 25 km, ~35 mins drive. Start mid-morning to make the most of daylight."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "retrievedAt": "2026-12-08T12:41:15.658Z",
+          "reason": "Matched curated destination knowledge repository"
+        }
+      },
+      {
+        "id": "excursion-yedshi-ramling-ghat-wildlife-sanctuary",
+        "name": "Yedshi Ramling Ghat Wildlife Sanctuary",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.3308,
+          "lng": 75.9228
+        },
+        "description": "Dry deciduous sanctuary in Balaghat range sheltering Chinkara gazelles, peacocks, and the ancient Hemadpanthi Ramling Temple. (45 km, ~1 hour drive)",
+        "whyVisit": "Discover diverse flora, fauna, and scenic green ghats offering peaceful nature walks.",
+        "importance": "Protects regional biodiversity and provides a vital green lung for the Dharashiv district.",
+        "isNearbyExcursion": true,
+        "distanceFromHubKm": 45,
+        "travelTimeFromHubText": "45 km, ~1 hour drive",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 50,
+        "score": 100,
+        "tips": [
+          "Travel time: 45 km, ~1 hour drive. Start mid-morning to make the most of daylight."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "retrievedAt": "2026-12-08T12:41:15.662Z",
+          "reason": "Matched curated destination knowledge repository"
+        }
+      },
+      {
+        "id": "excursion-dharashiv-caves",
+        "name": "Dharashiv Caves",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.2045,
+          "lng": 76.0468
+        },
+        "description": "Ancient 6th-century rock-cut cave complex with historic Jain and Buddhist sculptures on the Balaghat hills. (55 km, ~1.2 hours drive)",
+        "whyVisit": "Witness rock-cut architecture dating back to the 5th-7th centuries CE with Buddhist and Jain shrines.",
+        "importance": "Significant ancient rock-cut cave heritage reflecting early religious art and monastic life.",
+        "isNearbyExcursion": true,
+        "distanceFromHubKm": 55,
+        "travelTimeFromHubText": "55 km, ~1.2 hours drive",
+        "estimatedDurationMinutes": 150,
+        "entryFeeINR": 0,
+        "score": 100,
+        "tips": [
+          "Travel time: 55 km, ~1.2 hours drive. Start mid-morning to make the most of daylight."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "retrievedAt": "2026-12-08T12:41:15.664Z",
+          "reason": "Matched curated destination knowledge repository"
+        }
+      },
+      {
+        "id": "poi-solapur-bhuikot-fort",
+        "name": "Solapur Bhuikot Fort",
+        "category": "Historical Fort",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 17.6703,
+          "lng": 75.9011
+        },
+        "description": "Walk through the sprawling moat-surrounded ruins and tranquil gardens of this medieval fortification.",
+        "whyVisit": "Walk through centuries-old ramparts surrounded by water bodies and historic cannons.",
+        "importance": "A key medieval fortification that witnessed numerous regional power shifts.",
+        "isNearbyExcursion": true,
+        "distanceFromHubKm": 91,
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 20,
+        "openingHours": "Closed on ",
+        "score": 100,
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "retrievedAt": "2026-12-08T12:41:15.666Z",
+          "reason": "Matched curated destination knowledge repository"
+        }
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-10",
+    "updatedAt": "2026-12-08T12:41:16.137Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Bhoom"
+      ],
+      "aliases": [
+        "Bhoom"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "lonavala",
+    "canonicalName": "Lonavala",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Maharashtra",
+    "coordinates": {
+      "lat": 18.7503694,
+      "lng": 73.4069436
+    },
+    "archetype": "heritage_cultural",
+    "verifiedPlaces": [
+      {
+        "id": "poi-karla-caves",
+        "name": "Karla Caves",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.78333333,
+          "lng": 73.47055556
+        },
+        "description": "Explore ancient rock-cut Buddhist shrines featuring magnificent pillars and stupas.",
+        "whyVisit": "Explore ancient rock-cut Buddhist shrines featuring magnificent pillars and stupas.",
+        "importance": "These 2nd-century BC caves represent some of the finest examples of early Indian rock-cut architecture.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "morning",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 25,
+        "openingHours": "Closed on ",
+        "score": 99,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:43.516Z",
+          "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+        }
+      },
+      {
+        "id": "poi-bhaja-caves",
+        "name": "Bhaja Caves",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.72777778,
+          "lng": 73.48194444
+        },
+        "description": "Discover intricate wood-equivalent rock architecture and ancient stupas.",
+        "whyVisit": "Discover intricate wood-equivalent rock architecture and ancient stupas.",
+        "importance": "A group of 22 rock-cut caves dating back to the 2nd century BC, significant for studying early Hinayana Buddhism.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "morning",
+        "estimatedDurationMinutes": 90,
+        "entryFeeINR": 25,
+        "openingHours": "Closed on ",
+        "score": 99,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:43.511Z",
+          "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+        }
+      },
+      {
+        "id": "poi-lohagad-fort",
+        "name": "Lohagad Fort",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.70888889,
+          "lng": 73.47666667
+        },
+        "description": "Hike up to a historic hill fort offering panoramic views of the surrounding Sahyadri ranges.",
+        "whyVisit": "Hike up to a historic hill fort offering panoramic views of the surrounding Sahyadri ranges.",
+        "importance": "An iconic hill fort conquered by several dynasties including the Marathas and Mughals, holding immense historical value.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "afternoon",
+        "estimatedDurationMinutes": 150,
+        "entryFeeINR": 0,
+        "openingHours": "Closed on ",
+        "score": 98,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:43.543Z",
+          "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+        }
+      },
+      {
+        "id": "poi-bhushi-dam",
+        "name": "Bhushi Dam",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.72273889,
+          "lng": 73.39646111
+        },
+        "description": "Relax by the cascading water steps and enjoy the scenic reservoir atmosphere.",
+        "whyVisit": "Relax by the cascading water steps and enjoy the scenic reservoir atmosphere.",
+        "importance": "A popular masonry dam built on the Indrayani River, renowned for its picturesque overflow during and post-monsoon.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "evening",
+        "estimatedDurationMinutes": 60,
+        "entryFeeINR": 0,
+        "openingHours": "Closed on ",
+        "score": 98,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:43.608Z",
+          "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+        }
+      },
+      {
+        "id": "poi-lonavala-lake",
+        "name": "Lonavala Lake",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.74806,
+          "lng": 73.40722
+        },
+        "description": "Take a peaceful stroll along the scenic waterfront surrounded by nature.",
+        "whyVisit": "Take a peaceful stroll along the scenic waterfront surrounded by nature.",
+        "importance": "An important natural water body fed by the Indrayani River, providing a serene escape close to the town center.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "evening",
+        "estimatedDurationMinutes": 45,
+        "entryFeeINR": 0,
+        "openingHours": "Closed on ",
+        "score": 95,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:45.156Z",
+          "reason": "Verified by osm_geocoding and wikipedia and wikipedia_coords"
+        }
+      },
+      {
+        "id": "poi-bedse-caves",
+        "name": "Bedse Caves",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.7213372,
+          "lng": 73.5350224
+        },
+        "description": "Explore lesser-known, highly ornate Buddhist rock-cut caves featuring massive carved columns.",
+        "whyVisit": "Explore lesser-known, highly ornate Buddhist rock-cut caves featuring massive carved columns.",
+        "importance": "A stunning 1st-century BCE archaeological site showcasing exquisite early Indian architectural detailing.",
+        "isNearbyExcursion": true,
+        "bestTimeOfDay": "morning",
+        "estimatedDurationMinutes": 90,
+        "entryFeeINR": 25,
+        "openingHours": "Closed on ",
+        "score": 96,
+        "provenance": {
+          "source": "osm",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:48.771Z",
+          "reason": "Verified by osm_geocoding"
+        }
+      },
+      {
+        "id": "poi-visapur-fort",
+        "name": "Visapur Fort",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.7247,
+          "lng": 73.4914
+        },
+        "description": "Trek through ruins and waterfalls along the ancient stone pathways of a hill fort.",
+        "whyVisit": "Trek through ruins and waterfalls along the ancient stone pathways of a hill fort.",
+        "importance": "Built by the first Peshwa of the Maratha Empire, this fort sits higher than Lohagad and has significant military history.",
+        "isNearbyExcursion": false,
+        "bestTimeOfDay": "morning",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "openingHours": "Closed on ",
+        "score": 97,
+        "provenance": {
+          "source": "wikipedia",
+          "verified": true,
+          "confidence": 0.95,
+          "retrievedAt": "2026-12-10T17:30:49.104Z",
+          "reason": "Verified by wikipedia"
+        }
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-10",
+    "updatedAt": "2026-12-10T17:30:49.133Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Lonavala"
+      ],
+      "aliases": [
+        "Lonavala"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "manali",
+    "canonicalName": "Manali",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Himachal Pradesh",
+    "coordinates": {
+      "lat": 32.2432,
+      "lng": 77.1892
+    },
+    "archetype": "alpine_trek",
+    "verifiedPlaces": [
+      {
+        "id": "curated-hadimba-temple",
+        "name": "Hadimba Wooden Temple & Dhungri Forest",
+        "category": "heritage",
+        "archetype": "alpine_trek",
+        "coordinates": {
+          "lat": 32.2483,
+          "lng": 77.1805
+        },
+        "description": "Historic 1553 pagoda-style wooden temple dedicated to Hidimbi Devi, set amidst towering centuries-old deodar cedar forests.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "image": "https://images.unsplash.com/photo-1579619564365-03554da8239e?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Visit early in the morning for serene forest walks without crowds."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.812,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.147,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-solang-valley",
+        "name": "Solang Valley Adventure Grounds",
+        "category": "adventure",
+        "archetype": "alpine_trek",
+        "coordinates": {
+          "lat": 32.3166,
+          "lng": 77.1575
+        },
+        "description": "Solang Valley derives its name from a combination of the words Solang (Nearby village) and Nallah (water stream). It is a side valley at the top of the Kullu Valley in Himachal Pradesh, India 14 km northwest of the resort town Manali on the way to Rohtang Pass, and is known for its...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "image": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Confirm certified operators for tandem paragliding before booking."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q12069422"
+        },
+        "score": 0.786,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.124,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-10",
+    "updatedAt": "2026-12-11T15:45:35.862Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Manali"
+      ],
+      "aliases": [
+        "Manali"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "jaipur",
+    "canonicalName": "Jaipur",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Rajasthan",
+    "coordinates": {
+      "lat": 26.9124,
+      "lng": 75.7873
+    },
+    "archetype": "heritage_cultural",
+    "verifiedPlaces": [
+      {
+        "id": "curated-hawa-mahal",
+        "name": "Hawa Mahal (Palace of Winds)",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 26.9239,
+          "lng": 75.8267
+        },
+        "description": "Iconic five-story honeycomb structure with 953 finely carved windows (jharokhas) engineered to funnel breeze into royal chambers.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Cross the street to Tattoo Cafe rooftop for postcard-perfect photography angles."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.797,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.132,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-amber-fort",
+        "name": "Amer (Amber) Fort & Maota Lake",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 26.9855,
+          "lng": 75.8513
+        },
+        "description": "Imposing hilltop fort-palace built from yellow and pink sandstone, celebrated for the intricate Sheesh Mahal (Mirror Palace) and courtyards.",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Take golf carts or walk up rather than riding elephants for animal welfare."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.771,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.106,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-10",
+    "updatedAt": "2026-12-11T15:45:42.497Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Jaipur"
+      ],
+      "aliases": [
+        "Jaipur"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "goa",
+    "canonicalName": "Goa",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Goa",
+    "coordinates": {
+      "lat": 15.2993,
+      "lng": 74.124
+    },
+    "archetype": "coastal_beach",
+    "verifiedPlaces": [
+      {
+        "id": "curated-basilica-of-bom-jesus",
+        "name": "Basilica of Bom Jesus (Old Goa)",
+        "category": "heritage",
+        "archetype": "coastal_beach",
+        "coordinates": {
+          "lat": 15.5009,
+          "lng": 73.9116
+        },
+        "description": "UNESCO World Heritage Roman Catholic basilica holding the mortal remains of St. Francis Xavier, an architectural marvel of baroque style.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1590393282054-9721ee8b19bd?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Maintain church silence and respectful dress codes."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.678,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.013,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-palolem-beach",
+        "name": "Palolem Beach & Butterfly Island",
+        "category": "nature",
+        "archetype": "coastal_beach",
+        "coordinates": {
+          "lat": 15.01,
+          "lng": 74.0232
+        },
+        "description": "Crescent-shaped white sand beach in Canacona with calm turquoise waters, colourful beach huts, and dolphin spotting boat trips.",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Kayak to Butterfly Island during low tide or enjoy sunset dining on the sand."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.67,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.005,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:19:15.637Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Goa"
+      ],
+      "aliases": [
+        "Goa"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "varanasi",
+    "canonicalName": "Varanasi",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Uttar Pradesh",
+    "coordinates": {
+      "lat": 25.3176,
+      "lng": 82.9739
+    },
+    "archetype": "heritage_cultural",
+    "verifiedPlaces": [
+      {
+        "id": "curated-dashashwamedh-ghat",
+        "name": "Dashashwamedh Ghat & Evening Aarti",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 25.3076,
+          "lng": 83.0107
+        },
+        "description": "The main and liveliest ghat in Varanasi where the spectacular Ganga Aarti ceremony takes place every evening with synchronized brass lamps and chant resonance.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Arrive by 5:15 PM for good viewing spots or hire an anchored boat on the river."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.798,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.133,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-assi-ghat",
+        "name": "Assi Ghat Sunrise & Subah-e-Banaras",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 25.2894,
+          "lng": 83.0069
+        },
+        "description": "Located at the southern end where River Assi meets the Ganges, famed for morning classical music, yoga recitals, and student gatherings.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Try hot lemon chai and Banarasi jalebis at adjacent roadside stalls."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.795,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.13,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-sarnath",
+        "name": "Sarnath Deer Park & Dhamek Stupa",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 25.3811,
+          "lng": 83.0214
+        },
+        "description": "Historic deer park where Gautama Buddha gave his first sermon after enlightenment. Home to ancient Ashokan pillars and monasteries.",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Visit the ASI Archaeological Museum next to the site for the original Lion Capital."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.778,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.113,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:19:15.674Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Varanasi"
+      ],
+      "aliases": [
+        "Varanasi"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "mumbai",
+    "canonicalName": "Mumbai",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Maharashtra",
+    "coordinates": {
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    "archetype": "urban_metro",
+    "verifiedPlaces": [
+      {
+        "id": "curated-marine-drive",
+        "name": "Marine Drive & Chowpatty Beach",
+        "category": "leisure",
+        "archetype": "urban_metro",
+        "coordinates": {
+          "lat": 18.9432,
+          "lng": 72.823
+        },
+        "description": "Iconic 3.6-kilometre arc of boulevard curving along Netaji Subhash Chandra Bose Road, famously known as the Queen’s Necklace when lit at night.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Enjoy Mumbai bhelpuri and kulfi at Girgaon Chowpatty at dusk."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.747,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.082,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-gateway-of-india",
+        "name": "Gateway of India & Colaba",
+        "category": "heritage",
+        "archetype": "urban_metro",
+        "coordinates": {
+          "lat": 18.922,
+          "lng": 72.8347
+        },
+        "description": "The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India. It was erected to commemorate the landing of King George V of the United Kingdom for his coronation as the Emperor of India in December 1911 at Strand Road near Wellington...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Take the harbour ferry from here to Elephanta Caves UNESCO site."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q864862"
+        },
+        "score": 0.736,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.074,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:19:17.683Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Mumbai"
+      ],
+      "aliases": [
+        "Mumbai"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "udaipur",
+    "canonicalName": "Udaipur",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Rajasthan",
+    "coordinates": {
+      "lat": 24.5854,
+      "lng": 73.7125
+    },
+    "verifiedPlaces": [
+      {
+        "id": "curated-ahar-cenotaphs-museum-udaipur",
+        "name": "Ahar Cenotaphs and Ahar Museum",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5881,
+          "lng": 73.7192
+        },
+        "description": "Sacred royal burial ground of more than 250 white-marble Mewar Maharana chhatris paired with the adjacent Ahar Archaeological Museum displaying Chalcolithic pottery and 10th-century sculptures.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Ahar Archaeological Museum often observes Monday or state holiday closures while the cenotaph courtyard stays calmest in morning sunlight."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.812,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.147,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-city-palace-udaipur",
+        "name": "Udaipur City Palace Complex",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5764,
+          "lng": 73.6835
+        },
+        "description": "Vast lakeside royal palace complex combining Mewar and Mughal styles, featuring Zenana Mahal galleries, mirror-inlaid Mor Chowk, courtyards, and the City Palace Museum.",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Museum entry, Crystal Gallery, and boat boarding from Bansi Ghat carry separate tickets; arrive near 9:30 AM opening before midday crowds."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.802,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.137,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-bhartiya-lok-kala-mandal-udaipur",
+        "name": "Bhartiya Lok Kala Mandal",
+        "category": "culture",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5955,
+          "lng": 73.6933
+        },
+        "description": "Bharatiya Lok Kala Mandal is a museum based in Udaipur in Rajasthan state in India engaged in studying folk art, culture, songs and festivals of Rajasthan, Gujarat and Madhya Pradesh and to popularise and propagate folk arts, folk dances and folk literature. It was founded by Padam...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Confirm morning or midday kathputli puppet performance showtimes at the ticket desk; camera usage inside galleries can carry a surcharge."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "score": 0.802,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.14,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {
+          "wikidataQid": "Q4901233"
+        }
+      },
+      {
+        "id": "curated-gulab-bagh-udaipur",
+        "name": "Gulab Bagh",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5735,
+          "lng": 73.6915
+        },
+        "description": "Gulab Bagh (Sajjan Niwas Garden) is the largest garden in Udaipur, Rajasthan, India. \nIt is spread over 100 acres (40 ha) of land. The garden has innumerable varieties of roses. Gulab Bagh gets its name from the abundance of rose flowers it has.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GulabBagh_Entrancec.jpg/960px-GulabBagh_Entrancec.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Pleasant shaded walking break 1 km east of City Palace; best explored in cool morning hours before midday heat."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q5617187"
+        },
+        "score": 0.801,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.139,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-jagdish-temple-udaipur",
+        "name": "Jagdish Temple",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5795,
+          "lng": 73.6838
+        },
+        "description": "Jagdish Temple is a large Hindu temple in the middle of Udaipur in Rajasthan, just outside the royal palace. It has been in continuous worship since 1651. A big tourist attraction, the temple was originally called the temple of Jagannath Rai but is now called Jagdish-ji.  It is a...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jagdish_Temple_Udaipur.jpg/960px-Jagdish_Temple_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Footwear must be left at the base of the marble staircase; dawn and evening aarti offer devotional chants and local atmosphere."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q6122350"
+        },
+        "score": 0.799,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.137,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-lake-pichola-udaipur",
+        "name": "Lake Pichola",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5721,
+          "lng": 73.679
+        },
+        "description": "Lake Pichola, in Udaipur city in the Indian state of Rajasthan, is an artificial freshwater lake, created in the year 1362, named after the nearby Picholi village. It is one of the several contiguous lakes developed over the last few centuries in and around Udaipur city. The lakes...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Udaipur_Lake_India.JPG/960px-Udaipur_Lake_India.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Board shared boats from Bansi Ghat inside City Palace grounds; sunset and Jag Mandir stopover boat rides require separate higher-tier tickets."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q2723483"
+        },
+        "score": 0.799,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.134,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-jag-mandir-udaipur",
+        "name": "Jag Mandir",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5675,
+          "lng": 73.6778
+        },
+        "description": "Jag Mandir is a palace built on an island in Lake Pichola. It is also called the \"Lake Garden Palace\". The palace is located in Udaipur city in the Indian state of Rajasthan. Its construction is credited to three Maharanas of the Sisodia Rajputs of Mewar kingdom. The construction...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/JagMandir.jpg/960px-JagMandir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Reachable only by ferry boat across Lake Pichola (last ferries typically run before sunset); verify return ferry timing at Bansi Ghat counter."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q3160448"
+        },
+        "score": 0.798,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.133,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-bagore-ki-haveli-udaipur",
+        "name": "Bagore Ki Haveli",
+        "category": "culture",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5798,
+          "lng": 73.6819
+        },
+        "description": "Bagore-ki-Haveli is a haveli in Udaipur in Rajasthan state in India. It is right on the waterfront of Lake Pichola at Gangori Ghat. Amar Chand Badwa, a Prime Minister of Mewar, built it in the eighteenth century.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bagore_ki_Haveli%2C_Rajasthan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Daytime museum walkthrough and 7:00 PM Dharohar Folk Dance Show require separate tickets; queue at the ticket counter around 6:00 PM for seats."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q4842076"
+        },
+        "score": 0.798,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.136,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-saheliyon-ki-bari-udaipur",
+        "name": "Saheliyon-ki-Bari",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.6029,
+          "lng": 73.6852
+        },
+        "description": "Saheliyon-ki-Bari (Courtyard or Garden of the Maidens) is a major garden and a popular tourist space in Udaipur in the Indian state of Rajasthan.\nIt lies in the northern part of the city and has fountains and kiosks, a lotus pool and marble elephants. It was built by Rana Sangram...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Visit in morning light when gravity fountains run actively and lotus pools offer peaceful shade away from Old City traffic."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "score": 0.798,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.136,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {
+          "wikidataQid": "Q7399592"
+        },
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Saheliyon-ki-Bari_Fountain.JPG/960px-Saheliyon-ki-Bari_Fountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "id": "curated-fateh-sagar-lake-udaipur",
+        "name": "Fateh Sagar Lake",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.6003,
+          "lng": 73.6731
+        },
+        "description": "Northern pear-shaped artificial lake bordered by forested Aravalli slopes, lakeside Paal promenade, solar observatory island, and Nehru Park reachable by ferry boat.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Great for an unhurried evening promenade walk or short ferry ride to Nehru Garden; easy to pair with nearby Moti Magri and Saheliyon-ki-Bari."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.797,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.132,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-moti-magri-udaipur",
+        "name": "Moti Magri",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5936,
+          "lng": 73.6746
+        },
+        "description": "Moti Magri (\"Pearl Hill\") is a hill in India. It overlooks the Fateh Sagar Lake in the city of Udaipur, Rajasthan.\nAtop the Moti Magri or Pearl Hill is a bronze statue memorial of the Rajput hero Maharana Pratap, depicting him astride his favourite horse \"Chetak\".",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Enjoy elevated views across Fateh Sagar Lake from the memorial terrace; entry fee is collected at the hill base gate."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "score": 0.795,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.133,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {
+          "wikidataQid": "Q6917655"
+        },
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Statue_of_Maharana_Pratap_of_Mewar%2C_commemorating_the_Battle_of_Haldighati%2C_City_Palace%2C_Udaipur.jpg/960px-Statue_of_Maharana_Pratap_of_Mewar%2C_commemorating_the_Battle_of_Haldighati%2C_City_Palace%2C_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "id": "curated-shilpgram-udaipur",
+        "name": "Shilpgram",
+        "category": "culture",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.6052,
+          "lng": 73.6552
+        },
+        "description": "Rural arts and crafts living museum village 3 km west of Fateh Sagar featuring recreated mud huts, live Rajasthani and western Indian artisans, pottery, and open theatre.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Browse weaver and terracotta demonstrations directly inside artisan huts; closes before dusk outside December festival week."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.788,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.123,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-sajjangarh-monsoon-palace-udaipur",
+        "name": "Sajjangarh Monsoon Palace",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.5936,
+          "lng": 73.6388
+        },
+        "description": "19th-century hilltop marble palace atop Bansdara peak originally built to watch monsoon clouds, offering panoramic 360-degree Aravalli and lake sunset views.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Separate sanctuary toll and shared hill-ascent jeep charges may apply at the foothill gate; sunset winds on the terrace can feel brisk."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.783,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.118,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-badi-lake-bahubali-udaipur",
+        "name": "Badi Lake",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.6143,
+          "lng": 73.6274
+        },
+        "description": "Quiet 17th-century freshwater lake built north of Udaipur near Bahubali Hills, framed by stone embankments and a short ridge hike to panoramic Aravalli sunrise/sunset views.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Pre-book a round-trip auto or cab since ride-hailing pickups are limited at the lake; wear sturdy shoes for the short Bahubali Hill ridge scramble."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.776,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.111,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-eklingji-temple-udaipur",
+        "name": "Eklingji Temple",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.7445,
+          "lng": 73.7206
+        },
+        "description": "Centuries-old white-marble Shiva shrine complex at Kailashpuri 22 km north of Udaipur featuring a four-faced black-marble chaturmukhi Shiva lingam and 108 courtyard shrines.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Strict phone, camera, and leather restrictions require locker deposit outside the main gate; verify midday darshan closing intervals before driving north."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.739,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.074,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-nagda-sahastra-bahu-udaipur",
+        "name": "Nagda Sahastra Bahu Temples",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 24.7568,
+          "lng": 73.7219
+        },
+        "description": "10th-century twin intricately carved Vishnu temples perched beside Baghela Lake just beyond Kailashpuri, prized for delicately sculpted torana gateways and quiet archaeological grounds.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Combine effortlessly with Eklingji Temple (2.5 km away) for a rich half-day Northern Mewar heritage excursion."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.733,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.068,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:20:48.826Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Udaipur"
+      ],
+      "aliases": [
+        "Udaipur"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "pune",
+    "canonicalName": "Pune",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Maharashtra",
+    "coordinates": {
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    "archetype": "heritage_cultural",
+    "verifiedPlaces": [
+      {
+        "id": "curated-shaniwar-wada",
+        "name": "Shaniwar Wada Fort Palace",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.5196,
+          "lng": 73.8553
+        },
+        "description": "Shaniwar Wada is a historical fortification in the city of Pune, India. Built in 1732, it was the seat of the Peshwas of the Maratha Confederacy until 1818. The fort itself was largely destroyed in 1828 by an unexplained fire, but the surviving structures are now maintained as a tourist...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Visit early before afternoon sun; read up on Peshwa Bajirao history."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "crossRefs": {
+          "wikidataQid": "Q1351060"
+        },
+        "score": 0.811,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.149,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        }
+      },
+      {
+        "id": "curated-pataleshwar-caves",
+        "name": "Pataleshwar Caves",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.527,
+          "lng": 73.8499
+        },
+        "description": "The Pataleshwar Caves, also referred to as the Panchaleshvara temple or Bhamburde Pandav cave temple, are an 8th-century rock-cut Hindu temple from the Rashtrakuta period located in Pune, Maharashtra, India. Dedicated to Shiva, it was a monumental monolithic excavation with a notable...",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Check current opening and access conditions before visiting."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 0.98,
+          "lastVerified": "2026-10-15",
+          "reason": "Verified across independent sources: curated + wikipedia"
+        },
+        "score": 0.808,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.147,
+          "clusterProximity": 0.146,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {
+          "wikidataQid": "Q7144204"
+        }
+      },
+      {
+        "id": "curated-aga-khan-palace",
+        "name": "Aga Khan Palace & Gandhi Memorial",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.5528,
+          "lng": 73.9015
+        },
+        "description": "Historic Italian-arch palace built in 1892, where Mahatma Gandhi and Kasturba Gandhi were interned during the Quit India movement.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1588083949404-c4f1ed1323b3?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Peaceful landscaped gardens ideal for contemplative walks."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.79,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.125,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-sinhagad-fort",
+        "name": "Sinhagad Fort",
+        "category": "adventure",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.3664,
+          "lng": 73.7558
+        },
+        "description": "Majestic Sahyadri mountain fortress renowned for the legendary battle led by Tanaji Malusare, with sweeping valley panoramas.",
+        "estimatedDurationMinutes": 180,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1572970221376-787f90372074?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Savor hot pitla bhakri, thecha, and fresh matka dahi at the summit stalls."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.729,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.064,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:20:58.492Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Pune"
+      ],
+      "aliases": [
+        "Pune"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  },
+  {
+    "canonicalId": "matheran",
+    "canonicalName": "Matheran",
+    "localNames": [],
+    "formerNames": [],
+    "country": "India",
+    "adminArea": "Maharashtra",
+    "coordinates": {
+      "lat": 18.9902,
+      "lng": 73.27
+    },
+    "verifiedPlaces": [
+      {
+        "id": "curated-charlotte-lake",
+        "name": "Charlotte Lake",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.983,
+          "lng": 73.2685
+        },
+        "description": "The prime freshwater lake and reservoir of Matheran, nestled within forested hills with the ancient Pisarnath Temple on its left bank.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Visit in the early morning for peaceful reflections and birdsong. Swimming is prohibited."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.932,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.147,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-echo-point",
+        "name": "Echo Point",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.9835,
+          "lng": 73.2715
+        },
+        "description": "Renowned acoustic viewpoint where shouts resonate cleanly across the curved canyon amphitheatre; popular for waterfalls during monsoon.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Call out your name across the ravine to experience the natural multi-stage echo."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.932,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.147,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-monkey-point",
+        "name": "Monkey Point",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.995,
+          "lng": 73.274
+        },
+        "description": "Scenic northern viewpoint named after the abundant local bonnet macaque troops, overlooking sheer rock amphitheaters.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Keep snacks, caps, and water bottles inside your backpack."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.932,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.147,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-porcupine-point",
+        "name": "Porcupine Point (Sunset Point)",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.993,
+          "lng": 73.257
+        },
+        "description": "Shaped like the quills of a porcupine, this promontory is Matheran’s premier sunset overlook, gazing west towards Prabalgad fort.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Arrive 45 minutes before sunset to secure a rock ledge seat facing west."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.929,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.144,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-louisa-point",
+        "name": "Louisa Point",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.9808,
+          "lng": 73.2562
+        },
+        "description": "Dramatic clifftop vantage point delivering unmatched panoramic views of the ruined Prabalmachi plateau, Kalavantin Durg pinnacle, and sweeping valley plains.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Offers clear sightlines of Kalavantin Durg and Vishalgad on clear winter evenings."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.927,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.142,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-one-tree-hill",
+        "name": "One Tree Hill Point",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.971,
+          "lng": 73.268
+        },
+        "description": "Southern tip of Matheran plateau distinguished by a solitary Jambhul tree standing atop an isolated pinnacle crest.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Connects to Shivaji Ladder trail descending towards Ambewadi village."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.926,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.141,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-panorama-point",
+        "name": "Panorama Point",
+        "category": "nature",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 19.015,
+          "lng": 73.276
+        },
+        "description": "The northernmost cliff of Matheran hill, celebrated as the \"Sunrise Point\" providing a 360-degree panorama of the Sahyadri range and Ulhas river valley.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Approximately 5 km north of Matheran bazaar; start walking before dawn with a flashlight or hire a horse."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.923,
+        "scoreBreakdown": {
+          "interestMatch": 0.3,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.138,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-matheran-railway-station",
+        "name": "Matheran Heritage Railway Station",
+        "category": "heritage",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.988,
+          "lng": 73.2695
+        },
+        "description": "Charming 1907 heritage terminus station of the UNESCO-tentative Matheran Hill Railway narrow-gauge toy train.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Purchase shuttle toy train tickets between Aman Lodge and Matheran station at the heritage counter."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.814,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.149,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      },
+      {
+        "id": "curated-pisarnath-mandir",
+        "name": "Pisharnath Mahadev Mandir",
+        "category": "spiritual",
+        "archetype": "heritage_cultural",
+        "coordinates": {
+          "lat": 18.982,
+          "lng": 73.269
+        },
+        "description": "Historic Shiva temple located beside Charlotte Lake, revered as the ancestral guardian deity (Gramdevata) of the Matheran plateau.",
+        "estimatedDurationMinutes": 120,
+        "entryFeeINR": 0,
+        "estimatedFields": [
+          "openingHours",
+          "entryFeeINR"
+        ],
+        "image": "https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=800&q=80",
+        "rating": 4.7,
+        "isMustSee": true,
+        "tips": [
+          "Remove footwear before entering the stone courtyard; traditional bell rings beside the lake."
+        ],
+        "provenance": {
+          "source": "curated",
+          "verified": true,
+          "confidence": 1,
+          "lastVerified": "2026-10-15",
+          "reason": "Authoritative hand-verified record"
+        },
+        "score": 0.811,
+        "scoreBreakdown": {
+          "interestMatch": 0.18,
+          "notability": 0.225,
+          "verificationConfidence": 0.15,
+          "clusterProximity": 0.146,
+          "timeWindowFit": 0.07,
+          "diversity": 0.04
+        },
+        "crossRefs": {}
+      }
+    ],
+    "stayAreas": [],
+    "meals": [],
+    "candidatePool": [],
+    "dataVersion": "2026-12",
+    "updatedAt": "2026-12-16T11:21:00.842Z",
+    "ttl": 2592000000,
+    "names": {
+      "original": [
+        "Matheran"
+      ],
+      "aliases": [
+        "Matheran"
+      ]
+    },
+    "restaurants": [],
+    "hotels": []
+  }
+]

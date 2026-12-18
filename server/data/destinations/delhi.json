@@ -1,0 +1,865 @@
+{
+  "canonicalId": "delhi",
+  "canonicalName": "Delhi",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Delhi (NCR)",
+  "coordinates": {
+    "lat": 28.6139,
+    "lng": 77.209
+  },
+  "archetype": "urban_metro",
+  "verifiedPlaces": [
+    {
+      "id": "poi-agrasen-ki-baoli",
+      "name": "Agrasen ki Baoli",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.62611111,
+        "lng": 77.225
+      },
+      "description": "Descend the historic stone steps into this atmospheric, centuries-old water reservoir tucked amidst modern skyscrapers.",
+      "whyVisit": "Descend the historic stone steps into this atmospheric ancient stepwell tucked amid modern skyscrapers.",
+      "importance": "A protected monument under the Archaeological Survey of India, it showcases remarkable medieval hydraulic engineering.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.826,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.057Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-safdarjung-tomb",
+      "name": "Safdarjung Tomb",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5892861,
+        "lng": 77.2131643
+      },
+      "description": "Stroll through the quiet gardens and admire the ornate marble facade of the last monumental garden-tomb of the Mughal Empire.",
+      "whyVisit": "Stroll around the serene late-Mughal garden tomb featuring intricate marble tracery and domes.",
+      "importance": "Built in 1754 for the vizier of the Mughal Empire, it is often referred to as the last flicker of Mughal architecture.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 300,
+      "openingHours": "Closed on ",
+      "score": 0.823,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.059Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.138,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-jama-masjid",
+      "name": "Jama Masjid",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6507,
+        "lng": 77.2334
+      },
+      "description": "Climb the southern minaret for a sweeping view of Old Delhi's bustling markets and experience the serene courtyard of this vast mosque.",
+      "whyVisit": "Climb the southern minaret for panoramic views over Old Delhi and experience the peaceful courtyard.",
+      "importance": "Commissioned by Emperor Shah Jahan, it is one of the largest and most renowned mosques in India.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.815,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.053Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.13,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-red-fort",
+      "name": "Red Fort",
+      "category": "heritage",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.65583333,
+        "lng": 77.24083333
+      },
+      "description": "Walk through the imposing red sandstone ramparts and explore the grand halls of power used by Mughal emperors.",
+      "whyVisit": "Walk through the massive fortification walls to see the grand halls of audience once used by Mughal emperors.",
+      "importance": "It was the main residence of the Mughal emperors for nearly 200 years and remains a powerful symbol of Indian sovereignty.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 500,
+      "openingHours": "Closed on Monday",
+      "score": 0.811,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.051Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.126,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2934400029",
+      "name": "Shanker's International Doll Museum",
+      "category": "museum",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6303917,
+        "lng": 77.2416988
+      },
+      "description": "Notable museum landmark in Shanker's International Doll Museum",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "Tu-Su 10:00-18:00; Mo off",
+      "openingHoursVerified": true,
+      "officialWebsite": "https://www.childrensbooktrust.com/dm.htm",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shankar's_International_Dolls_Museum",
+      "sourceUrl": "https://www.childrensbooktrust.com/dm.htm",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.446Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2934400029",
+        "wikidataQid": "Q2721827"
+      },
+      "score": 0.807,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.134,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-humayun-s-tomb--unesco-",
+      "name": "Humayun’s Tomb (UNESCO)",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 28.5933,
+        "lng": 77.2507
+      },
+      "description": "Sublime 16th-century Mughal garden tomb that served as the architectural inspiration for the Taj Mahal, set within Persian Charbagh gardens.",
+      "whyVisit": "Explore the magnificent red sandstone and white marble mausoleum surrounded by symmetrical Mughal gardens.",
+      "importance": "It is the first garden-tomb on the Indian subcontinent and served as the architectural precursor to the Taj Mahal.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 600,
+      "score": 0.795,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.048Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1592635196078-9fe3d54f2377?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.13,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2833952243",
+      "name": "Lakshmi Narayan Temple",
+      "category": "place_of_worship",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6327513,
+        "lng": 77.1989712
+      },
+      "description": "Notable place of worship landmark in Lakshmi Narayan Temple",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "accessibility": "Wheelchair accessible",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laxminarayan_Temple",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Laxminarayan_Temple",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2833952243",
+        "wikidataQid": "Q2426584"
+      },
+      "score": 0.793,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1195165037",
+      "name": "Mirza Ghalib's Tomb",
+      "category": "memorial",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5914282,
+        "lng": 77.2430127
+      },
+      "description": "Notable memorial landmark in Mirza Ghalib's Tomb",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/1195165037",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1195165037",
+        "wikidataQid": "Q41654346"
+      },
+      "score": 0.785,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1754574702",
+      "name": "Isa Khan's Tomb",
+      "category": "archaeological_site",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5922299,
+        "lng": 77.2461834
+      },
+      "description": "Notable archaeological site landmark in Isa Khan's Tomb",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Isa_Khan",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tomb_of_Isa_Khan",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1754574702",
+        "wikidataQid": "Q65041035"
+      },
+      "score": 0.784,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.131,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1754574641",
+      "name": "Tomb of Abdul Rahim Khan-i-Khanan",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5880612,
+        "lng": 77.2480222
+      },
+      "description": "Notable monument landmark in Tomb of Abdul Rahim Khan-i-Khanan",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1754574641",
+        "wikidataQid": "Q317364"
+      },
+      "score": 0.783,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.13,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1580633220",
+      "name": "Kiran Nadar Museum of Art",
+      "category": "gallery",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5288757,
+        "lng": 77.2203738
+      },
+      "address": "DLF South Court, DL",
+      "state": "DL",
+      "description": "Notable gallery landmark in Kiran Nadar Museum of Art",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHours": "Tu-Su 10:30-18:30; PH closed",
+      "openingHoursVerified": true,
+      "officialWebsite": "https://knma.in/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiran_Nadar_Museum_of_Art",
+      "sourceUrl": "https://knma.in/",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1580633220",
+        "wikidataQid": "Q55616048"
+      },
+      "score": 0.782,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.109,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2702748543",
+      "name": "Lahori Gate",
+      "category": "archaeological_site",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6568411,
+        "lng": 77.2185339
+      },
+      "description": "Notable archaeological site landmark in Lahori Gate",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lahori_Gate%2C_Delhi",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lahori_Gate%2C_Delhi",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2702748543",
+        "wikidataQid": "Q16931856"
+      },
+      "score": 0.782,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.129,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-566200829",
+      "name": "Kisan Ghat",
+      "category": "memorial",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6396119,
+        "lng": 77.2528353
+      },
+      "description": "Notable memorial landmark in Kisan Ghat",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kisan_Ghat",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kisan_Ghat",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.444Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/566200829",
+        "wikidataQid": "Q125577728"
+      },
+      "score": 0.781,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.128,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1038357043",
+      "name": "Sunehri Masjid",
+      "category": "place_of_worship",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6504594,
+        "lng": 77.2396485
+      },
+      "description": "Notable place of worship landmark in Sunehri Masjid",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Mosque_(Red_Fort)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Golden_Mosque_(Red_Fort)",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.444Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1038357043",
+        "wikidataQid": "Q16900896"
+      },
+      "score": 0.781,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.128,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-938523891",
+      "name": "Diwan-e-Aam",
+      "category": "attraction",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6557818,
+        "lng": 77.2423117
+      },
+      "description": "Notable attraction landmark in Diwan-e-Aam",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "accessibility": "Wheelchair accessible",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diwan-i-Am_(Red_Fort)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Diwan-i-Am_(Red_Fort)",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.444Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/938523891",
+        "wikidataQid": "Q16829863"
+      },
+      "score": 0.779,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.126,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2940449157",
+      "name": "Ajitgarh",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6713618,
+        "lng": 77.2107618
+      },
+      "description": "Notable monument landmark in Ajitgarh",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mutiny_Memorial",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mutiny_Memorial",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.446Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2940449157",
+        "wikidataQid": "Q6943944"
+      },
+      "score": 0.776,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.123,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1024901350",
+      "name": "Munda Gumbad",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5566158,
+        "lng": 77.1917047
+      },
+      "description": "Notable monument landmark in Munda Gumbad",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/1024901350",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.444Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1024901350",
+        "wikidataQid": "Q41516360"
+      },
+      "score": 0.775,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.122,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1834064239",
+      "name": "Neela Gumbad",
+      "category": "archaeological_site",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5555149,
+        "lng": 77.2029261
+      },
+      "description": "Notable archaeological site landmark in Neela Gumbad",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/1834064239",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1834064239",
+        "wikidataQid": "Q41514965"
+      },
+      "score": 0.775,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.122,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-qutub-minar-complex",
+      "name": "Qutub Minar Complex",
+      "category": "heritage",
+      "coordinates": {
+        "lat": 28.5245,
+        "lng": 77.1855
+      },
+      "description": "Soaring 73-metre minaret of red sandstone and marble built starting in 1192, featuring the famed corrosion-resistant Iron Pillar.",
+      "whyVisit": "Admire the towering 73-meter brick minaret and the mysterious iron pillar that resists rust.",
+      "importance": "Built in the early 13th century, it represents the inception of Indo-Islamic architecture and Delhi Sultanate rule.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 600,
+      "score": 0.771,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:14:51.049Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1486895412",
+      "name": "Iron Pillar",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5247493,
+        "lng": 77.1849651
+      },
+      "description": "Notable monument landmark in Iron Pillar",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iron_pillar_of_Dehli",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iron_pillar_of_Dehli",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1486895412",
+        "wikidataQid": "Q543419"
+      },
+      "score": 0.759,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1038393170",
+      "name": "Jamali Kamali Tomb",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5198643,
+        "lng": 77.1871761
+      },
+      "description": "Notable monument landmark in Jamali Kamali Tomb",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamali_Kamali_Mosque_and_Tomb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jamali_Kamali_Mosque_and_Tomb",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/1038393170",
+        "wikidataQid": "Q4292384"
+      },
+      "score": 0.757,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.104,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2715609613",
+      "name": "Chhota Qutub Minar",
+      "category": "monument",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.6338063,
+        "lng": 77.0572483
+      },
+      "description": "Notable monument landmark in Chhota Qutub Minar",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mini_Qutub_Minar",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mini_Qutub_Minar",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2715609613",
+        "wikidataQid": "Q60744808"
+      },
+      "score": 0.739,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.086,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-2084098984",
+      "name": "St. Mary's Church",
+      "category": "place_of_worship",
+      "archetype": "urban_metro",
+      "coordinates": {
+        "lat": 28.5848609,
+        "lng": 77.3601866
+      },
+      "description": "Notable place of worship landmark in St. Mary's Church",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Church%2C_Noida",
+      "sourceUrl": "https://en.wikipedia.org/wiki/St._Mary's_Church%2C_Noida",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T16:01:21.445Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/2084098984",
+        "wikidataQid": "Q16900551"
+      },
+      "score": 0.738,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.085,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T16:01:21.528Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Delhi"
+    ],
+    "aliases": [
+      "Delhi"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

@@ -1,0 +1,67 @@
+{
+  "canonicalId": "madhya-pradesh",
+  "canonicalName": "Madhya Pradesh",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 23.2599,
+    "lng": 77.4126
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-tribal-museum-bhopal",
+      "name": "Tribal Museum Bhopal",
+      "category": "cultural",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 23.2344,
+        "lng": 77.3848
+      },
+      "description": "Immerse yourself in the vibrant and diverse indigenous cultures of Madhya Pradesh through immersive exhibits.",
+      "whyVisit": "Experience immersive, life-sized galleries showcasing the vibrant lifestyle, art, and traditions of the indigenous tribes of Madhya Pradesh.",
+      "importance": "It serves as a vital cultural archive preserving and celebrating the diverse heritage of central India's tribal communities.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on Monday",
+      "score": 0.815,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-16T16:10:55.034Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q115804588"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tribal_Museum_Bhopal_3.jpg/960px-Tribal_Museum_Bhopal_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.133,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T16:59:34.065Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Madhya Pradesh"
+    ],
+    "aliases": [
+      "Madhya Pradesh"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

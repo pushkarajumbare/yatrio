@@ -1,0 +1,330 @@
+{
+  "canonicalId": "jaipur",
+  "canonicalName": "Jaipur",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Rajasthan",
+  "coordinates": {
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-jantar-mantar--jaipur",
+      "name": "Jantar Mantar, Jaipur",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.92472,
+        "lng": 75.82444
+      },
+      "description": "Visitors can inspect massive, highly accurate geometric astronomical instruments built in the 18th century.",
+      "whyVisit": "View colossal architectural astronomical instruments still capable of tracking stars and measuring time.",
+      "importance": "A UNESCO World Heritage site and the largest, best-preserved stone astronomical observatory of the 18th century.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 200,
+      "openingHours": "Closed on ",
+      "score": 0.818,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:46.006Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.133,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-nahargarh-fort",
+      "name": "Nahargarh Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.937255,
+        "lng": 75.81549
+      },
+      "description": "Catch panoramic sunset views of the entire illuminated pink city spread across the Aravalli hills.",
+      "whyVisit": "Catch panoramic sunset views over the entire Pink City sprawl from the Aravalli hills.",
+      "importance": "Built in 1734 by Maharaja Sawai Jai Singh II as a formidable defense shield for the capital city.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 50,
+      "openingHours": "Closed on ",
+      "score": 0.818,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:46.007Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q2723401",
+        "osmId": "N/4394275790"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.133,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-albert-hall-museum",
+      "name": "Albert Hall Museum",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.91179,
+        "lng": 75.81953
+      },
+      "description": "The Albert Hall Museum in Jaipur is the oldest museum of the state and functions as the state museum of Rajasthan, India. The building is situated in Ram Niwas Garden outside the city wall, opposite New Gate and is a fine example of Indo-Saracenic architecture. It is also called the...",
+      "whyVisit": "Discover a rich collection of artifacts, miniature paintings, and royal costumes inside Indo-Saracenic halls.",
+      "importance": "The oldest museum in Rajasthan, serving as the state museum and an architectural landmark.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 300,
+      "openingHours": "Closed on ",
+      "score": 0.818,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-16T16:12:46.014Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.136,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q4710411",
+        "osmId": "W/229590208"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Albert_Hall_%28_Jaipur_%29.jpg/960px-Albert_Hall_%28_Jaipur_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "poi-city-palace--jaipur",
+      "name": "City Palace, Jaipur",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9257,
+        "lng": 75.8236
+      },
+      "description": "The City Palace, Jaipur is a royal residence and former administrative headquarters of the rulers of the Jaipur State in Jaipur, Rajasthan.\nConstruction started soon after the establishment of the city of Jaipur under the reign of Maharaja Sawai Jai Singh II, who moved his court to...",
+      "whyVisit": "Walk through exquisite courtyards, museums, and current royal residence staterooms.",
+      "importance": "The political and cultural heart of Jaipur, blending Rajput, Mughal, and European architectural styles.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 700,
+      "openingHours": "Closed on ",
+      "score": 0.815,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-16T16:12:46.004Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.133,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q2723395"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/960px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "curated-hawa-mahal",
+      "name": "Hawa Mahal (Palace of Winds)",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9239,
+        "lng": 75.8267
+      },
+      "description": "Iconic five-story honeycomb structure with 953 finely carved windows (jharokhas) engineered to funnel breeze into royal chambers.",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Cross the street to Tattoo Cafe rooftop for postcard-perfect photography angles."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:46.002Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.797,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.132,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "whyVisit": "Admire the iconic honeycomb facade with 953 jharokhas designed for royal women to observe street festivals.",
+      "importance": "A unique cultural landmark representing the zenith of Jaipur's distinct architectural ingenuity.",
+      "crossRefs": {}
+    },
+    {
+      "id": "poi-amber-fort",
+      "name": "Amber Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9859,
+        "lng": 75.8507
+      },
+      "description": "Imposing hilltop fort-palace built from yellow and pink sandstone, celebrated for the intricate Sheesh Mahal (Mirror Palace) and courtyards.",
+      "whyVisit": "Explore majestic palaces, mirror-inlaid courtyards, and grand ramparts overlooking Maota Lake.",
+      "importance": "A stunning masterpiece of Rajput and Mughal architecture, serving as the historical capital of the Kachhwaha rajputs.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 500,
+      "openingHours": "Closed on ",
+      "score": 0.791,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:45.999Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {},
+      "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-panna-meena-ka-kund",
+      "name": "Panna Meena ka Kund",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.9831,
+        "lng": 75.8524
+      },
+      "description": "Visitors can photograph the mesmerizing symmetrical crisscross staircases of this historic stepwell.",
+      "whyVisit": "Photograph the symmetrical crisscross staircases of this ancient historical stepwell.",
+      "importance": "A prime example of medieval North Indian water conservation and community architecture.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 30,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.791,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:46.013Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.106,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-anokhi-museum-of-hand-printing",
+      "name": "Anokhi Museum of Hand Printing",
+      "category": "cultural",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.99267,
+        "lng": 75.85079
+      },
+      "description": "Watch live demonstrations of traditional block printing and explore curated textile exhibits.",
+      "whyVisit": "Observe artisans demonstrate traditional block printing techniques inside a restored haveli.",
+      "importance": "Dedicated to preserving and promoting the indigenous textile heritage of block printing in Rajasthan.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 40,
+      "openingHours": "Closed on Monday",
+      "score": 0.788,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-16T16:12:46.019Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q61931254",
+        "osmId": "N/6296995185"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.103,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:07.113Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Jaipur"
+    ],
+    "aliases": [
+      "Jaipur"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

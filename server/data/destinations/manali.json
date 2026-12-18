@@ -1,0 +1,113 @@
+{
+  "canonicalId": "manali",
+  "canonicalName": "Manali",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Himachal Pradesh",
+  "coordinates": {
+    "lat": 32.2432,
+    "lng": 77.1892
+  },
+  "archetype": "alpine_trek",
+  "verifiedPlaces": [
+    {
+      "id": "curated-hadimba-temple",
+      "name": "Hadimba Wooden Temple & Dhungri Forest",
+      "category": "heritage",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 32.2483,
+        "lng": 77.1805
+      },
+      "description": "Historic 1553 pagoda-style wooden temple dedicated to Hidimbi Devi, set amidst towering centuries-old deodar cedar forests.",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1579619564365-03554da8239e?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Visit early in the morning for serene forest walks without crowds."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "lastVerified": "2026-10-15",
+        "reason": "Authoritative hand-verified record"
+      },
+      "score": 0.812,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.147,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      },
+      "crossRefs": {}
+    },
+    {
+      "id": "curated-solang-valley",
+      "name": "Solang Valley Adventure Grounds",
+      "category": "adventure",
+      "archetype": "alpine_trek",
+      "coordinates": {
+        "lat": 32.3166,
+        "lng": 77.1575
+      },
+      "description": "Solang Valley derives its name from a combination of the words Solang (Nearby village) and Nallah (water stream). It is a side valley at the top of the Kullu Valley in Himachal Pradesh, India 14 km northwest of the resort town Manali on the way to Rohtang Pass, and is known for its...",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "image": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isMustSee": true,
+      "tips": [
+        "Confirm certified operators for tandem paragliding before booking."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-10-15",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q12069422"
+      },
+      "score": 0.786,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.124,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-15T13:25:40.501Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Manali"
+    ],
+    "aliases": [
+      "Manali"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

@@ -1,0 +1,179 @@
+{
+  "canonicalId": "khajuraho",
+  "canonicalName": "Khajuraho",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 24.8318,
+    "lng": 79.9199
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-node-7038602085",
+      "name": "Chaunsath Yogini temple",
+      "category": "monument",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.8497204,
+        "lng": 79.9180954
+      },
+      "description": "Notable monument landmark in Chaunsath Yogini temple",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple%2C_Khajuraho",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple%2C_Khajuraho",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:35:12.753Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q15108724",
+        "osmId": "node/7038602085"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Khajuraho%2CChausath-Yogini-Tempel.jpg/960px-Khajuraho%2CChausath-Yogini-Tempel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.803,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.141,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1124756065",
+      "name": "Matangeshwar Temple",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.8520155,
+        "lng": 79.9216142
+      },
+      "description": "Notable attraction landmark in Matangeshwar Temple",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Matangeshvara_Temple%2C_Khajuraho",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Matangeshvara_Temple%2C_Khajuraho",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:35:12.753Z",
+        "reason": "Verified across independent sources: osm + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q15673405",
+        "osmId": "node/1124756065"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/India-5633_-_Flickr_-_archer10_%28Dennis%29.jpg/960px-India-5633_-_Flickr_-_archer10_%28Dennis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "score": 0.802,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-7038602086",
+      "name": "Lalguan Mahadev Temple",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.8508104,
+        "lng": 79.9113119
+      },
+      "description": "Notable attraction landmark in Lalguan Mahadev Temple",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/7038602086",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:35:12.753Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q28173467",
+        "osmId": "node/7038602086"
+      },
+      "score": 0.802,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.14,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-1727311749",
+      "name": "Pandav Falls",
+      "category": "attraction",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 24.730074,
+        "lng": 80.0676377
+      },
+      "description": "Notable attraction landmark in Pandav Falls",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/1727311749",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-16T11:35:12.753Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q38046",
+        "osmId": "node/1727311749"
+      },
+      "score": 0.732,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.07,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T17:00:29.003Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Khajuraho"
+    ],
+    "aliases": [
+      "Khajuraho"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

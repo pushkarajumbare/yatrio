@@ -1,0 +1,75 @@
+{
+  "canonicalId": "ayodhya",
+  "canonicalName": "Ayodhya",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 26.7990707,
+    "lng": 82.2052321
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-photon-W/736857581",
+      "name": "Hanuman Garhi Temple",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 26.7950865,
+        "lng": 82.2016827
+      },
+      "address": "Ayodhya, Faizabad, Uttar Pradesh",
+      "city": "Ayodhya",
+      "district": "Faizabad",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "description": "Real OpenStreetMap place of worship located near Ayodhya, Faizabad, Uttar Pradesh.",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "estimatedFields": [
+        "openingHours",
+        "entryFeeINR"
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/way/736857581",
+      "score": 0.93,
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.98,
+        "lastVerified": "2026-12-17T09:43:06.330Z",
+        "reason": "Verified across independent sources: osm + wikipedia",
+        "notes": "Remote / single-source discovery"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q5651372",
+        "osmId": "W/736857581"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.3,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.148,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T10:26:30.300Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Ayodhya"
+    ],
+    "aliases": [
+      "Ayodhya"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

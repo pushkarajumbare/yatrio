@@ -1,0 +1,248 @@
+{
+  "canonicalId": "lonavala",
+  "canonicalName": "Lonavala",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 18.7503694,
+    "lng": 73.4069436
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "poi-tungarli-lake",
+      "name": "Tungarli Lake",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.7594267,
+        "lng": 73.4223797
+      },
+      "description": "Travelers can enjoy a peaceful walk along the pristine waters and serene mountain backdrop.",
+      "whyVisit": "Relax by the tranquil waters and enjoy a peaceful stroll away from the bustling town center.",
+      "importance": "It serves as an important artificial water reservoir supplying the Lonavala region.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "evening",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.827,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:08.219Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.142,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-kune-falls",
+      "name": "Kune Falls",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.7625,
+        "lng": 73.38138889
+      },
+      "description": "The Kune Falls is a waterfall at Khandala in Pune district in the Indian state of Maharashtra. It is the 14th highest waterfall in India.",
+      "whyVisit": "Witness the majestic three-tiered waterfall dropping from a height amidst lush green valleys.",
+      "importance": "Ranked as the 14th highest waterfall in India, it is a prominent natural landmark of the region.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 45,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.819,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:16:08.221Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.137,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q38752"
+      }
+    },
+    {
+      "id": "poi-bhushi-dam",
+      "name": "Bhushi Dam",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.72273889,
+        "lng": 73.39646111
+      },
+      "description": "The Bhushi Dam is a masonry dam on the Indrayani River in Lonavala, Maharashtra, India. In 2014, the Indian Railways announced plans to develop Bhushi Dam as a tourist resort with participation from the private sector.",
+      "whyVisit": "Experience the cascading water over the steps of the dam during the pleasant winter season.",
+      "importance": "It is a popular iconic scenic water reservoir built on the Indrayani River.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "afternoon",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.818,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:16:08.217Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.136,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      },
+      "crossRefs": {
+        "wikidataQid": "Q18601901"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bhushi_Dam.JPG/960px-Bhushi_Dam.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "poi-karla-caves",
+      "name": "Karla Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.78333333,
+        "lng": 73.47055556
+      },
+      "description": "Visitors can explore ancient rock-cut Buddhist shrines adorned with intricate pillars and sculptures dating back to the 2nd century BCE.",
+      "whyVisit": "Visitors can marvel at the magnificent rock-cut Buddhist shrines and the massive wooden beams intact for over two millennia.",
+      "importance": "They represent one of the finest examples of early Indian rock-cut architecture, dating back to the 2nd century BCE.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 0.802,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-12T07:16:08.209Z",
+        "reason": "Authoritative hand-verified record"
+      },
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.15,
+        "clusterProximity": 0.117,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-bhaja-caves",
+      "name": "Bhaja Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.72777778,
+        "lng": 73.48194444
+      },
+      "description": "Bhaja Caves are a group of 22 rock-cut caves dating back to the 2nd century BC located off the Mumbai - Pune expressway near the city of Pune, India. The caves are 400 feet above the village of Bhaje, on an important ancient trade route running from the Arabian Sea eastward into the...",
+      "whyVisit": "Explore ancient Hinayana Buddhist rock-cut caves adorned with unique wooden architecture and intricate carvings.",
+      "importance": "Dating back to the 2nd century BCE, these caves are historically significant for their asymmetrical chaityagriha and ancient stupas.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 90,
+      "entryFeeINR": 25,
+      "openingHours": "Closed on ",
+      "score": 0.796,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:16:08.211Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q854709"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Bhaje_Caves_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.114,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "poi-lohagad-fort",
+      "name": "Lohagad Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.70888889,
+        "lng": 73.47666667
+      },
+      "description": "Lohagad is one of the many hill forts of Maharashtra state in India. Situated close to the hill station Lonavala and 52 km (32 mi) northwest of Pune, Lohagad rises to an elevation of 1,033 m (3,389 ft) above sea level. The fort is connected to the neighboring Visapur fort by a small...",
+      "whyVisit": "Trek up to this imposing hill fort to enjoy breathtaking panoramic views of the surrounding Sahyadri mountain ranges.",
+      "importance": "A major stronghold of Chhatrapati Shivaji Maharaj, it has historical significance in the Maratha Empire.",
+      "isNearbyExcursion": false,
+      "bestTimeOfDay": "morning",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "openingHours": "Closed on ",
+      "score": 0.795,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 0.98,
+        "retrievedAt": "2026-12-12T07:16:08.214Z",
+        "reason": "Verified across independent sources: curated + wikipedia"
+      },
+      "crossRefs": {
+        "wikidataQid": "Q6667935"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Panoramic_view_of_the_bastions_of_Lohagad_Fort_2.jpg/960px-Panoramic_view_of_the_bastions_of_Lohagad_Fort_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.147,
+        "clusterProximity": 0.113,
+        "timeWindowFit": 0.09,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-17T09:34:01.295Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Lonavala"
+    ],
+    "aliases": [
+      "Lonavala"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

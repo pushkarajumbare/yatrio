@@ -1,0 +1,144 @@
+{
+  "canonicalId": "bhoom",
+  "canonicalName": "Bhoom",
+  "localNames": [],
+  "formerNames": [],
+  "country": "India",
+  "adminArea": "Maharashtra",
+  "coordinates": {
+    "lat": 18.4596302,
+    "lng": 75.6598088
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "excursion-paranda-fort",
+      "name": "Paranda Fort",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.2575,
+        "lng": 75.4497
+      },
+      "description": "Historic 15th-century military fortification with preserved stone bastions and ancient ramparts. (25 km, ~35 mins drive)",
+      "whyVisit": "Explore a magnificent medieval fort featuring unique military architecture, moats, and ancient bastions.",
+      "importance": "Historical stronghold of the Deccan sultanates with immense architectural significance.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 25,
+      "travelTimeFromHubText": "25 km, ~35 mins drive",
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 0,
+      "score": 100,
+      "tips": [
+        "Travel time: 25 km, ~35 mins drive. Start mid-morning to make the most of daylight."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-08T12:41:15.658Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "excursion-yedshi-ramling-ghat-wildlife-sanctuary",
+      "name": "Yedshi Ramling Ghat Wildlife Sanctuary",
+      "category": "nature",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.3308,
+        "lng": 75.9228
+      },
+      "description": "Dry deciduous sanctuary in Balaghat range sheltering Chinkara gazelles, peacocks, and the ancient Hemadpanthi Ramling Temple. (45 km, ~1 hour drive)",
+      "whyVisit": "Discover diverse flora, fauna, and scenic green ghats offering peaceful nature walks.",
+      "importance": "Protects regional biodiversity and provides a vital green lung for the Dharashiv district.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 45,
+      "travelTimeFromHubText": "45 km, ~1 hour drive",
+      "estimatedDurationMinutes": 180,
+      "entryFeeINR": 50,
+      "score": 100,
+      "tips": [
+        "Travel time: 45 km, ~1 hour drive. Start mid-morning to make the most of daylight."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-08T12:41:15.662Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "excursion-dharashiv-caves",
+      "name": "Dharashiv Caves",
+      "category": "heritage",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 18.2045,
+        "lng": 76.0468
+      },
+      "description": "Ancient 6th-century rock-cut cave complex with historic Jain and Buddhist sculptures on the Balaghat hills. (55 km, ~1.2 hours drive)",
+      "whyVisit": "Witness rock-cut architecture dating back to the 5th-7th centuries CE with Buddhist and Jain shrines.",
+      "importance": "Significant ancient rock-cut cave heritage reflecting early religious art and monastic life.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 55,
+      "travelTimeFromHubText": "55 km, ~1.2 hours drive",
+      "estimatedDurationMinutes": 150,
+      "entryFeeINR": 0,
+      "score": 100,
+      "tips": [
+        "Travel time: 55 km, ~1.2 hours drive. Start mid-morning to make the most of daylight."
+      ],
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-08T12:41:15.664Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    },
+    {
+      "id": "poi-solapur-bhuikot-fort",
+      "name": "Solapur Bhuikot Fort",
+      "category": "Historical Fort",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 17.6703,
+        "lng": 75.9011
+      },
+      "description": "Walk through the sprawling moat-surrounded ruins and tranquil gardens of this medieval fortification.",
+      "whyVisit": "Walk through centuries-old ramparts surrounded by water bodies and historic cannons.",
+      "importance": "A key medieval fortification that witnessed numerous regional power shifts.",
+      "isNearbyExcursion": true,
+      "distanceFromHubKm": 91,
+      "estimatedDurationMinutes": 120,
+      "entryFeeINR": 20,
+      "openingHours": "Closed on ",
+      "score": 100,
+      "provenance": {
+        "source": "curated",
+        "verified": true,
+        "confidence": 1,
+        "retrievedAt": "2026-12-08T12:41:15.666Z",
+        "reason": "Matched curated destination knowledge repository"
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-10",
+  "updatedAt": "2026-12-08T12:41:16.137Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Bhoom"
+    ],
+    "aliases": [
+      "Bhoom"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}

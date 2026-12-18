@@ -1,0 +1,30 @@
+{
+  "name": "yatrio-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node -e \"const fs = require('fs'); if (!fs.existsSync('dist/data')) fs.mkdirSync('dist/data', { recursive: true }); fs.copyFileSync('src/data/curatedTreks.json', 'dist/data/curatedTreks.json');\"",
+    "dev": "tsc && node dist/index.js",
+    "test": "npm run build && node --test dist/__tests__/*.test.js",
+    "validate:data": "node --experimental-strip-types scripts/validateCuratedData.ts",
+    "eval": "npm run build && node --experimental-strip-types evals/runEval.ts",
+    "audit:plan": "npm run build && node --experimental-strip-types scripts/auditPlan.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "suncalc": "^2.1.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.4",
+    "@types/suncalc": "^1.9.2",
+    "fast-check": "^4.10.2",
+    "typescript": "^5.7.3"
+  }
+}

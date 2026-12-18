@@ -1,0 +1,102 @@
+{
+  "canonicalId": "jammu-and-kashmir",
+  "canonicalName": "Jammu and Kashmir",
+  "localNames": [],
+  "formerNames": [],
+  "coordinates": {
+    "lat": 34.0837,
+    "lng": 74.7973
+  },
+  "archetype": "heritage_cultural",
+  "verifiedPlaces": [
+    {
+      "id": "osm-node-13927705624",
+      "name": "Pandrethan Shiva temple",
+      "category": "place_of_worship",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.0564833,
+        "lng": 74.8608598
+      },
+      "description": "Notable place of worship landmark in Pandrethan Shiva temple",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pandrethan_Shiva_Temple",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pandrethan_Shiva_Temple",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T10:13:37.066Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/13927705624",
+        "wikidataQid": "Q133289587"
+      },
+      "score": 0.775,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.122,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    },
+    {
+      "id": "osm-node-9529934039",
+      "name": "Oont Kadal",
+      "category": "ruins",
+      "archetype": "heritage_cultural",
+      "coordinates": {
+        "lat": 34.1226506,
+        "lng": 74.8715722
+      },
+      "description": "Notable ruins landmark in Oont Kadal",
+      "estimatedDurationMinutes": 60,
+      "entryFeeINR": 0,
+      "entryFeeUnknown": true,
+      "openingHoursVerified": false,
+      "sourceUrl": "https://www.openstreetmap.org/node/9529934039",
+      "provenance": {
+        "source": "osm",
+        "verified": true,
+        "confidence": 0.92,
+        "lastVerified": "2026-12-16T10:13:37.065Z",
+        "reason": "Verified via Wikidata cross-reference"
+      },
+      "crossRefs": {
+        "osmId": "node/9529934039",
+        "wikidataQid": "Q110994660"
+      },
+      "score": 0.768,
+      "scoreBreakdown": {
+        "interestMatch": 0.18,
+        "notability": 0.225,
+        "verificationConfidence": 0.138,
+        "clusterProximity": 0.115,
+        "timeWindowFit": 0.07,
+        "diversity": 0.04
+      }
+    }
+  ],
+  "stayAreas": [],
+  "meals": [],
+  "candidatePool": [],
+  "dataVersion": "2026-12",
+  "updatedAt": "2026-12-16T10:13:37.351Z",
+  "ttl": 2592000000,
+  "names": {
+    "original": [
+      "Jammu and Kashmir"
+    ],
+    "aliases": [
+      "Jammu and Kashmir"
+    ]
+  },
+  "restaurants": [],
+  "hotels": []
+}
