@@ -20,20 +20,43 @@ dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5173';
+const rawClientOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
+  .split(',')
+  .map((o) => o.trim().replace(/\/+$/, ''))
+  .filter(Boolean);
 
-// Middleware
-app.use(cors({
+const ALLOWED_ORIGINS = new Set<string>([
+  ...rawClientOrigins,
+  'https://yatrio-zeta.vercel.app',
+  'http://localhost:5173',
+  'http://localhost:4173',
+  'http://127.0.0.1:5173',
+]);
+
+function isAllowedOrigin(origin?: string): boolean {
+  if (!origin) return true;
+  const normalized = origin.trim().replace(/\/+$/, '');
+  if (ALLOWED_ORIGINS.has(normalized)) return true;
+  if (/^https:\/\/yatrio(?:-[a-z0-9-]+)?\.vercel\.app$/i.test(normalized)) return true;
+  if (/^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/i.test(normalized)) return true;
+  return false;
+}
+
+const corsOptions: cors.CorsOptions = {
   origin: (origin, callback) => {
-    // Allow requests with no origin (like mobile apps, curl, or same-origin)
-    if (!origin) return callback(null, true);
-    if (origin === CLIENT_ORIGIN || origin.includes('localhost') || origin.includes('127.0.0.1')) {
+    if (isAllowedOrigin(origin)) {
       return callback(null, true);
     }
-    return callback(null, true); // Permissive in dev mode for seamless local evaluation
+    return callback(new Error(`Origin ${origin} not allowed by CORS`));
   },
-  credentials: true
-}));
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+  credentials: true,
+};
+
+// Middleware
+app.use(cors(corsOptions));
+app.options('*', cors(corsOptions));
 
 app.use(express.json({ limit: '5mb' }));
 

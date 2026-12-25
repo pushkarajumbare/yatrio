@@ -2,6 +2,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildExternalStayFoodLinks } from './externalDiscovery.js';
 import { setPendingAuthAction, getPendingAuthAction, clearPendingAuthAction } from './authRedirect.js';
+import { normalizeApiBaseUrl } from './api.js';
 
 describe('External Stay & Food Discovery Links + Guest Auth Redirect State', () => {
   it('constructs functional external search URLs for stays and food in the selected city', () => {
@@ -48,5 +49,12 @@ describe('External Stay & Food Discovery Links + Guest Auth Redirect State', () 
 
     clearPendingAuthAction();
     assert.equal(getPendingAuthAction(), null);
+  });
+
+  it('normalizes production Render backend URL without double slashes or /api/api suffix', () => {
+    assert.equal(normalizeApiBaseUrl('https://yatrio-8rgv.onrender.com/'), 'https://yatrio-8rgv.onrender.com');
+    assert.equal(normalizeApiBaseUrl('https://yatrio-8rgv.onrender.com/api'), 'https://yatrio-8rgv.onrender.com');
+    assert.equal(normalizeApiBaseUrl('  https://yatrio-8rgv.onrender.com/api/  '), 'https://yatrio-8rgv.onrender.com');
+    assert.equal(normalizeApiBaseUrl(''), '');
   });
 });

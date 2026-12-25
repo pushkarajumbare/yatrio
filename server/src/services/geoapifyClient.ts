@@ -127,7 +127,7 @@ export interface GeoapifyDiagnostic {
   configured: boolean;
   validFormat: boolean;
   live: boolean;
-  status: 'valid' | 'invalid_key' | 'unconfigured' | 'network_error';
+  status: 'valid' | 'invalid_key' | 'api_restricted' | 'unconfigured' | 'network_error';
   message: string;
 }
 
@@ -135,9 +135,17 @@ let cachedDiagnostic: GeoapifyDiagnostic | null = null;
 let lastCheckTime = 0;
 const DIAGNOSTIC_CACHE_TTL_MS = 60 * 1000; // 1 minute
 
+/**
+ * Reads and normalizes GEOAPIFY_API_KEY by trimming whitespace and accidental wrapping quotes.
+ */
+export function getCleanGeoapifyKey(explicitKey?: string): string {
+  const raw = explicitKey !== undefined ? explicitKey : process.env.GEOAPIFY_API_KEY || '';
+  return raw.trim().replace(/^['"]+|['"]+$/g, '').trim();
+}
+
 export function isGeoapifyKeyFormatValid(key?: string): boolean {
-  if (!key) return false;
-  const clean = key.trim();
+  const clean = getCleanGeoapifyKey(key);
+  if (!clean) return false;
   // Allow mock test keys in test suites
   if (clean.startsWith('test-') || clean === 'mock-key') return true;
   // Standard Geoapify project API keys are 32-character hexadecimal tokens
@@ -145,7 +153,7 @@ export function isGeoapifyKeyFormatValid(key?: string): boolean {
 }
 
 export async function checkGeoapifyHealth(forceProbe = false): Promise<GeoapifyDiagnostic> {
-  const apiKey = (process.env.GEOAPIFY_API_KEY || '').trim();
+  const apiKey = getCleanGeoapifyKey();
   if (!apiKey) {
     return {
       configured: false,
@@ -186,15 +194,23 @@ export async function checkGeoapifyHealth(forceProbe = false): Promise<GeoapifyD
     return cachedDiagnostic;
   } catch (err: any) {
     const status = err.response?.status;
-    const diagStatus = status === 401 ? 'invalid_key' : 'network_error';
+    const diagStatus: GeoapifyDiagnostic['status'] =
+      status === 401
+        ? 'invalid_key'
+        : status === 403
+        ? 'api_restricted'
+        : 'network_error';
     cachedDiagnostic = {
       configured: true,
       validFormat: true,
       live: false,
       status: diagStatus,
-      message: status === 401
-        ? 'Geoapify returned HTTP 401 Unauthorized (invalid or revoked key).'
-        : `Geoapify probe failed: ${err.message}`
+      message:
+        status === 401
+          ? 'Geoapify returned HTTP 401 Unauthorized (invalid or revoked key).'
+          : status === 403
+          ? 'Geoapify returned HTTP 403 Forbidden (API restriction or quota limit on key).'
+          : `Geoapify network probe failed: ${err.message}`
     };
     lastCheckTime = Date.now();
     return cachedDiagnostic;
@@ -202,10 +218,14 @@ export async function checkGeoapifyHealth(forceProbe = false): Promise<GeoapifyD
 }
 
 export function isGeoapifyAvailable(): boolean {
-  const key = (process.env.GEOAPIFY_API_KEY || '').trim();
+  const key = getCleanGeoapifyKey();
   if (!key) return false;
   if (!isGeoapifyKeyFormatValid(key)) return false;
-  if (cachedDiagnostic && !cachedDiagnostic.live && cachedDiagnostic.status === 'invalid_key') {
+  if (
+    cachedDiagnostic &&
+    !cachedDiagnostic.live &&
+    (cachedDiagnostic.status === 'invalid_key' || cachedDiagnostic.status === 'api_restricted')
+  ) {
     return false;
   }
   return true;
@@ -225,7 +245,7 @@ export async function executeGeoapifyPlacesQuery(params: {
   timeoutMs?: number;
   language?: string;
 }): Promise<any> {
-  const apiKey = params.apiKey || process.env.GEOAPIFY_API_KEY;
+  const apiKey = getCleanGeoapifyKey(params.apiKey);
   if (!apiKey || !isGeoapifyAvailable()) {
     throw new Error('Geoapify is not available or key is invalid');
   }

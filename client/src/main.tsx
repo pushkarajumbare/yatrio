@@ -3,6 +3,9 @@ import ReactDOM from 'react-dom/client';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import App from './App.js';
 import './index.css';
+import { warmUpBackend } from './lib/api.js';
+
+warmUpBackend();
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

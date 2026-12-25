@@ -7,7 +7,7 @@ import { isAttractionCandidate, resolveAndDeduplicatePois } from '../utils/entit
 import { logger } from '../utils/logger.js';
 import { appCache, LruTtlCache } from '../utils/cache.js';
 import { traceSpan } from '../utils/telemetry.js';
-import { executeGeoapifyPlacesQuery, isGeoapifyAvailable } from './geoapifyClient.js';
+import { executeGeoapifyPlacesQuery, getCleanGeoapifyKey, isGeoapifyAvailable } from './geoapifyClient.js';
 import { destinationRepository } from './destinationRepository.js';
 import { normalizeDestinationName } from '../utils/destinationAliases.js';
 import { CURATED_PLACES } from '../data/curatedPlaces.js';
@@ -72,7 +72,7 @@ export async function geocodeLocation(query: string, language = 'en'): Promise<{
 
   return appCache.dedup(cacheKey, LruTtlCache.TTL.PLACES, async () => {
     return traceSpan('geocode.location', { query, language }, async () => {
-      const apiKey = process.env.GEOAPIFY_API_KEY;
+      const apiKey = getCleanGeoapifyKey();
       if (apiKey && isGeoapifyAvailable()) {
         try {
           const url = `https://api.geoapify.com/v1/geocode/search?text=${encodeURIComponent(query)}&lang=${encodeURIComponent(language)}&apiKey=${apiKey}`;
@@ -204,7 +204,7 @@ export async function getRouteBetweenPoints(
       destination: destinationName
     });
 
-    const apiKey = process.env.GEOAPIFY_API_KEY;
+    const apiKey = getCleanGeoapifyKey();
     if (apiKey && isGeoapifyAvailable()) {
       try {
         const waypointsParam = waypoints.map(w => `${w.lat},${w.lng}`).join('|');
@@ -370,7 +370,7 @@ export async function getAutocompleteSuggestions(query: string, language = 'en')
       query: qClean
     });
 
-    const apiKey = process.env.GEOAPIFY_API_KEY;
+    const apiKey = getCleanGeoapifyKey();
     if (apiKey && isGeoapifyAvailable()) {
       try {
         const url = `https://api.geoapify.com/v1/geocode/autocomplete?text=${encodeURIComponent(qClean)}&lang=${encodeURIComponent(language)}&limit=8&apiKey=${apiKey}`;
@@ -499,7 +499,7 @@ export async function getComprehensiveDestinationPlaces(
     }
   }
 
-  const apiKey = process.env.GEOAPIFY_API_KEY;
+  const apiKey = getCleanGeoapifyKey();
   const places: PlaceItem[] = [];
 
   if (apiKey && isGeoapifyAvailable() && activeLat && activeLng) {
@@ -576,7 +576,7 @@ export async function searchSpotByName(
   destination: string,
   destCoords?: { lat: number; lng: number }
 ): Promise<SpotPreview | null> {
-  const apiKey = process.env.GEOAPIFY_API_KEY;
+  const apiKey = getCleanGeoapifyKey();
   const cleanSpot = spotName.trim();
   const query = `${cleanSpot}, ${destination}`;
 
@@ -762,8 +762,8 @@ export async function getVerifiedPoisForDestination(
 
   // 2. Fetch independent place sources concurrently; Overpass remains optional enrichment.
   const fetchGeoapifyPois = async (): Promise<Poi[]> => {
-    const apiKey = process.env.GEOAPIFY_API_KEY;
-    if (!apiKey) return [];
+    const apiKey = getCleanGeoapifyKey();
+    if (!apiKey || !isGeoapifyAvailable()) return [];
     try {
       let geoCategories = 'tourism.sights,tourism.attraction,heritage,natural';
       if (archetype === 'alpine_trek') {

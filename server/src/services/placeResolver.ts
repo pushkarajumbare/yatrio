@@ -5,6 +5,7 @@ import { geocodeLocation, haversineKm } from './placesService.js';
 import { calculateDistanceMeters, calculateNameSimilarity } from '../utils/entityResolver.js';
 import { sanitizeInput } from '../utils/logger.js';
 import { normalizeDestinationName } from '../utils/destinationAliases.js';
+import { getCleanGeoapifyKey, isGeoapifyAvailable } from './geoapifyClient.js';
 import { liveSearchAttractions } from './planner/liveSearchService.js';
 
 export interface PlaceCandidateCard {
@@ -211,8 +212,8 @@ export async function resolvePlace(
   }
 
   // 3. Source B: Geoapify Geocoding API with proximity bias
-  const apiKey = process.env.GEOAPIFY_API_KEY;
-  if (apiKey) {
+  const apiKey = getCleanGeoapifyKey();
+  if (apiKey && isGeoapifyAvailable()) {
     try {
       const biasParam = `&bias=proximity:${centerLng},${centerLat}`;
       const url = `https://api.geoapify.com/v1/geocode/search?text=${encodeURIComponent(normalized + ' ' + lookupDestination)}${biasParam}&limit=5&apiKey=${apiKey}`;

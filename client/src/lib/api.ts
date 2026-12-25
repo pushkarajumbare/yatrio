@@ -24,7 +24,102 @@ import {
 import { INITIAL_DESTINATIONS, INITIAL_EXPERIENCES } from '../data/mockData.js';
 import { aiStatusMessage } from './aiStatus.js';
 
-const BASE_URL = import.meta.env.VITE_API_URL || '';
+const PRODUCTION_BACKEND_URL = 'https://yatrio-8rgv.onrender.com';
+
+export function normalizeApiBaseUrl(raw?: string): string {
+  const cleaned = (raw || '').trim().replace(/\/+$/, '');
+  if (!cleaned) return '';
+  return cleaned.replace(/\/api$/i, '');
+}
+
+export function resolveApiBaseUrl(): string {
+  const metaEnv = (typeof import.meta !== 'undefined' && (import.meta as any).env) || {};
+  const envUrl = normalizeApiBaseUrl(
+    metaEnv.VITE_API_URL || metaEnv.VITE_API_BASE_URL || ''
+  );
+  if (envUrl) return envUrl;
+  if (typeof window !== 'undefined') {
+    const host = window.location.hostname;
+    if (host !== 'localhost' && host !== '127.0.0.1') {
+      return PRODUCTION_BACKEND_URL;
+    }
+  }
+  return '';
+}
+
+export const BASE_URL = resolveApiBaseUrl();
+
+let backendWarmed = false;
+
+/**
+ * Quietly wakes up the Render free-tier backend on app boot so initial requests hit an active container.
+ */
+export function warmUpBackend(): void {
+  if (backendWarmed || typeof window === 'undefined') return;
+  backendWarmed = true;
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), 12000);
+  fetch(`${BASE_URL}/api/health`, { method: 'GET', signal: controller.signal })
+    .catch(() => {})
+    .finally(() => window.clearTimeout(timer));
+}
+
+interface ApiFetchOptions {
+  timeoutMs?: number;
+  retries?: number;
+}
+
+/**
+ * Wrapper around fetch for Yatrio backend API calls with Render cold-start timeout & transient 502/503/504 wake-up retry.
+ */
+export async function apiFetch(
+  endpointPath: string,
+  init: RequestInit = {},
+  options: ApiFetchOptions = {}
+): Promise<Response> {
+  const path = endpointPath.startsWith('/') ? endpointPath : `/${endpointPath}`;
+  const url = `${BASE_URL}${path}`;
+  const timeoutMs = options.timeoutMs ?? 45000;
+  const maxRetries = options.retries ?? 1;
+
+  for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    if (init.signal?.aborted) {
+      throw new DOMException('Aborted', 'AbortError');
+    }
+
+    const controller = new AbortController();
+    const onExternalAbort = () => controller.abort();
+    init.signal?.addEventListener('abort', onExternalAbort, { once: true });
+    const timer = globalThis.setTimeout(() => controller.abort(), timeoutMs);
+
+    try {
+      const response = await fetch(url, { ...init, signal: controller.signal });
+      globalThis.clearTimeout(timer);
+      init.signal?.removeEventListener('abort', onExternalAbort);
+
+      const isTransientWakeStatus = response.status === 502 || response.status === 503 || response.status === 504;
+      if (isTransientWakeStatus && attempt < maxRetries) {
+        await new Promise((r) => globalThis.setTimeout(r, 1500));
+        continue;
+      }
+      return response;
+    } catch (err: any) {
+      globalThis.clearTimeout(timer);
+      init.signal?.removeEventListener('abort', onExternalAbort);
+
+      if (init.signal?.aborted) {
+        throw err;
+      }
+      if (attempt < maxRetries) {
+        await new Promise((r) => globalThis.setTimeout(r, 1500));
+        continue;
+      }
+      throw err;
+    }
+  }
+
+  throw new Error('Backend request failed after retry');
+}
 
 export async function getDestinations(params?: { search?: string; region?: string; budgetTier?: string; tag?: string }): Promise<Destination[]> {
   try {
@@ -220,7 +315,7 @@ export async function exploreRegionalDestination(
     if (strictRadius) {
       q.set('strictRadius', 'true');
     }
-    const res = await fetch(`${BASE_URL}/api/explore/regional?${q.toString()}`);
+    const res = await apiFetch(`/api/explore/regional?${q.toString()}`, {}, { timeoutMs: 75000 });
     if (res.ok) return await res.json();
   } catch (err) {
     console.warn('Regional explore failed:', err);
@@ -271,9 +366,11 @@ export async function discoverSearchAttractionsApi(params: {
       q.set('exclude', params.excludeNames.slice(0, 80).join('||'));
     }
     if (params.limit) q.set('limit', String(params.limit));
-    const res = await fetch(`${BASE_URL}/api/places/discover-search?${q.toString()}`, {
-      signal: params.signal,
-    });
+    const res = await apiFetch(
+      `/api/places/discover-search?${q.toString()}`,
+      { signal: params.signal },
+      { timeoutMs: 45000 }
+    );
     if (!res.ok) {
       return {
         query: params.query,
@@ -347,11 +444,15 @@ export async function getNearbyPlaces(
 }
 
 export async function generateItinerary(payload: any): Promise<Itinerary> {
-  const res = await fetch(`${BASE_URL}/api/itineraries/generate`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload)
-  });
+  const res = await apiFetch(
+    '/api/itineraries/generate',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    },
+    { timeoutMs: 75000 }
+  );
   if (!res.ok) throw new Error('Failed to generate itinerary');
   return await res.json();
 }
@@ -395,11 +496,15 @@ export async function customizeItinerary(payload: {
 }
 
 export async function searchHotels(params: HotelSearchRequest): Promise<HotelSearchResponse> {
-  const res = await fetch(`${BASE_URL}/api/hotels/search`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(params)
-  });
+  const res = await apiFetch(
+    '/api/hotels/search',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(params)
+    },
+    { timeoutMs: 60000 }
+  );
   if (!res.ok) {
     const errBody = await res.json().catch(() => null);
     throw new Error(errBody?.error || 'Failed to search hotels');
@@ -408,11 +513,15 @@ export async function searchHotels(params: HotelSearchRequest): Promise<HotelSea
 }
 
 export async function searchFood(params: FoodSearchRequest): Promise<FoodSearchResponse> {
-  const res = await fetch(`${BASE_URL}/api/food/search`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(params)
-  });
+  const res = await apiFetch(
+    '/api/food/search',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(params)
+    },
+    { timeoutMs: 60000 }
+  );
   if (!res.ok) {
     const errBody = await res.json().catch(() => null);
     throw new Error(errBody?.error || 'Failed to search dining places');
@@ -502,11 +611,15 @@ export async function estimateBudget(destination: string, days: number, travelle
 }
 
 export async function generateThreePlans(payload: any): Promise<ThreePlansResult> {
-  const res = await fetch(`${BASE_URL}/api/itineraries/generate-three`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload)
-  });
+  const res = await apiFetch(
+    '/api/itineraries/generate-three',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    },
+    { timeoutMs: 75000 }
+  );
   if (!res.ok) throw new Error('Failed to generate 3 plans');
   return await res.json();
 }
@@ -1052,11 +1165,15 @@ export async function discoverEarthAttractionsApi(payload: {
   interests?: string[];
   travelStyle?: string;
 }): Promise<EarthDiscoveryResponse | null> {
-  const res = await fetch(`${BASE_URL}/api/earth/discover`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
+  const res = await apiFetch(
+    '/api/earth/discover',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    },
+    { timeoutMs: 75000 }
+  );
   if (!res.ok) {
     throw new Error('Failed to discover attractions for this region');
   }

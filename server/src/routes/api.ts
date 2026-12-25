@@ -29,7 +29,7 @@ import { customizeTrip } from '../services/customizationService.js';
 import { tripsStore } from '../services/tripsStore.js';
 import { handleChatbotMessage, ChatRequest } from '../services/chatbotService.js';
 import { liveSearchAttractions } from '../services/planner/liveSearchService.js';
-import { checkGeoapifyHealth } from '../services/geoapifyClient.js';
+import { checkGeoapifyHealth, getCleanGeoapifyKey, isGeoapifyAvailable } from '../services/geoapifyClient.js';
 import { runAgentConversation } from '../services/agent/index.js';
 import { geminiModel as getGeminiModel } from '../config/gemini.js';
 import { aiHealthState, callGemini } from '../services/ai/aiClient.js';
@@ -72,18 +72,22 @@ apiRouter.get('/health', (req: Request, res: Response) => {
     telemetry: telemetry.getReport(),
     geminiConfigured: !!process.env.GEMINI_API_KEY,
     ai: aiHealthState(),
-    geoapifyConfigured: !!process.env.GEOAPIFY_API_KEY
+    geoapifyConfigured: !!getCleanGeoapifyKey(),
+    geoapifyAvailable: isGeoapifyAvailable()
   });
 });
 
 // Comprehensive system diagnostics without key exposure
 apiRouter.get('/diagnostics', async (req: Request, res: Response) => {
   const geminiConfigured = !!process.env.GEMINI_API_KEY;
-  const geoapifyConfigured = !!process.env.GEOAPIFY_API_KEY;
+  const geoapifyConfigured = !!getCleanGeoapifyKey();
 
   let geminiLive = false;
   const model = getGeminiModel();
   let geoapifyLive = false;
+  let geoDiagStatus: string = 'unconfigured';
+  let geoValidFormat = false;
+  let geoMessage = 'GEOAPIFY_API_KEY is not set.';
   let weatherLive = false;
 
   // 1. Check Gemini connectivity
@@ -101,6 +105,9 @@ apiRouter.get('/diagnostics', async (req: Request, res: Response) => {
   if (geoapifyConfigured) {
     const geoDiag = await checkGeoapifyHealth(false);
     geoapifyLive = geoDiag.live;
+    geoDiagStatus = geoDiag.status;
+    geoValidFormat = geoDiag.validFormat;
+    geoMessage = geoDiag.message;
   }
 
   // 3. Check Open-Meteo Weather
@@ -127,6 +134,9 @@ apiRouter.get('/diagnostics', async (req: Request, res: Response) => {
       },
       geoapify: {
         configured: geoapifyConfigured,
+        validFormat: geoValidFormat,
+        diagnosticStatus: geoDiagStatus,
+        message: geoMessage,
         features: ['places', 'routing', 'autocomplete', 'geocoding'],
         status: geoapifyLive ? 'LIVE_VERIFIED' : 'FALLBACK_READY'
       },
