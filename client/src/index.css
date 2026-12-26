@@ -362,6 +362,12 @@ select.appearance-none::-ms-expand {
   scrollbar-width: none;
 }
 
+@media (max-width: 767px) {
+  .has-mobile-trip-bar .yatrio-chatbot-fab {
+    bottom: 4.75rem;
+  }
+}
+
 /* Print Styles */
 @media print {
   nav, footer, .no-print, button {

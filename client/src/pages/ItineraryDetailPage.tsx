@@ -37,7 +37,10 @@ import {
   Star,
   UtensilsCrossed,
   BookmarkPlus,
-  BookOpen
+  BookOpen,
+  Maximize2,
+  Minimize2,
+  Wallet
 } from 'lucide-react';
 import { useTrips } from '../context/TripContext.js';
 import { useAuth } from '../context/AuthContext.js';
@@ -75,8 +78,19 @@ import {
 } from '../components/ui/index.js';
 import { getCurrencySymbol } from '../lib/i18n.js';
 
-export const ItineraryDetailPage: React.FC = () => {
-  const { id } = useParams<{ id: string }>();
+export interface ItineraryDetailPageProps {
+  embedded?: boolean;
+  onBackToSetup?: () => void;
+  backLabel?: string;
+}
+
+export const ItineraryDetailPage: React.FC<ItineraryDetailPageProps> = ({
+  embedded = false,
+  onBackToSetup,
+  backLabel = 'Back to Quick Trip Setup',
+}) => {
+  const { id: routeId } = useParams<{ id: string }>();
+  const id = embedded ? undefined : routeId;
   const { 
     currentItinerary, 
     setCurrentItinerary, 
@@ -141,7 +155,17 @@ export const ItineraryDetailPage: React.FC = () => {
   const [detailPlace, setDetailPlace] = useState<PlaceDetailSeed | null>(null);
   const mapPanelRef = React.useRef<HTMLDivElement>(null);
   const [showPlanComparison, setShowPlanComparison] = useState<boolean>(false);
+  const [expandedMobileDays, setExpandedMobileDays] = useState<Record<number, boolean>>({});
+  const [mobileMapExpanded, setMobileMapExpanded] = useState<boolean>(false);
+  const [mobileBudgetExpanded, setMobileBudgetExpanded] = useState<boolean>(false);
   const [checkedPackingItems, setCheckedPackingItems] = useState<Record<number, boolean>>({});
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      window.dispatchEvent(new Event('resize'));
+    }, 160);
+    return () => clearTimeout(timer);
+  }, [mobileMapExpanded]);
   const [friendInviteCopied, setFriendInviteCopied] = useState<boolean>(false);
   const [authPromptState, setAuthPromptState] = useState<{
     open: boolean;
@@ -1251,8 +1275,33 @@ export const ItineraryDetailPage: React.FC = () => {
     }, 3500);
   };
 
+  useEffect(() => {
+    document.body.classList.add('has-mobile-trip-bar');
+    return () => {
+      document.body.classList.remove('has-mobile-trip-bar');
+    };
+  }, []);
+
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-24 space-y-6">
+    <div className={embedded
+      ? 'space-y-5 md:space-y-6 overflow-x-clip'
+      : 'max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-28 md:pb-24 space-y-5 md:space-y-6 overflow-x-clip'
+    }>
+      {embedded && onBackToSetup && (
+        <div className="flex flex-wrap items-center justify-between gap-2 pb-1">
+          <button
+            type="button"
+            onClick={onBackToSetup}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-2 hover:bg-surface-3 border border-border text-sm font-bold text-text transition-colors"
+          >
+            <ArrowRight className="w-4 h-4 rotate-180 text-primary" />
+            <span>{backLabel}</span>
+          </button>
+          <span className="text-xs font-semibold text-text-muted">
+            Generated inside Explore • 3 tailored options & full workspace active
+          </span>
+        </div>
+      )}
 
       {/* AI Degraded Notice (shown only when fallback was used) */}
       {currentThreePlans?.ai?.available === false && (
@@ -1262,33 +1311,85 @@ export const ItineraryDetailPage: React.FC = () => {
       )}
 
       {/* Clean Compact Trip Header */}
-      <div className="bg-surface rounded-3xl p-6 sm:p-7 border border-border shadow-elevation-sm space-y-5">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-5">
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2">
-              <Badge variant="primary">{itinerary.travelStyle}</Badge>
-              <Badge variant="accent">{itinerary.pace} Pace</Badge>
+      <div className="bg-surface rounded-2xl md:rounded-3xl p-4 sm:p-6 md:p-7 border border-border shadow-elevation-sm space-y-4 md:space-y-5">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-5">
+          <div className="space-y-2 min-w-0">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <Badge variant="primary">{itinerary.travelStyle}</Badge>
+                <Badge variant="accent">{itinerary.pace} Pace</Badge>
+              </div>
+              <div className="flex md:hidden items-center gap-1.5 shrink-0">
+                {(localUndoStack.length > 0 || (itinerary.versionHistory && itinerary.versionHistory.length > 0)) && (
+                  <button
+                    type="button"
+                    onClick={handleUndo}
+                    title="Undo"
+                    aria-label="Undo last modification"
+                    className="p-2 rounded-xl bg-accent/15 text-accent border border-accent/30"
+                  >
+                    <RotateCcw className="w-4 h-4" />
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setShowPrintModal(true)}
+                  title="Print or save PDF"
+                  aria-label="Print or save PDF"
+                  className="p-2 rounded-xl bg-surface-2 text-text-secondary border border-border"
+                >
+                  <Printer className="w-4 h-4" />
+                </button>
+              </div>
             </div>
-            <h1 className="text-2xl sm:text-4xl font-bold font-display text-text">
+            <h1 className="text-xl sm:text-2xl md:text-4xl font-bold font-display text-text leading-tight break-words">
               {itinerary.title}
             </h1>
-            <p className="text-sm sm:text-base text-text-secondary flex flex-wrap items-center gap-x-3 gap-y-1">
-              <span className="inline-flex items-center gap-1.5">
-                <MapPin className="w-4 h-4 text-primary" />
+            <p className="text-xs sm:text-sm md:text-base text-text-secondary flex flex-wrap items-center gap-x-2.5 gap-y-1">
+              <span className="inline-flex items-center gap-1">
+                <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-primary shrink-0" />
                 <span>{itinerary.startingCity} → {itinerary.destination}</span>
               </span>
               <span>•</span>
-              <span className="inline-flex items-center gap-1.5">
-                <Calendar className="w-4 h-4 text-primary" />
-                <span>{itinerary.totalDays} Days ({itinerary.startDate} to {itinerary.endDate})</span>
+              <span className="inline-flex items-center gap-1">
+                <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-primary shrink-0" />
+                <span>{itinerary.totalDays} Days</span>
+                <span className="hidden sm:inline">({itinerary.startDate} to {itinerary.endDate})</span>
               </span>
               <span>•</span>
               <span>{itinerary.travellersCount} {itinerary.travellersCount === 1 ? 'Traveller' : 'Travellers'}</span>
             </p>
+            {/* Compact Mobile Budget & Quick Link Strip */}
+            <div className="flex md:hidden items-center justify-between gap-2 pt-1.5 px-3 py-2 rounded-xl bg-surface-2 border border-border text-xs">
+              <div>
+                <span className="text-text-muted font-medium">Total Est. </span>
+                <strong className="font-mono text-sm text-primary">{currencySym}{itinerary.estimatedTotalBudget.toLocaleString('en-IN')}</strong>
+                <span className="text-text-muted ml-1">({currencySym}{perPersonSplit.toLocaleString('en-IN')}/pp)</span>
+              </div>
+              {activeDay?.activities.some(a => a.coordinates) && (() => {
+                const stops = activeDay.activities
+                  .filter(a => a.coordinates)
+                  .map(a => `${a.coordinates!.lat},${a.coordinates!.lng}`);
+                const mapsUrl = stops.length > 1
+                  ? `https://www.google.com/maps/dir/${stops.join('/')}`
+                  : `https://www.google.com/maps/search/?api=1&query=${stops[0]}`;
+                return (
+                  <a
+                    href={mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#46A9E8]/15 text-[#0369A1] dark:text-[#46A9E8] font-bold shrink-0"
+                  >
+                    <Navigation className="w-3.5 h-3.5" />
+                    <span>Route</span>
+                  </a>
+                );
+              })()}
+            </div>
           </div>
 
-          {/* Prominent Top Action Bar (Directions, Nearby, Save, Plan with Friends, Undo, Share, Print) */}
-          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          {/* Prominent Top Action Bar (Desktop & Tablet — preserved identically) */}
+          <div className="hidden md:flex flex-wrap items-center gap-2.5 shrink-0">
             {activeDay?.activities.some(a => a.coordinates) && (() => {
               const stops = activeDay.activities
                 .filter(a => a.coordinates)
@@ -1388,7 +1489,7 @@ export const ItineraryDetailPage: React.FC = () => {
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="flex overflow-x-auto snap-x snap-mandatory gap-2.5 pb-1 sm:grid sm:grid-cols-3 sm:gap-3 sm:overflow-visible sm:pb-0 no-scrollbar">
             {[
               {
                 key: 'recommended' as PlanType,
@@ -1420,23 +1521,23 @@ export const ItineraryDetailPage: React.FC = () => {
                     setStatusNotification(`Switched to ${item.label}.`);
                     setTimeout(() => setStatusNotification(''), 3000);
                   }}
-                  className={`p-4 rounded-2xl border-2 text-left transition-all flex items-center justify-between gap-3 ${
+                  className={`min-w-[230px] sm:min-w-0 shrink-0 snap-start p-3.5 sm:p-4 rounded-2xl border-2 text-left transition-all flex items-center justify-between gap-2.5 sm:gap-3 ${
                     selected
                       ? 'bg-primary text-on-primary border-primary shadow-glow-primary'
                       : 'bg-surface-2 hover:bg-surface-3 text-text border-border hover:border-border-strong'
                   }`}
                 >
-                  <div>
-                    <div className="font-bold text-base sm:text-lg">{item.label}</div>
-                    <div className={`text-[13.5px] mt-0.5 ${selected ? 'text-on-primary/85' : 'text-text-secondary'}`}>
+                  <div className="min-w-0">
+                    <div className="font-bold text-sm sm:text-base lg:text-lg leading-tight">{item.label}</div>
+                    <div className={`text-xs sm:text-[13.5px] mt-0.5 line-clamp-1 sm:line-clamp-none ${selected ? 'text-on-primary/85' : 'text-text-secondary'}`}>
                       {item.meta}
                     </div>
                   </div>
                   <div className="text-right shrink-0">
-                    <div className="font-bold font-mono text-base sm:text-lg">
+                    <div className="font-bold font-mono text-sm sm:text-base lg:text-lg">
                       {currencySym}{item.plan.estimatedTotalBudget.toLocaleString('en-IN')}
                     </div>
-                    <div className={`text-xs font-medium ${selected ? 'text-on-primary/85' : 'text-text-muted'}`}>
+                    <div className={`text-[11px] sm:text-xs font-medium ${selected ? 'text-on-primary/85' : 'text-text-muted'}`}>
                       {item.plan.totalDays}d total
                     </div>
                   </div>
@@ -1536,7 +1637,7 @@ export const ItineraryDetailPage: React.FC = () => {
       )}
 
       {/* ================= CLEAN 4-TAB ORGANIZER WORKSPACE ================= */}
-      <div className="flex flex-wrap items-center gap-2.5 border-b border-border pb-3">
+      <div className="flex items-center gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:gap-2.5 sm:pb-3 border-b border-border no-scrollbar">
         {[
           { id: 'schedule' as const, label: 'Schedule & Map', icon: Compass },
           { id: 'hotels' as const, label: 'Stay & Food', icon: Hotel },
@@ -1550,13 +1651,13 @@ export const ItineraryDetailPage: React.FC = () => {
               key={tab.id}
               type="button"
               onClick={() => setActiveWorkspaceTab(tab.id)}
-              className={`px-5 py-3 rounded-2xl text-[15px] sm:text-base font-bold flex items-center gap-2 border-2 transition-colors duration-100 ${
+              className={`px-3.5 py-2 sm:px-5 sm:py-3 rounded-xl sm:rounded-2xl text-xs sm:text-[15px] md:text-base font-bold flex items-center gap-1.5 sm:gap-2 border-2 transition-colors duration-100 whitespace-nowrap shrink-0 ${
                 isActiveTab
                   ? 'bg-primary text-white dark:text-[#091612] border-primary shadow-glow-primary'
                   : 'bg-surface border-border text-text-secondary hover:text-text hover:bg-surface-2 hover:border-border-strong'
               }`}
             >
-              <TabIcon className="w-4 h-4" />
+              <TabIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               <span>{tab.label}</span>
             </button>
           );
@@ -1565,8 +1666,8 @@ export const ItineraryDetailPage: React.FC = () => {
 
       {/* ================= TAB 1: ITINERARY & MAP (DEFAULT) ================= */}
       {activeWorkspaceTab === 'schedule' && (
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2 space-y-6">
+        <div className="grid grid-cols-1 lg:grid-cols-3 lg:grid-rows-[auto_1fr] gap-5 md:gap-8">
+          <div className="lg:col-span-2 lg:row-start-1 space-y-4 md:space-y-6 min-w-0">
             {/* Multi-Destination Route Bar */}
             {itinerary.isMultiDestination && itinerary.destinations && itinerary.destinations.length > 1 && (
               <div className="bg-surface-2 p-4 rounded-2xl border border-border text-text flex flex-wrap items-center gap-3 text-xs shadow-1">
@@ -1619,7 +1720,145 @@ export const ItineraryDetailPage: React.FC = () => {
               </div>
             ))}
 
-            {/* Clean Day Selector Tabs */}
+            {/* Mobile Collapsible Compact Day Overview Accordions */}
+            <div className="md:hidden space-y-2.5">
+              <div className="flex items-center justify-between px-0.5">
+                <span className="text-xs font-bold uppercase tracking-wider text-text-muted">
+                  Day-by-Day Schedule ({itinerary.days.length} Days)
+                </span>
+                <button
+                  type="button"
+                  onClick={() => handleDiscoverNearby()}
+                  className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                >
+                  <Compass className="w-3.5 h-3.5" />
+                  <span>Nearby Sights</span>
+                </button>
+              </div>
+              {itinerary.days.map(d => {
+                const isExpanded = Boolean(expandedMobileDays[d.dayNumber]);
+                const dSig = `${d.dayNumber}:${d.activities.map(a => `${a.id}:${a.coordinates?.lat ?? ''},${a.coordinates?.lng ?? ''}`).join('|')}`;
+                const dRoute = routeCacheByDaySig[`${itinerary.id}:${d.dayNumber}:${dSig}`] || (d.dayNumber === activeDayNumber ? dayRoute : undefined);
+                const dDone = d.activities.filter(a => a.status === 'completed').length;
+                return (
+                  <div
+                    key={d.dayNumber}
+                    className={`rounded-2xl bg-surface border transition-colors overflow-hidden ${
+                      isExpanded ? 'border-primary/50 shadow-elevation-sm' : 'border-border'
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveDayNumber(d.dayNumber);
+                        setExpandedMobileDays(prev => ({ ...prev, [d.dayNumber]: !prev[d.dayNumber] }));
+                      }}
+                      aria-expanded={isExpanded}
+                      className="w-full px-3.5 py-3 text-left flex items-center justify-between gap-2.5 hover:bg-surface-2/60 transition-colors"
+                    >
+                      <div className="min-w-0 flex-1 space-y-0.5">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className="px-2 py-0.5 rounded-md bg-primary/15 text-primary text-[11px] font-extrabold uppercase tracking-wider">
+                            DAY {d.dayNumber}
+                          </span>
+                          {d.destinationCity && (
+                            <span className="text-[11px] font-semibold text-text-muted truncate">
+                              • {d.destinationCity}
+                            </span>
+                          )}
+                          {dDone > 0 && (
+                            <span className="text-[11px] font-semibold text-success">
+                              • {dDone}/{d.activities.length} done
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="text-sm font-bold font-display text-text truncate">
+                          {d.theme}
+                        </h3>
+                        <p className="text-xs text-text-secondary">
+                          {d.activities.length} {d.activities.length === 1 ? 'stop' : 'stops'} • Est. {currencySym}{d.dayBudgetEstimate.toLocaleString('en-IN')}
+                        </p>
+                      </div>
+                      <span className={`shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-colors ${
+                        isExpanded
+                          ? 'bg-primary text-on-primary border-primary'
+                          : 'bg-surface-2 text-text border-border'
+                      }`}>
+                        <span>{isExpanded ? 'Hide' : 'View day'}</span>
+                        <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isExpanded ? 'rotate-180' : ''}`} />
+                      </span>
+                    </button>
+
+                    {isExpanded && (
+                      <div className="px-3 pb-3.5 pt-2 border-t border-border-subtle space-y-3 bg-bg/40">
+                        {d.description && (
+                          <p className="text-xs text-text-secondary leading-relaxed">{d.description}</p>
+                        )}
+                        {d.intercityTransition && (
+                          <div className="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/25 text-xs text-text">
+                            <strong className="text-sky-700 dark:text-sky-300">Transfer:</strong>{' '}
+                            {d.intercityTransition.fromCity} → {d.intercityTransition.toCity} (~{d.intercityTransition.distanceKm} km, ~{d.intercityTransition.durationHours}h)
+                          </div>
+                        )}
+                        <DayTimeline
+                          day={d}
+                          routeLegs={dRoute?.legs}
+                          highlightedStopIds={highlightedStopIds}
+                          totalDays={itinerary.days.length}
+                          hideBanner={true}
+                          compactMobile={true}
+                          onRemoveActivity={handleRemoveActivity}
+                          onToggleStatus={handleToggleStatus}
+                          onDiscoverNearby={handleDiscoverNearby}
+                          onHoverActivity={(actId) => setHoveredMapMarkerId(actId)}
+                          onFocusOnMap={(act) => {
+                            setActiveDayNumber(d.dayNumber);
+                            setTripMapScope('day');
+                            setSelectedMapMarkerId(act.id);
+                            setMobileMapExpanded(true);
+                          }}
+                          onOpenDetails={(act) =>
+                            setDetailPlace({
+                              id: act.id,
+                              name: act.title,
+                              category: act.touristCategory || act.category,
+                              description: act.description,
+                              whyVisit: act.whyVisit,
+                              lat: act.coordinates.lat,
+                              lng: act.coordinates.lng,
+                              address: act.address,
+                              city: act.city || itinerary.destination,
+                              state: act.state,
+                              country: act.country,
+                              wikipediaUrl: act.wikipediaUrl,
+                              wikidataId: act.wikidataId,
+                              officialWebsite: act.officialWebsite,
+                              openingHours: act.openingHours,
+                              openingHoursVerified: act.openingHoursVerified,
+                              entryFeeINR: act.entryFee ?? act.estimatedCost,
+                              entryFeeUnknown: act.entryFeeUnknown,
+                              accessibility: act.accessibility,
+                              visitDuration: act.duration,
+                              tips: act.tips ? [act.tips] : undefined,
+                              distanceKm: act.distanceFromHubKm,
+                              verificationStatus: act.provenance?.verified ? 'verified' : 'partially_verified',
+                              image: act.image,
+                              imageAttribution: act.imageAttribution,
+                            })
+                          }
+                          onMoveUp={handleMoveActivityUp}
+                          onMoveDown={handleMoveActivityDown}
+                          onMoveToDay={handleMoveToDay}
+                        />
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Clean Day Selector Tabs (Desktop & Tablet — preserved identically) */}
+            <div className="hidden md:block space-y-6">
             <div className="flex items-center gap-2.5 overflow-x-auto pb-2 border-b border-border">
               {itinerary.days.map(d => (
                 <button
@@ -1765,7 +2004,10 @@ export const ItineraryDetailPage: React.FC = () => {
                 </span>
               </div>
             )}
+            </div>
+          </div>
 
+          <div className="lg:col-span-2 lg:row-start-2 space-y-6 min-w-0">
             {/* Explore More Places (All Unscheduled Discovered POIs, City Filter & Live Search) */}
             {(resolvedDiscoveredPois.length > 0 || itinerary.days.length > 0) && (() => {
               const itineraryCities = Array.from(
@@ -2609,10 +2851,14 @@ export const ItineraryDetailPage: React.FC = () => {
             )}
           </div>
 
-          {/* Sticky Right Column: Route Map */}
-          <div ref={mapPanelRef} className="space-y-5 lg:sticky lg:top-24 self-start">
-            <div className="bg-surface rounded-3xl p-4 sm:p-5 border border-border shadow-elevation-sm space-y-3">
-              <div className="space-y-2.5 text-sm">
+          {/* Sticky Right Column: Route Map & Mobile Map/Budget Preview */}
+          <div ref={mapPanelRef} className="lg:col-start-3 lg:row-start-1 lg:row-span-2 space-y-4 md:space-y-5 lg:sticky lg:top-24 self-start min-w-0">
+            <div className={`${
+              mobileMapExpanded
+                ? 'fixed inset-0 z-50 bg-bg p-3 flex flex-col gap-3 overflow-y-auto md:static md:inset-auto md:z-auto md:bg-surface md:rounded-3xl md:p-5 md:border md:border-border md:shadow-elevation-sm md:space-y-3 md:block'
+                : 'bg-surface rounded-2xl md:rounded-3xl p-3.5 sm:p-4 md:p-5 border border-border shadow-elevation-sm space-y-3'
+            }`}>
+              <div className="space-y-2.5 text-sm shrink-0">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-bold text-text font-display">
                     {tripMapScope === 'trip' ? 'Overall Trip Route Map' : `Day ${activeDayNumber} Route Map`}
@@ -2632,6 +2878,14 @@ export const ItineraryDetailPage: React.FC = () => {
                       </button>
                     )}
                     <Badge variant="primary" size="sm">{scheduledMapMarkers.length} Stops</Badge>
+                    <button
+                      type="button"
+                      onClick={() => setMobileMapExpanded(prev => !prev)}
+                      className="md:hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary text-on-primary text-[11px] font-bold shadow-sm"
+                    >
+                      {mobileMapExpanded ? <Minimize2 className="w-3 h-3" /> : <Maximize2 className="w-3 h-3" />}
+                      <span>{mobileMapExpanded ? 'Close Map' : 'Expand Map'}</span>
+                    </button>
                   </div>
                 </div>
 
@@ -2759,8 +3013,53 @@ export const ItineraryDetailPage: React.FC = () => {
                   }
                 }}
                 addedSpotNames={itinerary.days.flatMap(d => d.activities.map(a => a.title))}
-                className="h-[360px] sm:h-[430px] w-full rounded-2xl"
+                className={mobileMapExpanded ? 'h-[calc(100dvh-165px)] min-h-[380px] w-full rounded-2xl md:h-[430px]' : 'h-[190px] sm:h-[320px] md:h-[430px] w-full rounded-2xl'}
               />
+            </div>
+
+            {/* Mobile Compact Expandable Budget Breakdown (Reuses CostBreakdownCard & exact calculations) */}
+            <div className="md:hidden bg-surface rounded-2xl border border-border shadow-elevation-sm overflow-hidden">
+              <button
+                type="button"
+                onClick={() => setMobileBudgetExpanded(prev => !prev)}
+                aria-expanded={mobileBudgetExpanded}
+                className="w-full p-3.5 text-left flex items-center justify-between gap-3 hover:bg-surface-2/60 transition-colors"
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-primary/12 text-primary flex items-center justify-center shrink-0">
+                    <Wallet className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold uppercase tracking-wider text-text-muted">
+                      Trip Budget Breakdown
+                    </div>
+                    <div className="text-sm font-bold text-text truncate">
+                      {currencySym}{itinerary.estimatedTotalBudget.toLocaleString('en-IN')} total • {currencySym}{perPersonSplit.toLocaleString('en-IN')}/person
+                    </div>
+                  </div>
+                </div>
+                <span className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-surface-2 border border-border text-xs font-bold text-text">
+                  <span>{mobileBudgetExpanded ? 'Hide' : 'Details'}</span>
+                  <ChevronDown className={`w-3.5 h-3.5 transition-transform ${mobileBudgetExpanded ? 'rotate-180' : ''}`} />
+                </span>
+              </button>
+              {mobileBudgetExpanded && (
+                <div className="p-3 pt-0 space-y-3 border-t border-border-subtle">
+                  <CostBreakdownCard
+                    itinerary={itinerary}
+                    onMakeCheaper={() => handleAiAction('make_cheaper')}
+                    isModifying={isModifying}
+                  />
+                  <div className="flex justify-end px-1">
+                    <Link
+                      to={`/budget?tripId=${encodeURIComponent(itinerary.id)}`}
+                      className="text-xs font-bold text-primary hover:underline"
+                    >
+                      Open Group Budget Manager →
+                    </Link>
+                  </div>
+                </div>
+              )}
             </div>
 
             {itinerary.aiExplanation && (
@@ -3773,6 +4072,62 @@ export const ItineraryDetailPage: React.FC = () => {
         actionType={authPromptState.actionType}
         returnTo={window.location.pathname}
       />
+
+      {/* Sticky Mobile Bottom Action Bar (Safe-area aware, does not disturb desktop) */}
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur-md border-t border-border px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-elevation-lg no-print">
+        <div className="grid grid-cols-4 gap-2 max-w-md mx-auto">
+          <button
+            type="button"
+            onClick={handleSave}
+            className={`min-h-[44px] px-2 py-1.5 rounded-xl flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors border ${
+              itinerary.isSaved
+                ? 'bg-primary text-on-primary border-primary'
+                : 'bg-surface-2 text-text border-border hover:border-primary/40'
+            }`}
+          >
+            {itinerary.isSaved ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
+            <span>{itinerary.isSaved ? 'Saved' : 'Save'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleShare}
+            className="min-h-[44px] px-2 py-1.5 rounded-xl bg-surface-2 text-text border border-border hover:border-primary/40 flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors"
+          >
+            <Share2 className="w-4 h-4 text-primary" />
+            <span>{shareSuccess ? 'Copied!' : 'Share'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              setMobileMapExpanded(false);
+              setActiveWorkspaceTab('customize');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className={`min-h-[44px] px-2 py-1.5 rounded-xl border flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors ${
+              activeWorkspaceTab === 'customize'
+                ? 'bg-primary text-on-primary border-primary'
+                : 'bg-surface-2 text-text border-border hover:border-primary/40'
+            }`}
+          >
+            <SlidersHorizontal className="w-4 h-4" />
+            <span>Edit</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              setActiveWorkspaceTab('schedule');
+              setMobileMapExpanded(true);
+            }}
+            className="min-h-[44px] px-2 py-1.5 rounded-xl bg-[#46A9E8]/15 text-[#0369A1] dark:text-[#60BAF5] border border-[#46A9E8]/35 flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors"
+          >
+            <MapPin className="w-4 h-4" />
+            <span>View Map</span>
+          </button>
+        </div>
+      </div>
     </div>
   );
 };

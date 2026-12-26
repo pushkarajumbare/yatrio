@@ -22,6 +22,7 @@ import {
   Wallet
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useLocation } from 'react-router-dom';
 import { useAgentChat } from '../../context/AgentChatContext.js';
 import { PlaceItem } from '../../types/index.js';
 
@@ -101,8 +102,11 @@ export const TravelChatbot: React.FC = () => {
     }
   };
 
+  const { pathname } = useLocation();
+  const hasStickyMobileBar = pathname.startsWith('/trips/') || pathname.startsWith('/itinerary/');
+
   return (
-    <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 print:hidden">
+    <div className={`fixed ${hasStickyMobileBar && !isOpen ? 'bottom-[74px] md:bottom-5' : 'bottom-4 sm:bottom-5'} ${!isOpen ? 'yatrio-chatbot-fab' : ''} right-4 sm:right-5 z-50 print:hidden`}>
       {/* Floating Companion Trigger (compact so it avoids blocking page buttons) */}
       {!isOpen && (
         <motion.button

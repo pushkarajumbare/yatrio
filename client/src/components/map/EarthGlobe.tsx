@@ -226,10 +226,16 @@ export const EarthGlobe: React.FC<EarthGlobeProps> = ({
           lastClickedCoordsRef.current = false;
           return;
         }
+        if (!Number.isFinite(e.lngLat.lat) || !Number.isFinite(e.lngLat.lng)) {
+          return;
+        }
         stopSpinOnInteract();
+        const clampedLat = Number(Math.max(-90, Math.min(90, e.lngLat.lat)).toFixed(5));
+        const wrappedRawLng = ((((e.lngLat.lng + 180) % 360) + 360) % 360) - 180;
+        const normalizedLng = Number((wrappedRawLng === -180 && e.lngLat.lng > 0 ? 180 : wrappedRawLng).toFixed(5));
         const z = map.getZoom();
         const level: EarthGeoLevel = z < 4.2 ? 'country' : z < 7.4 ? 'region' : 'city';
-        onCoordClickRef.current?.(e.lngLat.lat, e.lngLat.lng, level);
+        onCoordClickRef.current?.(clampedLat, normalizedLng, level);
       });
 
       mapRef.current = map;

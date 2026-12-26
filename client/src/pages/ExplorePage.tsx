@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
-import { useSearchParams, Link, useNavigate } from 'react-router-dom';
+import { useSearchParams, Link } from 'react-router-dom';
 import { 
   Search, 
   Filter, 
@@ -25,6 +25,9 @@ import { INITIAL_DESTINATIONS } from '../data/mockData.js';
 import { DestinationCard } from '../components/destination/DestinationCard.js';
 import { LeafletMap, MapMarkerItem } from '../components/map/LeafletMap.js';
 import { PlaceDetailPanel, PlaceDetailSeed, markerToDetailSeed } from '../components/map/PlaceDetailPanel.js';
+import { ExploreQuickTripSection } from '../components/planner/ExploreQuickTripSection.js';
+import { ItineraryDetailPage } from './ItineraryDetailPage.js';
+import { useTrips } from '../context/TripContext.js';
 import { buildGoogleMapsSearchUrl } from '../lib/googleMaps.js';
 import { getAutocompleteSuggestions, exploreRegionalDestination, searchHotels, searchFood, RegionalExploreResponse } from '../lib/api.js';
 import { Destination, HotelItem, FoodItem } from '../types/index.js';
@@ -38,7 +41,7 @@ import {
 } from '../components/ui/index.js';
 
 export const ExplorePage: React.FC = () => {
-  const navigate = useNavigate();
+  const { setCurrentThreePlans, setCurrentItinerary } = useTrips();
   const autocompleteTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const autocompleteRequest = useRef<AbortController | null>(null);
   const [searchParams, setSearchParams] = useSearchParams();
@@ -74,7 +77,11 @@ export const ExplorePage: React.FC = () => {
   const [includeStayFood, setIncludeStayFood] = useState<boolean>(false);
   const [regionalHotels, setRegionalHotels] = useState<HotelItem[]>([]);
   const [regionalFoods, setRegionalFoods] = useState<FoodItem[]>([]);
+  const [showInlineQuickSetup, setShowInlineQuickSetup] = useState<boolean>(false);
+  const [exploreResultView, setExploreResultView] = useState<boolean>(false);
   const mapViewRef = useRef<HTMLDivElement>(null);
+  const discoverySectionRef = useRef<HTMLDivElement>(null);
+  const quickSetupRef = useRef<HTMLDivElement>(null);
 
   // Dynamic destination list seeded with curated destinations
   const [allDestinations] = useState<Destination[]>(INITIAL_DESTINATIONS);
@@ -545,6 +552,45 @@ export const ExplorePage: React.FC = () => {
 
         </div>
 
+        {/* Country & Destination Quick Discovery Strip */}
+        <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-border-subtle text-xs">
+          <span className="font-bold uppercase tracking-wider text-text-muted mr-1 flex items-center gap-1">
+            <Globe className="w-3.5 h-3.5 text-primary" />
+            <span>Quick Discover:</span>
+          </span>
+          {[
+            { name: 'India', lat: 21.1458, lng: 79.0882 },
+            { name: 'Matheran', lat: 18.9902, lng: 73.27 },
+            { name: 'Varanasi', lat: 25.3176, lng: 82.9739 },
+            { name: 'Pune', lat: 18.5204, lng: 73.8567 },
+            { name: 'Goa', lat: 15.2993, lng: 74.124 },
+            { name: 'Jaipur', lat: 26.9124, lng: 75.7873 },
+            { name: 'Manali', lat: 32.2432, lng: 77.1892 },
+            { name: 'France', lat: 46.6034, lng: 2.2137 },
+            { name: 'Japan', lat: 36.2048, lng: 138.2529 },
+          ].map((item) => {
+            const active = focusedDestinationName.toLowerCase() === item.name.toLowerCase();
+            return (
+              <button
+                key={item.name}
+                type="button"
+                onClick={() => {
+                  setSearchTerm(item.name);
+                  setSelectedSuggestion({ name: item.name, lat: item.lat, lng: item.lng });
+                  setExploreResultView(false);
+                }}
+                className={`px-3 py-1 rounded-full font-bold border transition-colors ${
+                  active
+                    ? 'bg-primary text-on-primary border-primary shadow-1'
+                    : 'bg-surface-2 hover:bg-primary/10 text-text-secondary hover:text-primary border-border'
+                }`}
+              >
+                {item.name}
+              </button>
+            );
+          })}
+        </div>
+
       </div>
 
       {/* Results Header */}
@@ -558,6 +604,7 @@ export const ExplorePage: React.FC = () => {
 
       {/* Regional ~100 km Discovery Hub (shown whenever a destination is searched) */}
       {searchTerm.trim().length >= 2 && (
+        <div ref={discoverySectionRef}>
         <Card variant="surface" padding="lg" className="border-primary/25 shadow-elevation-md space-y-6">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-border pb-4">
             <div className="space-y-1">
@@ -635,42 +682,11 @@ export const ExplorePage: React.FC = () => {
                 variant="primary"
                 size="lg"
                 onClick={() => {
-                  const destObj = filtered[0];
-                  const targetDestName = regionalData?.destination.name || focusedDestinationName;
-                  const params = new URLSearchParams({
-                    destination: targetDestName,
-                  });
-                  const c = regionalData?.destination.coordinates || destObj?.coordinates;
-                  if (c) {
-                    params.set('lat', String(c.lat));
-                    params.set('lng', String(c.lng));
-                  }
-                  if (regionalData?.isBroadRegion) {
-                    params.set('regional', 'true');
-                  }
-                  const chosenPois =
-                    selectedTripSpots.length > 0
-                      ? (regionalData?.pois || []).filter((p) => selectedTripSpots.includes(p.name))
-                      : (regionalData?.pois || []).slice(0, 12);
-                  try {
-                    sessionStorage.setItem(
-                      'yatrio_explore_selection',
-                      JSON.stringify({
-                        destination: targetDestName,
-                        coordinates: c,
-                        isBroadRegion: Boolean(regionalData?.isBroadRegion),
-                        pois: chosenPois.slice(0, 120),
-                      })
-                    );
-                  } catch {
-                    // ignore storage limits
-                  }
-                  if (selectedTripSpots.length > 0) {
-                    params.set('spots', selectedTripSpots.join('||'));
-                  } else if (regionalData?.pois.length) {
-                    params.set('spots', regionalData.pois.slice(0, 10).map((p) => p.name).join('||'));
-                  }
-                  navigate(`/planner?${params.toString()}`);
+                  setExploreResultView(false);
+                  setShowInlineQuickSetup(true);
+                  setTimeout(() => {
+                    quickSetupRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }, 60);
                 }}
                 className="rounded-2xl bg-gradient-to-r from-[#15966A] to-[#20B8A5] text-white border-0 shadow-1"
               >
@@ -1077,6 +1093,7 @@ export const ExplorePage: React.FC = () => {
             );
           })() : null}
         </Card>
+        </div>
       )}
 
       {/* Empty State (hide when regional discovery found real attractions or is actively searching) */}
@@ -1222,6 +1239,60 @@ export const ExplorePage: React.FC = () => {
           />
         </div>
       )}
+
+      {/* ================= INTEGRATED QUICK TRIP SETUP & GENERATED ITINERARY INSIDE EXPLORE ================= */}
+      {(regionalData || showInlineQuickSetup || filtered.length === 1 || exploreResultView) && (() => {
+        const activeDestName =
+          regionalData?.destination.name ||
+          focusedDestinationName ||
+          (filtered.length === 1 ? filtered[0].name : '');
+        if (!activeDestName && !exploreResultView) return null;
+        const activePois = regionalData?.pois || [];
+        const selectedPoisList = activePois.filter((p) => selectedTripSpots.includes(p.name));
+        return (
+          <div ref={quickSetupRef} className="pt-4 border-t border-border">
+            {exploreResultView ? (
+              <ItineraryDetailPage
+                embedded
+                onBackToSetup={() => {
+                  setExploreResultView(false);
+                  setShowInlineQuickSetup(true);
+                  setTimeout(() => quickSetupRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+                }}
+                backLabel="Back to Explore Discovery & Quick Setup"
+              />
+            ) : (
+              <ExploreQuickTripSection
+                destinationName={activeDestName}
+                countryName={regionalData?.destination.country || 'India'}
+                coordinates={
+                  regionalData?.destination.coordinates ||
+                  focusedCoords ||
+                  (filtered.length === 1 ? filtered[0].coordinates : undefined)
+                }
+                isRegionalArea={Boolean(regionalData?.isBroadRegion)}
+                discoveryRadiusKm={regionalData?.report?.effectiveRadiusKm || exploreRadiusKm}
+                allDiscoveredPois={activePois}
+                selectedPois={selectedPoisList}
+                researchReport={regionalData?.report}
+                onRemoveSelectedPoi={(poi) =>
+                  setSelectedTripSpots((prev) => prev.filter((n) => n !== poi.name))
+                }
+                onAddMoreClick={() => {
+                  setViewMode('grid');
+                  setTimeout(() => discoverySectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+                }}
+                onGenerated={(enrichedPlans) => {
+                  setCurrentThreePlans(enrichedPlans);
+                  setCurrentItinerary(enrichedPlans.recommended);
+                  setExploreResultView(true);
+                  setTimeout(() => quickSetupRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+                }}
+              />
+            )}
+          </div>
+        );
+      })()}
       </div>
 
       <PlaceDetailPanel

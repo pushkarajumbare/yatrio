@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Globe,
@@ -16,8 +15,6 @@ import {
   AlertTriangle,
   Info,
   Calendar,
-  Users,
-  Wallet,
   Map as MapIcon,
   LayoutGrid,
   Loader2,
@@ -35,14 +32,15 @@ import {
   searchEarthLocationsApi,
   resolveEarthLocationApi,
   discoverEarthAttractionsApi,
-  generateThreePlans,
 } from '../lib/api.js';
 import { useTrips } from '../context/TripContext.js';
 import { EarthGlobe, EarthMarkerPin } from '../components/map/EarthGlobe.js';
 import { YatrioInteractiveMap } from '../components/map/YatrioInteractiveMap.js';
 import { PlaceDetailPanel, PlaceDetailSeed } from '../components/map/PlaceDetailPanel.js';
 import type { MapMarkerItem } from '../components/map/mapMarkers.js';
-import { Button, Card, Badge, Input, Stepper } from '../components/ui/index.js';
+import { ExploreQuickTripSection } from '../components/planner/ExploreQuickTripSection.js';
+import { ItineraryDetailPage } from './ItineraryDetailPage.js';
+import { Button, Card, Badge, Stepper } from '../components/ui/index.js';
 import type {
   EarthDiscoveryResponse,
   EarthGeoLevel,
@@ -70,21 +68,15 @@ const VIBE_OPTIONS = [
   { id: 'Relaxed & Leisure', label: 'Relaxed & Scenic', icon: Coffee, tags: ['Relaxed', 'Viewpoints'] },
 ];
 
-const BUDGET_TIERS = [
-  { id: 'budget' as const, label: 'Smart Budget', subtitle: 'Local stays & scenic transit', defaultInrPerDay: 2200 },
-  { id: 'moderate' as const, label: 'Balanced Comfort', subtitle: 'Boutique stays & private cabs', defaultInrPerDay: 4800 },
-  { id: 'luxury' as const, label: 'Premium Escape', subtitle: 'Scenic resorts & curated guides', defaultInrPerDay: 11000 },
-];
-
 export const ExplorePlanPage: React.FC = () => {
-  const navigate = useNavigate();
-  const { setCurrentThreePlans, setCurrentItinerary } = useTrips();
+  const { setCurrentThreePlans, setCurrentItinerary, currentItinerary } = useTrips();
 
   const [stage, setStage] = useState<number>(1);
   const [featuredPins, setFeaturedPins] = useState<FeaturedEarthPin[]>([]);
   const [hierarchyStack, setHierarchyStack] = useState<GeoHierarchyNode[]>([]);
   const [resolvingLocation, setResolvingLocation] = useState(false);
   const [locationError, setLocationError] = useState('');
+  const [nearbyFallbackAreas, setNearbyFallbackAreas] = useState<EarthSubArea[]>([]);
 
   // Global search bar state
   const [searchInput, setSearchInput] = useState('');
@@ -103,30 +95,7 @@ export const ExplorePlanPage: React.FC = () => {
   const [detailSeed, setDetailSeed] = useState<PlaceDetailSeed | null>(null);
   const [selectedMapMarkerId, setSelectedMapMarkerId] = useState<string | null>(null);
 
-  // Stage 3: Essential trip preferences
-  const todayStr = new Date().toISOString().split('T')[0];
-  const defaultStart = new Date(Date.now() + 7 * 86400000).toISOString().split('T')[0];
-  const computeEnd = (start: string, days: number) => {
-    const dt = new Date(start || todayStr);
-    if (isNaN(dt.getTime())) return todayStr;
-    return new Date(dt.getTime() + Math.max(0, days - 1) * 86400000).toISOString().split('T')[0];
-  };
-
-  const [durationDays, setDurationDays] = useState<number>(4);
-  const [startDate, setStartDate] = useState<string>(defaultStart);
-  const [endDate, setEndDate] = useState<string>(computeEnd(defaultStart, 4));
-  const [travellersCount, setTravellersCount] = useState<number>(2);
-  const [companyType, setCompanyType] = useState<'solo' | 'couple' | 'friends' | 'family'>('couple');
-  const [budgetTier, setBudgetTier] = useState<'budget' | 'moderate' | 'luxury'>('moderate');
-  const [customBudget, setCustomBudget] = useState<number>(38400);
-  const [budgetManuallyEdited, setBudgetManuallyEdited] = useState(false);
-  const [selectedVibes, setSelectedVibes] = useState<string[]>(['Nature & Scenic', 'Heritage & Culture']);
-  const [pace, setPace] = useState<'relaxed' | 'balanced' | 'packed'>('balanced');
-  const [startingCity, setStartingCity] = useState<string>('New Delhi');
-
-  // Plan generation state
-  const [generatingPlans, setGeneratingPlans] = useState(false);
-  const [generationError, setGenerationError] = useState('');
+  const [selectedVibes] = useState<string[]>(['Nature & Scenic', 'Heritage & Culture']);
   const [inspireIdx, setInspireIdx] = useState(0);
 
   const selectedNode = hierarchyStack.length > 0 ? hierarchyStack[hierarchyStack.length - 1] : null;
@@ -136,13 +105,6 @@ export const ExplorePlanPage: React.FC = () => {
       if (pins.length > 0) setFeaturedPins(pins);
     });
   }, []);
-
-  // Recompute sensible estimated budget when days/travellers/tier change unless edited manually
-  useEffect(() => {
-    if (budgetManuallyEdited) return;
-    const tierObj = BUDGET_TIERS.find((t) => t.id === budgetTier) || BUDGET_TIERS[1];
-    setCustomBudget(Math.round(tierObj.defaultInrPerDay * durationDays * travellersCount));
-  }, [durationDays, travellersCount, budgetTier, budgetManuallyEdited]);
 
   // Debounced Earth autocomplete
   useEffect(() => {
@@ -163,11 +125,14 @@ export const ExplorePlanPage: React.FC = () => {
   const applyResolvedNode = async (node: GeoHierarchyNode, mode: 'push' | 'replace_root' = 'replace_root') => {
     if (node.oceanOrUnresolved) {
       setLocationError(
-        'You clicked open ocean or an unmapped area. Try clicking a landmass, featured pin, or search a destination above.'
+        node.description ||
+          'You clicked open ocean or an unmapped area. Try clicking a landmass, featured pin, or search a destination above.'
       );
+      setNearbyFallbackAreas(node.suggestedSubAreas || []);
       return;
     }
     setLocationError('');
+    setNearbyFallbackAreas([]);
     setDiscoveryResult(null);
 
     if (mode === 'push' && hierarchyStack.length > 0) {
@@ -248,10 +213,19 @@ export const ExplorePlanPage: React.FC = () => {
   const handleGlobeCoordinateClick = async (lat: number, lng: number, level: EarthGeoLevel) => {
     setResolvingLocation(true);
     setLocationError('');
+    setNearbyFallbackAreas([]);
     const resolved = await resolveEarthLocationApi({ lat, lng, level });
     setResolvingLocation(false);
     if (resolved) {
-      await applyResolvedNode(resolved, resolved.level === 'country' ? 'replace_root' : 'push');
+      const sameCountry =
+        hierarchyStack.length > 0 &&
+        hierarchyStack[0]?.country &&
+        resolved.country &&
+        hierarchyStack[0].country.toLowerCase() === resolved.country.toLowerCase();
+      const mode = resolved.level !== 'country' && sameCountry ? 'push' : 'replace_root';
+      await applyResolvedNode(resolved, mode);
+    } else {
+      setLocationError('Unable to reach location service right now. Please click again or search a destination above.');
     }
   };
 
@@ -413,91 +387,17 @@ export const ExplorePlanPage: React.FC = () => {
     }));
   }, [filteredPois, selectedPoiIds]);
 
-  const selectDays = (d: number) => {
-    const safe = Math.max(1, Math.min(14, d));
-    setDurationDays(safe);
-    setEndDate(computeEnd(startDate, safe));
-  };
-
-  const handleStartChange = (val: string) => {
-    setStartDate(val);
-    setEndDate(computeEnd(val, durationDays));
-  };
-
-  const toggleVibe = (id: string) => {
-    setSelectedVibes((prev) => {
-      if (prev.includes(id)) return prev.length > 1 ? prev.filter((x) => x !== id) : prev;
-      return [...prev, id];
-    });
-  };
-
-  const handleGenerateThreePlans = async () => {
-    if (!selectedNode) return;
-    setGeneratingPlans(true);
-    setGenerationError('');
-
-    try {
-      const pool = discoveryResult?.pois || [];
-      const chosenPois =
-        selectedPoiIds.size > 0
-          ? pool.filter((p) => selectedPoiIds.has(p.id))
-          : pool.slice(0, Math.min(10, pool.length));
-
-      const interestTags = VIBE_OPTIONS.filter((v) => selectedVibes.includes(v.id)).flatMap((v) => v.tags);
-      const isRegionalArea =
-        selectedNode.level !== 'city' ||
-        Boolean(discoveryResult?.area.isBroadRegion);
-
-      const payload = {
-        startingCity: startingCity.trim() || selectedNode.country || 'New Delhi',
-        destination: selectedNode.name,
-        selectedAttractions: chosenPois.map((p) => p.name),
-        preselectedPois: chosenPois.slice(0, 24),
-        isRegionalArea,
-        regionRadiusKm: discoveryResult?.area.effectiveRadiusKm || (isRegionalArea ? 180 : 65),
-        bbox: selectedNode.bbox,
-        earthLevel: selectedNode.level,
-        coordinates: selectedNode.coordinates,
-        startDate,
-        endDate,
-        travellersCount,
-        travelers: {
-          adults: Math.max(1, companyType === 'family' ? Math.max(2, travellersCount - 2) : travellersCount),
-          children: companyType === 'family' ? Math.max(0, travellersCount - 2) : 0,
-          seniors: 0,
-        },
-        travelStyle: `${selectedVibes.join(' & ') || 'Scenic & Cultural'}${companyType === 'friends' ? ' (With Friends)' : ''}`,
-        pace,
-        budgetTier,
-        totalBudget: customBudget,
-        interests: interestTags.length > 0 ? interestTags : ['Nature', 'Scenic', 'Heritage'],
-        language: (localStorage.getItem('yatrio-language') || 'en').toLowerCase(),
-        notes: [
-          selectedNode.country ? `Explored from Earth Globe: ${hierarchyStack.map((n) => n.name).join(' → ')}` : '',
-          companyType === 'friends' ? 'Group trip with friends: highlight scenic viewpoints and per-person split friendly experiences.' : '',
-        ]
-          .filter(Boolean)
-          .join(' '),
-      };
-
-      const threePlans = await generateThreePlans(payload);
-      setCurrentThreePlans(threePlans);
-      setCurrentItinerary(threePlans.recommended);
-      navigate(`/trips/${threePlans.recommended.id}`);
-    } catch (err: any) {
-      setGenerationError(
-        err?.message || 'Could not generate your plans right now. Please try adjusting preferences or retry.'
-      );
-    } finally {
-      setGeneratingPlans(false);
-    }
-  };
-
   const stepsList = [
     { id: 1, label: 'Explore Earth' },
     { id: 2, label: 'Best Attractions' },
-    { id: 3, label: 'Build 3 Plans' },
+    { id: 3, label: 'Quick Trip Setup' },
+    { id: 4, label: 'Generated Plans' },
   ];
+
+  const selectedStage2Pois = useMemo(() => {
+    const pool = discoveryResult?.pois || [];
+    return selectedPoiIds.size > 0 ? pool.filter((p) => selectedPoiIds.has(p.id)) : [];
+  }, [discoveryResult, selectedPoiIds]);
 
   return (
     <div className="min-h-[85vh] bg-bg pb-24 sm:pb-16">
@@ -539,13 +439,31 @@ export const ExplorePlanPage: React.FC = () => {
             if (target === 1) setStage(1);
             if (target === 2 && selectedNode && discoveryResult) setStage(2);
             if (target === 3 && selectedNode) setStage(3);
+            if (target === 4 && currentItinerary) setStage(4);
           }}
         />
 
         {locationError && (
-          <div className="p-4 rounded-2xl bg-warning/15 border border-warning/35 text-text flex items-center gap-3 text-sm sm:text-base font-medium">
-            <AlertTriangle className="w-5 h-5 text-warning shrink-0" />
-            <span>{locationError}</span>
+          <div className="p-4 rounded-2xl bg-warning/15 border border-warning/35 text-text space-y-2.5 text-sm sm:text-base font-medium">
+            <div className="flex items-start gap-3">
+              <AlertTriangle className="w-5 h-5 text-warning shrink-0 mt-0.5" />
+              <span>{locationError}</span>
+            </div>
+            {nearbyFallbackAreas.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2 pl-8">
+                <span className="text-xs font-bold uppercase tracking-wider text-text-muted">Nearby Land Destinations:</span>
+                {nearbyFallbackAreas.map((area) => (
+                  <button
+                    key={area.name}
+                    type="button"
+                    onClick={() => handleSubAreaClick(area)}
+                    className="px-3 py-1 rounded-full bg-surface hover:bg-primary hover:text-on-primary text-xs font-bold text-text border border-border transition-colors"
+                  >
+                    {area.name}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         )}
 
@@ -1197,270 +1115,49 @@ export const ExplorePlanPage: React.FC = () => {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
-              className="space-y-6"
+              className="max-w-4xl mx-auto"
             >
-              <Card variant="surface" padding="lg" className="max-w-4xl mx-auto space-y-6">
-                <div className="border-b border-border pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <div>
-                    <span className="text-xs font-bold uppercase tracking-wider text-primary">
-                      Quick Trip Setup • {selectedNode.name}
-                    </span>
-                    <h2 className="text-h2 font-display text-text">
-                      Just a Few Essentials Before We Build 3 Plans
-                    </h2>
-                  </div>
-                  <Badge variant="accent" size="md">
-                    {selectedPoiIds.size || 'Auto'} Must-See Picks
-                  </Badge>
-                </div>
+              <ExploreQuickTripSection
+                destinationName={selectedNode.name}
+                countryName={selectedNode.country}
+                coordinates={selectedNode.coordinates}
+                bbox={selectedNode.bbox}
+                earthLevel={selectedNode.level}
+                isRegionalArea={selectedNode.level !== 'city' || Boolean(discoveryResult?.area.isBroadRegion)}
+                discoveryRadiusKm={discoveryResult?.area.effectiveRadiusKm}
+                hierarchyLabel={hierarchyStack.map((n) => n.name).join(' → ')}
+                allDiscoveredPois={discoveryResult?.pois || []}
+                selectedPois={selectedStage2Pois}
+                onRemoveSelectedPoi={(poi) => togglePoiSelection(poi.id)}
+                onAddMoreClick={() => setStage(2)}
+                onBackClick={() => setStage(2)}
+                backButtonLabel="Back to Attractions"
+                onGenerated={(enrichedPlans) => {
+                  setCurrentThreePlans(enrichedPlans);
+                  setCurrentItinerary(enrichedPlans.recommended);
+                  setStage(4);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+              />
+            </motion.div>
+          )}
 
-                {generationError && (
-                  <div className="p-4 rounded-2xl bg-danger/10 border border-danger/30 text-danger text-sm font-semibold">
-                    {generationError}
-                  </div>
-                )}
-
-                {/* Days + Start Date */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="space-y-3">
-                    <label className="text-base font-bold text-text flex items-center gap-2">
-                      <Calendar className="w-5 h-5 text-primary" />
-                      <span>How Many Days?</span>
-                    </label>
-                    <div className="grid grid-cols-6 gap-2">
-                      {[2, 3, 4, 5, 7, 10].map((d) => {
-                        const active = durationDays === d;
-                        return (
-                          <button
-                            key={d}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => selectDays(d)}
-                            className={`py-2.5 rounded-xl font-bold text-sm border-2 transition-all flex items-center justify-center gap-1 ${
-                              active
-                                ? 'bg-primary text-on-primary border-primary shadow-glow-primary'
-                                : 'bg-surface dark:bg-surface-2 text-text-secondary border-border hover:border-border-strong'
-                            }`}
-                          >
-                            {active && <Check className="w-3.5 h-3.5 stroke-[3]" />}
-                            <span>{d}d</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                    <div className="grid grid-cols-2 gap-3 pt-1">
-                      <Input
-                        label="Start Date"
-                        type="date"
-                        min={todayStr}
-                        value={startDate}
-                        onChange={(e) => handleStartChange(e.target.value)}
-                      />
-                      <Input
-                        label="End Date"
-                        type="date"
-                        min={startDate}
-                        value={endDate}
-                        onChange={(e) => {
-                          setEndDate(e.target.value);
-                          const diff = Math.round(
-                            (new Date(e.target.value).getTime() - new Date(startDate).getTime()) / 86400000
-                          ) + 1;
-                          if (diff >= 1 && diff <= 14) setDurationDays(diff);
-                        }}
-                      />
-                    </div>
-                  </div>
-
-                  {/* Travellers */}
-                  <div className="space-y-3">
-                    <label className="text-base font-bold text-text flex items-center gap-2">
-                      <Users className="w-5 h-5 text-primary" />
-                      <span>Who Is Travelling?</span>
-                    </label>
-                    <div className="grid grid-cols-2 gap-2.5">
-                      {[
-                        { id: 'solo' as const, label: 'Solo Explorer', count: 1 },
-                        { id: 'couple' as const, label: 'Couple / Duo', count: 2 },
-                        { id: 'friends' as const, label: 'With Friends', count: 4 },
-                        { id: 'family' as const, label: 'Family', count: 4 },
-                      ].map((item) => {
-                        const active = companyType === item.id;
-                        return (
-                          <button
-                            key={item.id}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => {
-                              setCompanyType(item.id);
-                              setTravellersCount(item.count);
-                            }}
-                            className={`py-2.5 px-3 rounded-2xl border-2 text-sm font-bold flex items-center justify-center gap-1.5 transition-all ${
-                              active
-                                ? 'bg-primary text-on-primary border-primary shadow-glow-primary'
-                                : 'bg-surface dark:bg-surface-2 text-text-secondary border-border hover:border-border-strong'
-                            }`}
-                          >
-                            {active && <Check className="w-4 h-4 stroke-[2.75]" />}
-                            <span>{item.label}</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    <div className="flex items-center justify-between p-3 rounded-2xl bg-surface-2 border border-border">
-                      <span className="text-sm font-semibold text-text">Total Travellers</span>
-                      <div className="flex items-center gap-2">
-                        <button
-                          type="button"
-                          onClick={() => setTravellersCount((c) => Math.max(1, c - 1))}
-                          className="w-8 h-8 rounded-lg bg-surface border border-border font-bold text-text"
-                        >
-                          -
-                        </button>
-                        <span className="w-8 text-center font-bold text-primary">{travellersCount}</span>
-                        <button
-                          type="button"
-                          onClick={() => setTravellersCount((c) => Math.min(16, c + 1))}
-                          className="w-8 h-8 rounded-lg bg-surface border border-border font-bold text-text"
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Budget + Starting City */}
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-5 pt-2 border-t border-border">
-                  <div className="md:col-span-8 space-y-2.5">
-                    <label className="text-base font-bold text-text flex items-center gap-2">
-                      <Wallet className="w-5 h-5 text-primary" />
-                      <span>Approximate Comfort & Budget</span>
-                    </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                      {BUDGET_TIERS.map((tier) => {
-                        const active = budgetTier === tier.id;
-                        return (
-                          <button
-                            key={tier.id}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => {
-                              setBudgetTier(tier.id);
-                              setBudgetManuallyEdited(false);
-                            }}
-                            className={`p-3 rounded-2xl border-2 text-left transition-all ${
-                              active
-                                ? 'bg-primary/15 dark:bg-primary/20 border-primary shadow-glow-primary'
-                                : 'bg-surface dark:bg-surface-2 border-border hover:border-border-strong'
-                            }`}
-                          >
-                            <div className="flex items-center justify-between">
-                              <strong className="text-sm font-bold text-text">{tier.label}</strong>
-                              {active && <Check className="w-4 h-4 text-primary stroke-[2.75]" />}
-                            </div>
-                            <span className="text-xs text-text-secondary block mt-0.5">{tier.subtitle}</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div className="md:col-span-4 space-y-2.5">
-                    <Input
-                      label="Est. Total Budget (₹)"
-                      type="number"
-                      min={1000}
-                      step={1000}
-                      value={customBudget}
-                      onChange={(e) => {
-                        setBudgetManuallyEdited(true);
-                        setCustomBudget(Math.max(1000, Number(e.target.value) || 1000));
-                      }}
-                    />
-                  </div>
-                </div>
-
-                {/* Optional Vibes, Pace & Starting City */}
-                <div className="space-y-4 pt-2 border-t border-border">
-                  <div className="flex items-center justify-between">
-                    <span className="text-base font-bold text-text">Optional Interests & Pace</span>
-                    <span className="text-xs text-text-muted">Skip or customize</span>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {VIBE_OPTIONS.map((v) => {
-                      const VIcon = v.icon;
-                      const active = selectedVibes.includes(v.id);
-                      return (
-                        <button
-                          key={v.id}
-                          type="button"
-                          onClick={() => toggleVibe(v.id)}
-                          className={`px-3.5 py-2 rounded-full text-sm font-semibold border-2 flex items-center gap-1.5 transition-all ${
-                            active
-                              ? 'bg-primary text-on-primary border-primary shadow-1'
-                              : 'bg-surface dark:bg-surface-2 text-text-secondary border-border hover:border-border-strong'
-                          }`}
-                        >
-                          <VIcon className="w-4 h-4" />
-                          <span>{v.label}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
-                    <Input
-                      label="Starting City (Optional — for transit context)"
-                      value={startingCity}
-                      onChange={(e) => setStartingCity(e.target.value)}
-                      placeholder="e.g. Pune, Mumbai, New Delhi"
-                    />
-                    <div className="space-y-1.5">
-                      <label className="block text-[15px] font-semibold text-text">Daily Pace</label>
-                      <div className="grid grid-cols-3 gap-2">
-                        {(['relaxed', 'balanced', 'packed'] as const).map((p) => {
-                          const active = pace === p;
-                          return (
-                            <button
-                              key={p}
-                              type="button"
-                              onClick={() => setPace(p)}
-                              className={`h-12 rounded-xl border-2 font-bold text-sm capitalize transition-all ${
-                                active
-                                  ? 'bg-primary text-on-primary border-primary'
-                                  : 'bg-surface dark:bg-surface-2 text-text-secondary border-border'
-                              }`}
-                            >
-                              {p === 'packed' ? 'Active' : p}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-4 border-t border-border flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-                  <Button type="button" variant="outline" size="lg" onClick={() => setStage(2)}>
-                    <ArrowLeft className="w-4 h-4" />
-                    <span>Back to Attractions</span>
-                  </Button>
-                  <Button
-                    type="button"
-                    variant="primary"
-                    size="lg"
-                    withArrow
-                    onClick={handleGenerateThreePlans}
-                    disabled={generatingPlans}
-                    className="shadow-glow-primary"
-                  >
-                    <Sparkles className="w-5 h-5 text-[#F4D078]" />
-                    <span>Generate 3 Travel Plans</span>
-                  </Button>
-                </div>
-              </Card>
+          {/* ================= STAGE 4: COMPLETE INLINE GENERATED ITINERARY ================= */}
+          {stage === 4 && (
+            <motion.div
+              key="stage-itinerary"
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+            >
+              <ItineraryDetailPage
+                embedded
+                onBackToSetup={() => {
+                  setStage(3);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                backLabel="Back to Quick Trip Setup & Attractions"
+              />
             </motion.div>
           )}
         </AnimatePresence>
@@ -1474,32 +1171,6 @@ export const ExplorePlanPage: React.FC = () => {
         onAddToTrip={(p) => togglePoiSelection(p.id)}
         isAddedToTrip={detailSeed ? selectedPoiIds.has(detailSeed.id) : false}
       />
-
-      {/* Fullscreen Generation Loading Overlay */}
-      <AnimatePresence>
-        {generatingPlans && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-bg/90 backdrop-blur-xl">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              className="w-full max-w-md bg-surface border-2 border-border rounded-3xl p-8 shadow-3 text-center space-y-5"
-            >
-              <div className="w-16 h-16 rounded-2xl bg-primary/15 text-primary mx-auto flex items-center justify-center">
-                <Globe className="w-8 h-8 animate-spin" style={{ animationDuration: '6s' }} />
-              </div>
-              <div className="space-y-2">
-                <h3 className="text-2xl font-display font-bold text-text">
-                  Crafting 3 Verified Plans for {selectedNode?.name}
-                </h3>
-                <p className="text-sm text-text-secondary">
-                  Clustering attractions geographically, calculating routes, estimating budgets, and enriching details…
-                </p>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
     </div>
   );
 };

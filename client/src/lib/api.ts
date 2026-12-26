@@ -1128,6 +1128,15 @@ export async function searchEarthLocationsApi(query: string): Promise<EarthSearc
   return [];
 }
 
+const earthResolveClientCache = new Map<string, GeoHierarchyNode>();
+
+function normalizeClientCoords(lat: number, lng: number): { lat: number; lng: number } {
+  const clampedLat = Number(Math.max(-90, Math.min(90, lat)).toFixed(5));
+  const wrapped = ((((lng + 180) % 360) + 360) % 360) - 180;
+  const normalizedLng = Number((wrapped === -180 && lng > 0 ? 180 : wrapped).toFixed(5));
+  return { lat: clampedLat, lng: normalizedLng };
+}
+
 export async function resolveEarthLocationApi(params: {
   query?: string;
   lat?: number;
@@ -1135,17 +1144,41 @@ export async function resolveEarthLocationApi(params: {
   level?: EarthGeoLevel;
 }): Promise<GeoHierarchyNode | null> {
   try {
+    const hasCoords =
+      typeof params.lat === 'number' &&
+      typeof params.lng === 'number' &&
+      Number.isFinite(params.lat) &&
+      Number.isFinite(params.lng);
+    const norm = hasCoords ? normalizeClientCoords(params.lat!, params.lng!) : undefined;
+    const cacheKey = norm
+      ? `c:${norm.lat.toFixed(2)},${norm.lng.toFixed(2)},${params.level || 'auto'}`
+      : params.query
+      ? `q:${params.query.trim().toLowerCase()},${params.level || 'auto'}`
+      : '';
+
+    if (cacheKey && earthResolveClientCache.has(cacheKey)) {
+      return earthResolveClientCache.get(cacheKey)!;
+    }
+
     const q = new URLSearchParams();
     if (params.query) q.set('q', params.query);
-    if (typeof params.lat === 'number' && typeof params.lng === 'number') {
-      q.set('lat', String(params.lat));
-      q.set('lng', String(params.lng));
+    if (norm) {
+      q.set('lat', String(norm.lat));
+      q.set('lng', String(norm.lng));
     }
     if (params.level) q.set('level', params.level);
     const res = await fetch(`${BASE_URL}/api/earth/resolve?${q.toString()}`);
     if (res.ok) {
       const data = await res.json();
-      return data.node || null;
+      const node: GeoHierarchyNode | null = data.node || null;
+      if (node && !node.oceanOrUnresolved && cacheKey) {
+        if (earthResolveClientCache.size >= 200) {
+          const oldest = earthResolveClientCache.keys().next().value;
+          if (oldest) earthResolveClientCache.delete(oldest);
+        }
+        earthResolveClientCache.set(cacheKey, node);
+      }
+      return node;
     }
   } catch (err) {
     console.warn('Earth location resolution failed:', err);

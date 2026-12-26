@@ -32,17 +32,17 @@ export const CostBreakdownCard: React.FC<CostBreakdownCardProps> = ({
     <Card variant="surface" padding="md" className="space-y-5 border-border shadow-elevation-md">
       
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-border pb-4">
-        <div>
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-4">
+        <div className="min-w-0">
           <h3 className="font-bold text-base sm:text-lg font-display text-text flex items-center space-x-2">
-            <Wallet className="w-5 h-5 text-primary" />
-            <span>Estimated Trip Budget</span>
+            <Wallet className="w-5 h-5 text-primary shrink-0" />
+            <span className="truncate">Estimated Trip Budget</span>
           </h3>
           <p className="text-xs text-text-muted mt-0.5">
             Based on {itinerary.totalDays} days for {itinerary.travellersCount} {itinerary.travellersCount === 1 ? 'traveller' : 'travellers'}
           </p>
         </div>
-        <div className="text-right">
+        <div className="text-left sm:text-right shrink-0">
           <motion.span
             key={total}
             initial={{ scale: 1.15, color: 'rgb(var(--primary))' }}
@@ -76,10 +76,10 @@ export const CostBreakdownCard: React.FC<CostBreakdownCardProps> = ({
       </div>
 
       {/* Category Grid */}
-      <div className="grid grid-cols-2 gap-2 text-xs">
+      <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2 text-xs">
         {items.map((item, idx) => (
-          <div key={idx} className="flex items-center justify-between p-2 rounded-xl bg-surface-2 border border-border/80">
-            <div className="flex items-center space-x-2 truncate">
+          <div key={idx} className="flex items-center justify-between p-2 rounded-xl bg-surface-2 border border-border/80 min-w-0">
+            <div className="flex items-center space-x-2 min-w-0 truncate">
               <span className={`w-2.5 h-2.5 rounded-full ${item.color} shrink-0`} />
               <span className="text-text-secondary truncate">{item.label}</span>
             </div>
@@ -94,7 +94,7 @@ export const CostBreakdownCard: React.FC<CostBreakdownCardProps> = ({
       {(breakdown.intercityTravel !== undefined || breakdown.lowEstimate !== undefined) && (
         <div className="p-3 rounded-2xl bg-surface-2 border border-border/80 space-y-2 text-xs">
           <span className="font-bold uppercase tracking-wider text-text-muted block">Itemized Breakdown & Range</span>
-          <div className="grid grid-cols-2 gap-x-4 gap-y-1 text-text-secondary">
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-x-4 gap-y-1 text-text-secondary">
             {breakdown.intercityTravel !== undefined && (
               <div className="flex justify-between"><span>Intercity Travel</span><strong className="text-text font-mono">₹{breakdown.intercityTravel.toLocaleString('en-IN')}</strong></div>
             )}

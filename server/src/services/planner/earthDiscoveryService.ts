@@ -749,6 +749,176 @@ export async function searchEarthLocations(query: string): Promise<EarthSearchCa
   return Array.from(combined.values()).slice(0, 10);
 }
 
+export function normalizeGlobeCoordinates(lat: number, lng: number): { lat: number; lng: number } {
+  const clampedLat = Number(Math.max(-90, Math.min(90, lat)).toFixed(6));
+  const wrapped = ((((lng + 180) % 360) + 360) % 360) - 180;
+  const normalizedLng = Number((wrapped === -180 && lng > 0 ? 180 : wrapped).toFixed(6));
+  return { lat: clampedLat, lng: normalizedLng };
+}
+
+export interface ReverseGeocodeHit {
+  country: string;
+  countryCode: string;
+  region?: string;
+  city?: string;
+  name?: string;
+  lat: number;
+  lng: number;
+  bbox?: [number, number, number, number];
+  geojson?: any;
+  source: string;
+}
+
+export interface EarthReverseProviders {
+  geoapifyReverse?: (lat: number, lng: number) => Promise<{ hit: ReverseGeocodeHit | null; responded: boolean }>;
+  nominatimReverse?: (lat: number, lng: number, zoom: number, withPolygon: boolean) => Promise<{ hit: ReverseGeocodeHit | null; responded: boolean }>;
+  photonReverse?: (lat: number, lng: number) => Promise<{ hit: ReverseGeocodeHit | null; responded: boolean }>;
+}
+
+function findNearestAtlasSubAreas(lat: number, lng: number, maxCount = 3): EarthSubArea[] {
+  const candidates: Array<{ distKm: number; area: EarthSubArea }> = [];
+  const seen = new Set<string>();
+
+  for (const node of Object.values(ATLAS_NODES)) {
+    for (const sub of node.suggestedSubAreas) {
+      const key = sub.name.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const distKm = Math.round(haversineKm(lat, lng, sub.coordinates.lat, sub.coordinates.lng));
+      candidates.push({
+        distKm,
+        area: {
+          ...sub,
+          tagline: `${distKm.toLocaleString('en-IN')} km away • ${sub.tagline}`,
+        },
+      });
+    }
+  }
+
+  for (const pin of FEATURED_EARTH_PINS) {
+    const key = pin.name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const distKm = Math.round(haversineKm(lat, lng, pin.coordinates.lat, pin.coordinates.lng));
+    candidates.push({
+      distKm,
+      area: {
+        name: pin.name,
+        level: pin.level === 'city' ? 'city' : 'region',
+        tagline: `${distKm.toLocaleString('en-IN')} km away • ${pin.tagline}`,
+        coordinates: pin.coordinates,
+      },
+    });
+  }
+
+  candidates.sort((a, b) => a.distKm - b.distKm);
+  return candidates.slice(0, maxCount).map((c) => c.area);
+}
+
+const defaultReverseProviders: Required<EarthReverseProviders> = {
+  async geoapifyReverse(lat, lng) {
+    const apiKey = process.env.GEOAPIFY_API_KEY;
+    if (!apiKey || !isGeoapifyAvailable()) {
+      return { hit: null, responded: false };
+    }
+    try {
+      const url = `https://api.geoapify.com/v1/geocode/reverse?lat=${lat.toFixed(6)}&lon=${lng.toFixed(6)}&lang=en&apiKey=${apiKey}`;
+      const res = await axios.get<any>(url, { timeout: 4000 });
+      const feat = Array.isArray(res.data?.features) ? res.data.features[0] : null;
+      const p = feat?.properties;
+      if (!p) return { hit: null, responded: true };
+      const rt = String(p.result_type || '').toLowerCase();
+      if (rt === 'ocean' || (!p.country && !p.state && !p.city && !p.name)) {
+        return { hit: null, responded: true };
+      }
+      const country = p.country || p.state || p.name || '';
+      if (!country) return { hit: null, responded: true };
+      const bbox =
+        Array.isArray(feat.bbox) && feat.bbox.length === 4
+          ? (feat.bbox as [number, number, number, number])
+          : undefined;
+      return {
+        responded: true,
+        hit: {
+          country,
+          countryCode: String(p.country_code || 'XX').toUpperCase(),
+          region: p.state || p.region || p.county || undefined,
+          city: p.city || p.town || p.village || undefined,
+          name: p.name || p.city || p.state || country,
+          lat: Number.isFinite(p.lat) ? p.lat : lat,
+          lng: Number.isFinite(p.lon) ? p.lon : lng,
+          bbox,
+          source: 'Geoapify',
+        },
+      };
+    } catch {
+      return { hit: null, responded: false };
+    }
+  },
+
+  async nominatimReverse(lat, lng, zoom, withPolygon) {
+    const revUrl = `https://nominatim.openstreetmap.org/reverse?lat=${lat.toFixed(5)}&lon=${lng.toFixed(5)}&zoom=${zoom}&format=jsonv2&addressdetails=1${withPolygon ? '&polygon_geojson=1' : ''}&accept-language=en`;
+    const rev = await fetchNominatimThrottled<any>(revUrl, 5500);
+    if (!rev) return { hit: null, responded: false };
+    if (rev.error || !rev.address) return { hit: null, responded: true };
+    const addr = rev.address || {};
+    const country = addr.country || rev.name || '';
+    if (!country && !addr.state && !addr.city) return { hit: null, responded: true };
+    return {
+      responded: true,
+      hit: {
+        country: country || addr.state || 'World',
+        countryCode: String(addr.country_code || 'XX').toUpperCase(),
+        region: addr.state || addr.region || addr.province || addr.county || undefined,
+        city: addr.city || addr.town || addr.village || addr.municipality || undefined,
+        name: rev.name || undefined,
+        lat: parseFloat(rev.lat) || lat,
+        lng: parseFloat(rev.lon) || lng,
+        bbox: parseNominatimBbox(rev.boundingbox),
+        geojson: simplifyGeoJson(rev.geojson),
+        source: 'OpenStreetMap Nominatim',
+      },
+    };
+  },
+
+  async photonReverse(lat, lng) {
+    try {
+      const url = `https://photon.komoot.io/reverse?lat=${lat.toFixed(5)}&lon=${lng.toFixed(5)}&lang=en`;
+      const res = await axios.get<any>(url, {
+        timeout: 4500,
+        headers: { 'User-Agent': 'YatrioTravelPlanner/1.0 (https://yatrio-zeta.vercel.app)' },
+      });
+      const feat = Array.isArray(res.data?.features) ? res.data.features[0] : null;
+      const p = feat?.properties;
+      if (!p) return { hit: null, responded: true };
+      const country = p.country || '';
+      const region = p.state || p.county || undefined;
+      const city = p.city || p.town || p.village || undefined;
+      if (!country && !region && !city && !p.name) {
+        return { hit: null, responded: true };
+      }
+      const ext = Array.isArray(p.extent) && p.extent.length === 4 ? p.extent : null;
+      const coords = Array.isArray(feat?.geometry?.coordinates) ? feat.geometry.coordinates : null;
+      return {
+        responded: true,
+        hit: {
+          country: country || region || p.name || 'World',
+          countryCode: String(p.countrycode || 'XX').toUpperCase(),
+          region,
+          city,
+          name: p.name || city || region || country,
+          lat: coords && Number.isFinite(coords[1]) ? coords[1] : lat,
+          lng: coords && Number.isFinite(coords[0]) ? coords[0] : lng,
+          bbox: ext ? [ext[0], ext[3], ext[2], ext[1]] : undefined,
+          source: 'Photon OpenStreetMap',
+        },
+      };
+    } catch {
+      return { hit: null, responded: false };
+    }
+  },
+};
+
 /**
  * Resolves any country, state, valley, city or globe coordinates into a real
  * hierarchical node with boundary GeoJSON, bounding box, and discoverable sub-areas.
@@ -758,22 +928,29 @@ export async function resolveEarthLocation(params: {
   lat?: number;
   lng?: number;
   level?: EarthGeoLevel;
+  providers?: EarthReverseProviders;
 }): Promise<GeoHierarchyNode> {
   const cleanQuery = (params.query || '').trim();
-  const hasCoords =
+  const hasRawCoords =
     typeof params.lat === 'number' &&
     typeof params.lng === 'number' &&
     Number.isFinite(params.lat) &&
     Number.isFinite(params.lng);
+  const normCoords = hasRawCoords ? normalizeGlobeCoordinates(params.lat!, params.lng!) : undefined;
 
-  const cacheKey = LruTtlCache.hashKey('earth_resolve_v2', {
+  const cacheKey = LruTtlCache.hashKey('earth_resolve_v3', {
     q: cleanQuery.toLowerCase(),
-    lat: hasCoords ? params.lat!.toFixed(2) : undefined,
-    lng: hasCoords ? params.lng!.toFixed(2) : undefined,
+    lat: normCoords ? normCoords.lat.toFixed(2) : undefined,
+    lng: normCoords ? normCoords.lng.toFixed(2) : undefined,
     level: params.level,
   });
 
-  return appCache.dedup(cacheKey, LruTtlCache.TTL.PLACES, async () => {
+  if (!params.providers) {
+    const cached = appCache.get<GeoHierarchyNode>(cacheKey);
+    if (cached) return cached;
+  }
+
+  const resolveTask = async (): Promise<GeoHierarchyNode> => {
     // 1. Check starter atlas when query is explicitly supplied (supporting both "Kashmir Valley" and "Kashmir Valley, India")
     const normQ = cleanQuery.toLowerCase().replace(/^earth\s*›\s*/i, '');
     const qParts = normQ.split(',').map((s) => s.trim()).filter(Boolean);
@@ -848,33 +1025,95 @@ export async function resolveEarthLocation(params: {
       }
     }
 
-    // 2. Query / Reverse-geocode dynamically via OpenStreetMap Nominatim (with Geoapify assist if available)
-    if (hasCoords && !cleanQuery) {
+    // 2. Reverse-geocode dynamically via Geoapify -> OpenStreetMap Nominatim -> Photon -> Nearby Atlas Coast Snap
+    if (normCoords && !cleanQuery) {
       const osmZoom = params.level === 'country' ? 3 : params.level === 'region' ? 6 : 10;
-      const revUrl = `https://nominatim.openstreetmap.org/reverse?lat=${params.lat!.toFixed(5)}&lon=${params.lng!.toFixed(5)}&zoom=${osmZoom}&format=jsonv2&addressdetails=1&polygon_geojson=1&accept-language=en`;
-      const rev = await fetchNominatimThrottled<any>(revUrl, 5000);
-      if (!rev || rev.error) {
+      const providers = { ...defaultReverseProviders, ...params.providers };
+      let anyProviderResponded = false;
+      let revHit: ReverseGeocodeHit | null = null;
+
+      // 2a. Geoapify reverse geocode (when key is configured & valid)
+      const geoapifyOut = await providers.geoapifyReverse(normCoords.lat, normCoords.lng);
+      anyProviderResponded = anyProviderResponded || geoapifyOut.responded;
+      revHit = geoapifyOut.hit;
+
+      // 2b. Nominatim reverse geocode at requested zoom, then retry at zoom=10 if coarse zoom missed coastal/island/rural land
+      if (!revHit) {
+        const nomPrimary = await providers.nominatimReverse(normCoords.lat, normCoords.lng, osmZoom, true);
+        anyProviderResponded = anyProviderResponded || nomPrimary.responded;
+        revHit = nomPrimary.hit;
+        if (!revHit && osmZoom < 10) {
+          const nomFine = await providers.nominatimReverse(normCoords.lat, normCoords.lng, 10, false);
+          anyProviderResponded = anyProviderResponded || nomFine.responded;
+          revHit = nomFine.hit;
+        }
+      }
+
+      // 2c. Free OSM Photon reverse geocode fallback
+      if (!revHit) {
+        const photonOut = await providers.photonReverse(normCoords.lat, normCoords.lng);
+        anyProviderResponded = anyProviderResponded || photonOut.responded;
+        revHit = photonOut.hit;
+      }
+
+      // 2d. Nearby land snap when providers failed/timed out (150km) or near coastal grid edge (35km)
+      if (!revHit) {
+        const nearest = findNearestAtlasSubAreas(normCoords.lat, normCoords.lng, 3);
+        const topArea = nearest[0];
+        const topDistKm = topArea
+          ? Math.round(haversineKm(normCoords.lat, normCoords.lng, topArea.coordinates.lat, topArea.coordinates.lng))
+          : Infinity;
+        const maxSnapKm = anyProviderResponded ? 35 : 150;
+
+        if (topArea && topDistKm <= maxSnapKm) {
+          const parentCountry =
+            Object.values(ATLAS_NODES).find((n) =>
+              n.suggestedSubAreas.some((s) => s.name === topArea.name)
+            )?.country ||
+            FEATURED_EARTH_PINS.find((p) => p.name === topArea.name)?.country ||
+            topArea.name;
+          return {
+            id: `snap-${topArea.name.toLowerCase().replace(/[^a-z0-9]/g, '-')}`,
+            level: topArea.level,
+            name: topArea.name,
+            country: parentCountry,
+            countryCode: 'XX',
+            region: topArea.level === 'region' ? topArea.name : undefined,
+            city: topArea.level === 'city' ? topArea.name : undefined,
+            coordinates: topArea.coordinates,
+            bbox: topArea.bbox,
+            subtitle: `${topArea.level === 'region' ? 'Nearby Region' : 'Nearby Destination'} • ${parentCountry}`,
+            description: `Resolved nearby destination ${topArea.name} (${topDistKm} km from clicked spot).`,
+            recommendedDays: topArea.level === 'region' ? '3 – 6 Days' : '2 – 4 Days',
+            source: 'Yatrio Coastal & Regional Fallback',
+            suggestedSubAreas: [],
+          };
+        }
+
         return {
           id: 'earth-ocean',
           level: 'country',
-          name: 'Open Ocean / Uncharted Area',
+          name: anyProviderResponded ? 'Open Ocean / Unpopulated Area' : 'Location Service Temporarily Busy',
           country: '',
           countryCode: '',
-          coordinates: { lat: params.lat!, lng: params.lng! },
-          subtitle: 'Click on any landmass, island, or search a destination above',
-          description: 'Select any country, state, valley, or city on the Earth globe to start discovering attractions.',
+          coordinates: normCoords,
+          subtitle: anyProviderResponded
+            ? 'Open ocean or unmapped territory — try a nearby destination below'
+            : 'Map reverse-geocoder timed out — click retry or pick a nearby region below',
+          description: anyProviderResponded
+            ? 'You clicked open ocean or an unpopulated area. Click any landmass, try a nearby suggested destination below, or search above.'
+            : 'The map geocoding service took too long to respond for this spot. Try clicking again or choose one of the nearest destinations below.',
           recommendedDays: '3 – 5 Days',
-          source: 'OpenStreetMap',
+          source: anyProviderResponded ? 'OpenStreetMap / Geoapify' : 'Fallback',
           oceanOrUnresolved: true,
-          suggestedSubAreas: [],
+          suggestedSubAreas: nearest,
         };
       }
 
-      const addr = rev.address || {};
-      const country = addr.country || rev.name || 'World';
-      const countryCode = String(addr.country_code || 'XX').toUpperCase();
-      const region = addr.state || addr.region || addr.province || addr.county || undefined;
-      const city = addr.city || addr.town || addr.village || undefined;
+      const country = revHit.country || 'World';
+      const countryCode = revHit.countryCode || 'XX';
+      const region = revHit.region;
+      const city = revHit.city;
       const effectiveLevel: EarthGeoLevel =
         params.level || (city ? 'city' : region ? 'region' : 'country');
 
@@ -883,22 +1122,22 @@ export async function resolveEarthLocation(params: {
           ? country
           : effectiveLevel === 'region'
           ? region || country
-          : city || rev.name || region || country;
+          : city || revHit.name || region || country;
 
       // Upgrade from ATLAS_NODES if clicked region/country matches an atlas hub!
       const atlasHit = ATLAS_NODES[displayName.toLowerCase()];
       if (atlasHit) {
         return {
           ...atlasHit,
-          bbox: parseNominatimBbox(rev.boundingbox) || atlasHit.bbox,
-          boundaryGeoJson: simplifyGeoJson(rev.geojson),
+          bbox: revHit.bbox || atlasHit.bbox,
+          boundaryGeoJson: revHit.geojson,
         };
       }
 
-      const bbox = parseNominatimBbox(rev.boundingbox);
+      const bbox = revHit.bbox;
       const center = {
-        lat: parseFloat(rev.lat) || params.lat!,
-        lng: parseFloat(rev.lon) || params.lng!,
+        lat: revHit.lat || normCoords.lat,
+        lng: revHit.lng || normCoords.lng,
       };
       const subAreas =
         effectiveLevel !== 'city'
@@ -915,14 +1154,14 @@ export async function resolveEarthLocation(params: {
         city: effectiveLevel === 'city' ? displayName : undefined,
         coordinates: center,
         bbox,
-        boundaryGeoJson: simplifyGeoJson(rev.geojson),
+        boundaryGeoJson: revHit.geojson,
         subtitle:
           effectiveLevel === 'country'
             ? `${country} • Click a region below or explore attractions directly`
             : `${effectiveLevel === 'region' ? 'State / Region' : 'City / Area'} • ${country}`,
-        description: `Real geographical area in ${country}${region && displayName !== region ? ` (${region})` : ''} resolved via OpenStreetMap.`,
+        description: `Real geographical area in ${country}${region && displayName !== region ? ` (${region})` : ''} resolved via ${revHit.source}.`,
         recommendedDays: effectiveLevel === 'country' ? '5 – 10 Days' : effectiveLevel === 'region' ? '3 – 6 Days' : '2 – 4 Days',
-        source: 'OpenStreetMap Nominatim',
+        source: revHit.source,
         suggestedSubAreas: subAreas,
       };
     }
@@ -981,7 +1220,13 @@ export async function resolveEarthLocation(params: {
 
     // Fallback to India hub if query was completely unreachable
     return ATLAS_NODES.india;
-  });
+  };
+
+  const out = await resolveTask();
+  if (!out.oceanOrUnresolved && !params.providers) {
+    appCache.set(cacheKey, out, LruTtlCache.TTL.PLACES);
+  }
+  return out;
 }
 
 function mapCategoryLabel(cat: string): string {

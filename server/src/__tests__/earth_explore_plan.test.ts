@@ -6,6 +6,7 @@ import {
   resolveEarthLocation,
   getEarthRegionDiscoveryContext,
   discoverEarthRegionAttractions,
+  normalizeGlobeCoordinates,
 } from '../services/planner/earthDiscoveryService.js';
 import { computeEffectiveRadiusKm, discoverRegionalPois } from '../services/planner/regionalDiscoveryService.js';
 import { normalizeTripRequest } from '../utils/requestParser.js';
@@ -144,5 +145,63 @@ describe('Explore & Plan — Earth Discovery & Regional Planning Engine', () => 
       interests: ['Nature', 'Scenic'],
     });
     assert.ok(matheranDirect.pois.length >= 6, 'Standard regional discovery for Matheran must remain intact');
+  });
+
+  it('normalizes out-of-range globe coordinates across the antimeridian and clamps latitude', () => {
+    const wrappedPos = normalizeGlobeCoordinates(28.6139, 437.209); // 437.209 -> 77.209 (New Delhi)
+    assert.equal(wrappedPos.lat, 28.6139);
+    assert.ok(Math.abs(wrappedPos.lng - 77.209) < 0.001);
+
+    const wrappedNeg = normalizeGlobeCoordinates(-95.5, -282.791); // -282.791 -> 77.209, lat clamped to -90
+    assert.equal(wrappedNeg.lat, -90);
+    assert.ok(Math.abs(wrappedNeg.lng - 77.209) < 0.001);
+  });
+
+  it('resolves valid land coordinates via fallback providers even if Geoapify & coarse Nominatim miss', async () => {
+    let seenLng = 0;
+    const node = await resolveEarthLocation({
+      lat: 19.076,
+      lng: 432.8777, // 432.8777 wraps to 72.8777 (Mumbai, India)
+      level: 'city',
+      providers: {
+        geoapifyReverse: async () => ({ hit: null, responded: false }),
+        nominatimReverse: async (_lat, lng) => {
+          seenLng = lng;
+          return { hit: null, responded: true };
+        },
+        photonReverse: async (lat, lng) => ({
+          responded: true,
+          hit: {
+            country: 'India',
+            countryCode: 'IN',
+            region: 'Maharashtra',
+            city: 'Mumbai',
+            name: 'Mumbai',
+            lat,
+            lng,
+            source: 'Photon OpenStreetMap',
+          },
+        }),
+      },
+    });
+    assert.ok(Math.abs(seenLng - 72.8777) < 0.001, 'Nominatim should receive wrapped [-180, 180] longitude');
+    assert.equal(node.oceanOrUnresolved, undefined);
+    assert.equal(node.name, 'Mumbai');
+    assert.equal(node.country, 'India');
+  });
+
+  it('flags genuine mid-ocean coordinates as oceanOrUnresolved and supplies nearest destination suggestions', async () => {
+    const node = await resolveEarthLocation({
+      lat: -20.5,
+      lng: 72.0, // Mid-Indian Ocean far from coastal land hubs
+      level: 'country',
+      providers: {
+        geoapifyReverse: async () => ({ hit: null, responded: true }),
+        nominatimReverse: async () => ({ hit: null, responded: true }),
+        photonReverse: async () => ({ hit: null, responded: true }),
+      },
+    });
+    assert.equal(node.oceanOrUnresolved, true);
+    assert.ok(Array.isArray(node.suggestedSubAreas) && node.suggestedSubAreas.length >= 1);
   });
 });
